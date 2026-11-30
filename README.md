@@ -4,6 +4,11 @@ Scene（`com.omarea.vtools`）N1 版本的完整逆向工作区，以及按外�
 `scene-daemon`。两部分同仓维护：逆向产物提供协议、控制律与配置的全部依据，
 `scene-daemon/` 是可直接运行的行为等价原型。
 
+此外融合了两个上游公开仓库：`11_星野HoshinoScene`（工程重建 / native 与 eBPF
+源码级还原 / daemon 架构级脱壳，MIT）与 `12_scheduler-n1_原理文档`
+（Scene 作者的配置框架原理文档与全平台基线）。三个来源的定位、对应关系与
+阅读顺序见 **[FUSION.md](FUSION.md)**。
+
 ## 样本
 
 | 项目 | 值 |
@@ -28,6 +33,10 @@ Scene（`com.omarea.vtools`）N1 版本的完整逆向工作区，以及按外�
 08_开源基线_fas-rs/    shadow3aaa/fas-rs 4.9.1 源码
 09_提取产物/           APK 资源提取、方法级转储、云端配置、SoC powercfg 原文
 10_工具脚本/           本次分析用的生成器/导出脚本，可重跑
+11_星野HoshinoScene/  上游工程重建：Gradle 工程源码、native/eBPF 源码级还原、
+                      daemon 脱壳产物与工具链、反混淆工具（MIT）
+12_scheduler-n1_原理文档/ 上游原理文档：19 篇配置格式说明 + LP/HP/EP 全平台基线
+FUSION.md              三来源定位、目录映射、还原深度对照与阅读顺序
 scene-daemon/          自研 daemon（04 的独立副本 + 依赖说明，可直接运行）
 ```
 
