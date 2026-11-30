@@ -1,0 +1,13 @@
+package androidx.viewpager2.adapter;
+
+import a.dy0;
+import a.jy0;
+import a.ly0;
+
+/* loaded from: classes.dex */
+class FragmentStateAdapter$FragmentMaxLifecycleEnforcer$3 implements jy0 {
+    @Override // a.jy0
+    public final void c(ly0 ly0Var, dy0 dy0Var) {
+        throw null;
+    }
+}

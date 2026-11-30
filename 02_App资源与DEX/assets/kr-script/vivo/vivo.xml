@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<items>
+    <resource dir="file:///android_asset/kr-script/vivo" />
+
+    <group>
+        <page
+            id="HighRefreshRate"
+            activity="com.android.settings/com.android.settings.Settings$ScreenApplicationRefreshActivity">
+            <title>@string:kr_vivo_rr</title>
+            <desc>@string:kr_vivo_rr_desc</desc>
+        </page>
+    </group>
+    <group>
+        <switch shell="hidden">
+            <title>@string:kr_vivo_installer_scan</title>
+            <desc>@string:kr_vivo_installer_scan_desc</desc>
+            <get>run installer_scan/get.sh</get>
+            <set>run installer_scan/set.sh</set>
+        </switch>
+        <switch shell="hidden">
+            <title>@string:kr_vivo_adb_install</title>
+            <desc>@string:kr_vivo_adb_install_desc</desc>
+            <get>
+                if [[ "$(getprop persist.sys.adb.install.debug)" == "1" ]]; then
+                  echo 0
+                else
+                  echo 1
+                fi
+            </get>
+            <set>
+                value=1
+                if [[ "$state" == '1' ]]; then value=0 ; fi
+                setprop persist.sys.adb.install.debug $value
+            </set>
+        </switch>
+    </group>
+    <group>
+        <action shell="hidden">
+            <title>Extreme GT (vivo)</title>
+            <desc>@string:kr_vivo_extreme_gt_desc</desc>
+            <set>
+                am start -n com.omarea.vtools/.activities.ActivityModuleDetail --es id "DE31A22ADE384ADC9C5419AE5F0EBF47"
+            </set>
+        </action>
+    </group>
+</items>

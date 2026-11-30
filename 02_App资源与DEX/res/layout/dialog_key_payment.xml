@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <WebView
+        android:id="@+id/payment_guide"
+        android:background="@drawable/bg_round"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="66dp"
+        android:clipToOutline="true"/>
+    <LinearLayout
+        android:layout_gravity="bottom"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <Button
+            android:id="@+id/btn_cancel"
+            android:text="@string/user_pay_completed"
+            android:layout_marginEnd="8dp"
+            style="@style/dialogCancelBtn"/>
+        <Button
+            android:id="@+id/btn_confirm"
+            android:text="@string/user_pay_go"
+            style="@style/dialogConfirmBtn"/>
+    </LinearLayout>
+</FrameLayout>

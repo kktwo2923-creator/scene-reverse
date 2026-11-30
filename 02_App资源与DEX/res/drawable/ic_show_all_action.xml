@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:gravity="center"
+        android:height="23dp"
+        android:width="23dp"
+        android:drawable="@drawable/ic_show_all"/>
+</layer-list>

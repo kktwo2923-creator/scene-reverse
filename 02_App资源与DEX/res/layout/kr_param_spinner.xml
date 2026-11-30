@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.omarea.common.ui.SelectView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/kr_param_spinner"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"/>

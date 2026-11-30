@@ -1,0 +1,4781 @@
+
+%1$d%2$s
+%1$d/%2$d
+%1$s
+%1$s – %2$s
+%1$s – End date
+%d apps have been selected,Deleting system applications may cause system exceptions or even startup failure. Are you sure to continue deleting them?
+%d new notification
+%d new notifications
+%s is not valid JSON data
+%s not found!
+(*#*#4244#*#*)For Origin OS 3+
+(Current)
+* Download Url
+* Module ID
+* Scene Occasionally collect device model, device manufacturer, device ID, hardware configuration parameters, performance statistics, and temperature control configuration to improve adaptation.
+
+To use ROOT mode, you need to buy professional version. Each device can be tried for free for a period of time. It is recommended to buy the package or log in the Points account before the trial ends.
+* Values are for reference only
+/data/vendor/thermal/config
+/odm/etc
+/odm/etc/orms
+/sdcard
+/system/etc
+/system/etc/orms
+/vendor/etc
+/vendor/etc/orms
+1. If you made the purchase through Alipay, due to the delay in order synchronization, please be patient and wait for 24 hours before trying again. 2. If you used the payment service through the hsfaka.cn, you should extract the card code from the platform for redemption instead of entering the order number. 3. If you paid an amount lower than the package pricing, the order will never be recorded by the system. 4. If you used 云闪付, Bank APP, AlipayHK, or PayPal for payment, please email us to request the redemption code!
+1.Improve the speed of applying ZRAM, Swapfile settings after phone reboot
+2.Adjust LMK parameters according to RAM size to enhance multitasking capability
+23127PN0CC@Xiaomi@Xiaomi@houji@houji
+3.Tweaking VM parameters to improve aggressive ZRAM, Swapfile usage
+4214
+A component that limits performance has been found in the system. Should it be disabled? This operation will be restored after restarting the phone.
+A message is displayed when the running status of FAS changes
+A shortcut creation request has been sent
+A strange error has occurred. Here are the details: 
+ACCEPT_HANDOVER
+ACCESS_CHECKIN_PROPERTIES
+ACCESS_LOCATION_EXTRA_COMMANDS
+ACTIVITY_RECOGNITION
+ADB mode
+ADB/ROOT mode needs to be enabled to monitor and record frame rates.You are now in base mode and can only view historical data.
+ALL
+ANR alert
+ANSWER_PHONE_CALLS
+AOSP
+AOSP's own power-saving mode, not the phone manufacturer's own
+AOT compilation of all functions
+AOT compilation of the (hot) functions listed in the configuration file
+API is not responding, please check your network connection or try again later!
+APK files will be extracted to the /sdcard/backups directory
+APP
+AYANEO
+About Scene
+About still need
+Accept the risk
+Accessibility Daemon
+AccessibilityService activated
+Actions
+Activate the SWAP
+Active refresh rate
+Activities/Services
+Activity
+Actual upper current:
+Add APP
+Add a shortcut for this app to your launcher
+Add shortcut
+Add shortcuts in batches
+Add shortcuts to desktops in batches
+Add the App Freezer management interface icon on the launcher
+Add the frozen App to App Freezer
+Adding shortcuts in batches may fail, You can press and hold the app icon, Send a single shortcut to the launcher
+Additional
+Adjust LMK parameters…
+Adjust the ZRAM
+Adjust the charging speed limit. It is pointless to adjust the limit wildly high as no real effect will be achieved, please adjust the value within the effective range.Note: The upper limit value is for reference only, please refer to the actual charging speed!
+Adjust the length of various animations
+Adjust to slow charging when near full
+And actively reduce charging speeds at night
+Advance
+After Swapfile is disabled, delete the /data/swapfile
+After changing the configuration source, it is recommended to reboot the phone, should I reboot now?
+After downloading the module, please install it by yourself via Magisk Manager and reboot your phone!
+After opening the sandbox, all applications will not be able to access the local storage root directory
+After paying with Paypal, be sure to follow the procedure and send the order information by email. Otherwise, you may not receive your activation code.
+After the phone restarts, apply the current Settings, and allow the Scene to start automatically when it starts
+Agree
+Agreement
+Airplane mode
+Alarm clock
+Algorithm
+Algorithm: %s
+Original size: %s
+Compressed size: %s
+Mem used: %s
+Mem limit: %s
+Compression ratio: %s
+Algorithm：%s
+Original size: %s
+Compressed size: %s
+RAM used: %s
+Max ram used: %s
+RAM used limit: %s
+Compression ratio: %s
+AliveBenchmark
+All loopback devices are occupied and cannot be mounted!
+All view/Modify functions are available
+Allocate appropriate CPU cores based on thread load
+Allow
+An auxiliary governor is used to suppress processor performance and power consumption when running general applications
+Animation duration
+App Freezer
+App Profile
+App Retrieve
+App [%s] is requesting permission 
+[%s]
+Whether permission is allowed?
+App installation location
+App installer scan
+App profile
+App scenes
+App switch(Xiaomi)
+AppName
+Application
+Applications
+Apply
+Apply config
+Apps
+Apps&Permissions
+Are you sure to cancel the edit and return to the parent page? Unsaved modifications will be lost.
+Are you sure to clear the selected %d app data?
+Are you sure to delete the records belonging to %s (a total of %d records)?
+Are you sure to remove this module from the Scene server?
+Are you sure to uninstall the selected %d apps?
+Are you sure to uninstall the selected %d system apps?
+Are you sure you want to export %s to /sdcard/%s.mg? This will overwrite an existing file with the same name.
+Are you sure you want to import %s into the editor?
+Are you sure you want to write %s to the %s block?
+At least one core should be opened
+Authorization has been lost on the new device.
+Auto
+Auto Click
+Auto apply
+Auto(System determination)
+Auto-rotation
+Automatic import
+Automatic startup is complete
+Automatically click Next and Install for you when installing third-party apps
+Automatically hide the status bar and navigation bar
+Automatically rotate the screen direction according to the sensor
+Automatically skip ads or click the next step in the app installer
+Automatically updates the SCENE performance tuning configuration
+Autostart prompt
+Available templates
+BIND_CARRIER_MESSAGING_CLIENT_SERVICE
+BIND_CARRIER_MESSAGING_SERVICE
+BIND_CARRIER_SERVICES
+BIND_CHOOSER_TARGET_SERVICE
+BIND_CONDITION_PROVIDER_SERVICE
+BIND_CONTROLS
+BIND_DREAM_SERVICE
+BIND_INCALL_SERVICE
+BIND_MIDI_DEVICE_SERVICE
+BIND_QUICK_ACCESS_WALLET_SERVICE
+BIND_REMOTEVIEWS
+BIND_SCREENING_SERVICE
+BIND_TELECOM_CONNECTION_SERVICE
+BIND_TEXT_SERVICE
+BIND_TV_INPUT
+BIND_VISUAL_VOICEMAIL_SERVICE
+BIND_VOICE_INTERACTION
+BIND_VR_LISTENER_SERVICE
+BLUETOOTH_PRIVILEGED
+BODY_SENSORS
+BROADCAST_PACKAGE_REMOVED
+BROADCAST_SMS
+BROADCAST_STICKY
+BROADCAST_WAP_PUSH
+Back
+Back to the previous page
+Back up permission Settings for this application (Appops)
+Back up the application installation package
+Background
+Background task notification
+Background tasks start to run
+Backup APK
+Backup App
+Backup block
+Backup permissions
+Backup selected %d apps?
+Backup settings
+Backup&Restore
+Balance
+Basic mode
+Battery
+Battery Capacity(%) is higher than
+Battery Capacity(%) is less than
+Battery Full
+Battery optimization
+Battery status changed, Frame rate recording finished
+Battery&Charge
+Battery&Power
+Battery: 
+BatteryLow
+Black and white mode
+Blue myopia
+Bluetooth
+BootCompleted
+Brightness
+But if a dotted blue line appears in the diagram, the Scene background process is put to sleep and fails to record the battery status at the planned frequency.
+By CPU
+By PID
+By RES
+By changing the build.prop masquerade model, some phones may fail to boot or have bugs
+Bypass power supply
+CALL_COMPANION_APP
+CALL_PRIVILEGED
+CHANGE_WIFI_MULTICAST_STATE
+CMD
+CONTROL_LOCATION_UPDATES
+CPU Governor'parameters
+CPU frequency limit
+CPU limiters
+Cache cleared
+Cancel
+Capacity / Time
+Capacity(%)
+Capacity(mA)
+Category
+Change not effective
+Change the frozen or hidden status of an application
+Change the network detection server to avoid displaying × or ! on the WiFi icon and LTE icon!
+Change to next month
+Change to previous month
+Changing a MAC Address…
+Changing the MAC Address (Solution 1)
+Changing the MAC Address (Solution 2)
+Character limit exceeded %1$d of %2$d
+Characters entered %1$d of %2$d
+Charge Acceleration has been deactivated, but you need to reboot your phone to restore it to the default settings!
+Charge Control
+Charge should be shown as a positive number, discharge should be shown as a negative number
+Charging
+Charging protection
+Charging speed
+Charging stats
+Check and obtain required permissions…
+Check in the store
+Check the CPU temperature.
+Chip text
+Choose Actions
+Choose CPU Governor
+Choose Events
+Choose GPU Governor
+Choose IMG
+Choose a mode
+Choose block
+Choose file
+Choose monitor
+Choose the CPU core to use
+Choose the maximum CPU frequency
+Choose the maximum GPU frequency
+Choose the minimum CPU frequency
+Choose the minimum GPU frequency
+Choose the monitor hover window you want to display
+Classical Monitor
+Clean battery optimization whitelist
+Clear Data
+Clear text
+Clear the logcat buffer
+Clearing app data of the current user does not affect other users
+Click here to activate accessibility service
+Close swapfile
+Closing SWAP, which may be slow
+Color correction
+Color correction mode
+Color saturation
+Column of days: %1$s
+Command List
+Compatible mode
+Compile everything that can be compiled
+Completely hidden
+Compressing apps reduces space consumption, but performance degrades
+Configuration installed!
+Configuration options that are valid for all apps(LSPosed needs to configure its own scope)
+Configuration parsing complete
+Configuration save failed!
+ContentProvider
+Continue
+Control memory usage rate.
+Copied: 
+Copy PackageName
+Copy success
+Copy the app's PackageName
+Copy the application to the /system/priv-app directory
+Copy the application to the system directory
+Copy the failure
+Copy the modified configuration to/data/vendor/thermal/config, will take effect immediately.
+
+Can by looking at the/data/vendor/thermal/decrypt.txt or/data/vendor/thermal/thermal.dump determine whether to produce desired results
+Copy the output
+Copying the application to the /system/app directory works in most cases
+Core allocation
+Cpu Control
+Crashing dialog box
+Create
+Create Fail
+Create an Magisk module
+Create and swipe the Magisk module without modifying the system partition
+Create completed
+Create file…
+Create it in /data
+Create shortcut
+Create shortcuts
+Create swapfile
+Create the Magisk module to remove temperature control by occupying empty files
+Current / Time
+Current User only
+Current selection: %1$s
+Current state:
+Current unit calibration
+Current value, divided by
+Current: 
+Custom
+Custom Command
+Custom WLAN'MAC
+Custom phone DPI or resolution may cause device startup failure or UI error
+Customization is not complete, the %s parameter has not been configured
+Customized NTP server
+DESC
+DIAGNOSTIC
+DPI must be greater than 96
+DPI\Resolution adjustment
+DUMP
+Data disguise
+Date
+Date of expiry:
+Date of expiry:----/--/--
+Debug Window
+Default
+Default PowerLevel
+Default apps
+Default launcher
+Default template
+Delete Module
+Delete app
+Delete app data and reclaim storage space
+Delete battery logs
+Delete swapfile
+Delete the backup
+Delete the backup for this app
+Delete the installation package of the system app
+Delete the selected file?
+Delete the task?
+Deny
+Description Failed to create a shortcut
+Detail
+Detected that you are using Magisk as ROOT permission manager, The /system/app and /system/priv-app directories have been overwritten by some modules, This may result in these directories being hijacked by Magisk and unable to write!!
+Detected that you have turned on Automatic shift，You manually modify the CPU, GPU frequency will be overwritten at any time.
+
+Manual adjustment of parameters can also adversely affect the work of Automatic shift!
+Determine the toggle, which may cause the interface to display incorrectly？
+Developer settings
+Developer tools
+Device
+Device Performance
+Device model modifier
+Dex2oat compilation improves running application efficiency, but takes up more storage space.
+
+Are you sure to compile Dex2OAT for %d of the selected apps?
+Dex2oat compilation of applications reduces runtime CPU and RAM usage.
+Dex2oat compile completed!
+Dex2oat compile for this app
+Diagnose
+Dialog Icon
+Did not create
+Did not read this file, maybe not support your device!
+Disable DCP charging
+Disable ForegroundService
+Disable GameOpt
+Disable Keys
+Disable foreground service creation, which helps eliminate the ** is running in background notification
+Disable hardware acceleration and reduce the UI cache size, Make the phone very sluggish
+Disable network check
+Disable notification
+Disable notification Prompt
+Disabled
+Disabling Hardware acceleration
+Disabling the GameOpt service of ColorOS can eliminate some conflicts, but it will cause some functions of the game toolbox to become unavailable.
+Discharge
+Discharging
+Discussion and sharing
+DiskSpace
+Display ON/OFF, Frame rate recording finished
+Display Scene monitor foreground application process log
+Display the application not responding (ANR) alert for background applications.
+Displays a recording tool for analyzing your game's frame rate
+Displays the CPU, GPU, RAM, and battery status
+Displays the CPU, GPU, RAM, and battery status, Use a smaller window
+Displays the current refresh rate on the screen
+Displays the value of each temperature sensor
+Do not display app crashes and unresponsive pop-ups
+Do not have permission to start this activity
+Do not perform multiple memory reclamation operations simultaneously!
+Do not support the installation of incremental packages. ROOT will be lost after installing the full package
+Do you want to add %s to your desktop for quick use?
+Do you want to add %s to your launcher for quick and easy use?
+Donate
+Download
+Download Failed
+Download Url is required
+Drop caches
+During the game, adjust the CPU frequency limit according to the frame rate. This could be an FAS implementation. You can force it off, but you can't force it on unadapted games.
+Dynamic charging speed
+EMMC storage life
+Empty the list
+Empty the logcat buffer so that you can start fetching errors again
+Enable
+Enable FAS
+Enable Scene to enhance memory management and proactively perform operations such as backing up, compression, and process termination.
+Enable bypass power in the game to reduce heat
+Enable bypass power when running the game in performance or fast mode
+Enable higher touch sampling rates, which may cause a slight increase in power consumption
+Enable the CameraV2 Api. The camera may fail to turn on or switch slowly
+Enable the feature
+Enable the governor provided by SCENE to reduce power consumption
+Enabled
+Enabled Swap
+End date
+End of script
+Enhanced LMK
+Enhanced side key
+Enter a name first!
+Enter here
+Enter the NTP server address you know
+Enter the exchange code
+Enter the system's battery optimization settings page
+Error
+Events
+Everyday
+Example Export the current statistics session data to /sdcard/%s. If the file already exists, it will be overwritten directly.
+Example: %1$s
+Exchange code
+Exchange code valid
+Exchange now
+Exclude from the list
+Execute
+Execute fail
+Execute successfully
+Execute the following code through ADB to activate ADB mode
+Exit
+Expired
+Export configuration
+Export confirm
+Export failure
+Export records to CSV?
+Export successfully
+Export the configuration you are browsing to %s. If the file already exists, it will be overwritten directly.
+Export the configuration you are editing to %s, overwriting the file if it already exists.
+External additional(Magisk)module
+External storage
+FAQ
+FAS Developer options
+FAS Target FPS
+FAS in Games
+FAS status toast
+FEAS is implemented through Perfmgr, and enabling this feature can reduce power consumption in some games. Do not open in apps other than games!
+FPS Stats
+Fail to save!
+Failed to apply configuration!
+Failed to change permission!
+Failed to create a download task.
+Failed to create shortcut
+Failed to get account Points record
+Failed to get the frontend application, check if the AccessibilityService is activated!
+Failed to get userId!
+Failed to launch browser!
+Failed to load the process list
+Failed to obtain cloud configuration.
+Failed to start the app!
+Failed to start the background process
+Failed to synchronize the activation state,
+Failed to unbind the device
+Fast
+Feedback(Email)
+File download
+File download successful
+Filter
+Find and view the app in the App Store
+Find the Magisk modules
+First, make sure that the account you are logging in with is correct and that you still have remaining points (which can be checked on the official website). If your points are zero, you will need to purchase them again.
+Fixed OTA update validation
+Flash confirm
+Flash image
+For Android M+, cleans up Doze mode whitelisted apps
+For OnePlus/OPPO mobile phones, the physical keys on the upper left corner of the device have been enhanced with short press and double-click functions.
+Force DEX2OAT compile
+Force a recompilation of dex2oat, regardless of whether the application has been so processed
+Force rotation of the screen orientation (can't make portrait apps force landscape, but can you turn the phone upside down?)
+Force the application to landscape
+Force this application to display in portrait
+Forced compression of occupied memory
+Forced recompile
+Forced split screen
+Forced(Auto)
+Forced(landscape)
+Forced(portrait)
+Foreground
+Foreground Service
+Forget it
+Frame rate finished!
+Freeze (disable) the app
+Freeze all
+Freeze all apps in the current list
+Freeze apps without hiding ICONS from the launcher，Just make the icon gray, This feature requires Android P+
+Freeze bias application…
+Freeze countdown (minutes)
+Freeze/Unfreeze
+Freeze/thaw
+Frozen application ×
+GAME
+GET_ACCOUNTS_PRIVILEGED
+GPS Location
+Gaming refresh rate
+General applications
+General restart
+General shutdown
+Generally, the system executes the command periodically
+Gesture
+Gesture refresh rate
+Get it
+Global
+Global default
+Good. Now let's set up some details
+Google
+Google Camera needs to download its own version for your model
+Google Subscription management
+Google key action
+Google services
+Google settings
+Governor
+Governor used by prime core
+Governor'parameters
+Green myopia
+HWUI Renderer
+HWUI using Vulkan
+Happiness is always short lived
+Has not started
+Headset
+Help
+Hide
+Hide SU icon
+Hide StatusBar icons
+Hide error pop-ups
+Hide navigation bar
+Hide status bar
+Hide the status icon for CM and LineageOS integration with ROOT
+HideRecent
+High
+High Refresh Rate Policy
+High contrast mode
+High sample rate touch
+Hot Reboot
+I agree
+I agree to change my activation status and billing history
+I can't do it. Your kernel doesn't support it!
+I have shared a performance test report with you:
+ %s
+I have understood and am willing to take risks
+I know
+I paid
+I understand and accept the agreement
+INSTALL_LOCATION_PROVIDER
+INSTANT_APP_FOREGROUND_SERVICE
+INTERACT_ACROSS_PROFILES
+Icon
+Icon order saved
+Idle refresh rate
+If the ZRAM is too small or turned off, it may result in reduced device performance and increased power consumption
+If the activity does not add android:exported=true, it needs to be opened with higher permissions such as ADB/ROOT
+If the battery is lower than this value, it is considered as [Low Battery]
+If the current device has consumed 16 INTEGRAL, it can be upgraded to a permanent license for free, after which the device will not consume any more INTEGRAL.But this changes the Points consumption record and is irrevocable.There is also the option of a one-time deduction of up to 16 points to give the machine an immediate permanent license, but this is not recommended.
+If the device SN(mainboard ID or CPUID) is not obtained, the activation cannot be completed. ProcedureYou need to switch to ROOT mode first!
+If the device SN(mainboard ID or CPUID) is not obtained, the activation cannot be completed. ProcedureYou need to switch to ROOT mode first!
+Note: You don't need to buy pro if you don't need ROOT!
+If the screen brightness is lower than this value, it is considered as [Low brightness]
+If the system freezes and restarts after Swapfile is enabled, enable this option. Not normally.
+If you download the full package when the system is updated and still prompt unzip failure or dm-verify, you can try clicking this option
+If you enter an account that does not exist, it will be created automatically. Account Points are also shared when you log in to the same account across multiple devices.
+If you leave the app page for more than this time, 0 indicates no limit. After the screen is off for 1 minute, all applications in the list are automatically frozen. This setting is not affected.
+If you made the purchase through Alipay, due to the delay in order synchronization, please be patient and wait for 24 hours before trying again.
+If you want to use Charge Speed and Battery Protection, please make sure to keep Scene running in the background!
+If your phone can get the latest time normally, there is no need to change it
+Ignore
+Immersive experience
+Import
+Import configuration
+Important note
+Improved performance monitor hover window refresh rate
+In ADB mode, in addition to accessing more information about the Scene, It will also open system application uninstallation, permission management and other functions, If you uninstall important system applications by mistake, you may need to restore factory Settings to boot.
+
+If you are willing to accept the risk, please be careful when using, carefully read the function prompt warning message, do not easily uninstall the system program of unknown purpose!
+
+* Scene Occasionally collect device model, device manufacturer, device ID, hardware configuration parameters, performance statistics, and temperature control configuration to improve adaptation.
+
+To use ROOT mode, you need to buy professional version. Each device can be tried for free for a period of time. It is recommended to buy the package or log in the Points account before the trial ends.
+In Apps
+In Games
+In ROOT mode, all the features provided by Scene are accessible, including some dangerous ones.
+For example, delete built-in applications, control processor performance, and write or restore system files.
+
+You may be unable to enter the system interface or lose important data due to improper operation or functional defects.If you've never heard of Fastboot, System Destroy, restore factory defaults, and don't have a backup device, this mode might not be for you!
+
+If you are willing to accept these risks, please be careful when using them. Read the warning messages carefully and do not easily touch the function button/switch that you do not understand!
+Make sure you don't use ROOT mode on your [work] or [important data] phones to avoid irreparable damage!
+
+* Scene Occasionally collect device model, device manufacturer, device ID, hardware configuration parameters, performance statistics, and temperature control configuration to improve adaptation.
+
+To use ROOT mode, you need to buy professional version. Each device can be tried for free for a period of time. It is recommended to buy the package or log in the Points account before the trial ends.
+In order to confirm whether you are the owner of this account, please enter your password
+In progress, please wait a moment…
+In the use
+Indicates that the current device does not have physical keys. After this option is disabled, the system does not provide gesture and virtual navigation keys. Restart to take effect
+Initialization failed…
+Input method manager
+Install Clicker
+Install OTA package
+Install an automatic brick rescue module in case of system failure due to careless operation
+InstallPath
+Instructions for
+Internal storage
+Invalid activation code
+Invalid format.
+Invalid page configuration output
+Invalid range.
+Invalid shortcut!
+Inverted landscape
+Inverted portrait
+It is not valid JSON data!
+It is often used to flash in img files such as boot, recovery, persist, devcfg, and dtbo. If the wrong file is imported, the phone may not be able to enter the system, or even need to be returned to the factory for repair. Make sure the selected file is valid and applicable!
+Joyose
+Keep Data
+Keep current
+Keep mode
+Keep monitor on
+Keep the current mode when switching to this application
+Keep the icon in the launcher
+Keep the modification after restart
+KeepAlive
+Kernel Version
+KernelSU/APatch
+Kill
+LOADER_USAGE_STATS
+Landscape
+Launcher icon
+Let SCENE control the screen refresh rate
+Let Scene automatically adjust LMK parameters based on your RAM capacity for enhanced multitasking (but more lag)
+License Expired
+License invalid
+License unknown
+Live Wallpaper
+Load options
+Load state
+Load: 
+Location
+Lock
+LockScreen refresh rate
+Login failed. Unknown error
+Login successfully
+Logout successful
+Logs have been dumped to
+Look for other?
+Low
+Low Battery refresh rate
+Low Battery threshold(%)
+Low battery level
+Low battery warning level
+Low brightness refresh rate
+Low brightness threshold(%)
+Low power mode
+Low power mode trigger level
+M12,4.5C7,4.5 2.73,7.61 1,12c1.73,4.39 6,7.5 11,7.5s9.27,-3.11 11,-7.5c-1.73,-4.39 -6,-7.5 -11,-7.5zM12,17c-2.76,0 -5,-2.24 -5,-5s2.24,-5 5,-5 5,2.24 5,5 -2.24,5 -5,5zM12,9c-1.66,0 -3,1.34 -3,3s1.34,3 3,3 3,-1.34 3,-3 -1.34,-3 -3,-3z
+M2,4.27 L19.73,22 L22.27,19.46 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z
+M2,4.27 L2,4.27 L4.54,1.73 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z
+M3.27,4.27 L19.74,20.74
+MANAGE_DOCUMENTS
+MANAGE_OWN_CALLS
+MASTER_CLEAR
+MEDIA_CONTENT_CONTROL
+MIIEQzCCAyugAwIBAgIJAMLgh0ZkSjCNMA0GCSqGSIb3DQEBBAUAMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDAeFw0wODA4MjEyMzEzMzRaFw0zNjAxMDcyMzEzMzRaMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBAKtWLgDYO6IIrgqWbxJOKdoR8qtW0I9Y4sypEwPpt1TTcvZApxsdyxMJZ2JORland2qSGT2y5b+3JKkedxiLDmpHpDsz2WCbdxgxRczfey5YZnTJ4VZbH0xqWVW/8lGmPav5xVwnIiJS6HXk+BVKZF+JcWjAsb/GEuq/eFdpuzSqeYTcfi6idkyugwfYwXFU1+5fZKUaRKYCwkkFQVfcAs1fXA5V+++FGfvjJ/CxURaSxaBvGdGDhfXE28LWuT9ozCl5xw4Yq5OGazvV24mZVSoOO0yZ31j7kYvtwYK6NeADwbSxDdJEqO4k//0zOHKrUiGYXtqw/A0LFFtqoZKFjnkCAQOjgdkwgdYwHQYDVR0OBBYEFMd9jMIhF1Ylmn/Tgt9r45jk14alMIGmBgNVHSMEgZ4wgZuAFMd9jMIhF1Ylmn/Tgt9r45jk14aloXikdjB0MQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEUMBIGA1UEChMLR29vZ2xlIEluYy4xEDAOBgNVBAsTB0FuZHJvaWQxEDAOBgNVBAMTB0FuZHJvaWSCCQDC4IdGZEowjTAMBgNVHRMEBTADAQH/MA0GCSqGSIb3DQEBBAUAA4IBAQBt0lLO74UwLDYKqs6Tm8/yzKkEu116FmH4rkaymUIE0P9KaMftGlMexFlaYjzmB2OxZyl6euNXEsQH8gjwyxCUKRJNexBiGcCEyj6z+a1fuHHvkiaai+KL8W1EyNmgjmyy8AW7P+LLlkR+ho5zEHatRbM/YAnqGcFh5iZBqpknHf1SKMXFh4dd239FJ1jWYfbMDMy3NS5CTMQ2XFI1MvcyUTdZPErjQfTbQe3aDQsQcafEQPD+nqActifKZ0Np0IS9L9kR/wbNvyz6ENwPiTrjV2KRkEjH78ZMcUQXg0L3BYHJ3lc69Vs5Ddf9uUGGMYldX3WfMBEmh/9iFBDAaTCK
+MIIEqDCCA5CgAwIBAgIJANWFuGx90071MA0GCSqGSIb3DQEBBAUAMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTAeFw0wODA0MTUyMzM2NTZaFw0zNTA5MDEyMzM2NTZaMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBANbOLggKv+IxTdGNs8/TGFy0PTP6DHThvbbR24kT9ixcOd9W+EaBPWW+wPPKQmsHxajtWjmQwWfna8mZuSeJS48LIgAZlKkpFeVyxW0qMBujb8X8ETrWy550NaFtI6t9+u7hZeTfHwqNvacKhp1RbE6dBRGWynwMVX8XW8N1+UjFaq6GCJukT4qmpN2afb8sCjUigq0GuMwYXrFVee74bQgLHWGJwPmvmLHC69EH6kWr22ijx4OKXlSIx2xT1AsSHee70w5iDBiK4aph27yH3TxkXy9V89TDdexAcKk/cVHYNnDBapcavl7y0RiQ4biu8ymM8Ga/nmzhRKya6G0cGw8CAQOjgfwwgfkwHQYDVR0OBBYEFI0cxb6VTEM8YYY6FbBMvAPyT+CyMIHJBgNVHSMEgcEwgb6AFI0cxb6VTEM8YYY6FbBMvAPyT+CyoYGapIGXMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbYIJANWFuGx90071MAwGA1UdEwQFMAMBAf8wDQYJKoZIhvcNAQEEBQADggEBABnTDPEF+3iSP0wNfdIjIz1AlnrPzgAIHVvXxunW7SBrDhEglQZBbKJEk5kT0mtKoOD1JMrSu1xuTKEBahWRbqHsXclaXjoBADb0kkjVEJu/Lh5hgYZnOjvlba8Ld7HCKePCVePoTJBdI4fvugnL8TsgK05aIskyY0hKI9L8KfqfGTl1lzOv2KoWD0KWwtAWPoGChZxmQ+nBli+gwYMzM1vAkP+aayLe0a1EQimlOalO762r0GXO0ks+UeXde2Z4e+8S/pf7pITEI/tP+MxJTALw9QUWEv9lKTk+jkbqxbsh8nfBUapfKqYn0eidpwq2AzVp3juYl7//fKnaPhJD9gs=
+MIUI
+MIUI Thermal
+MODIFY_PHONE_STATE
+MQSAS
+MTK
+Magisk
+Magisk Modules
+Magisk conflict warning
+Magisk module for Scene
+Magisk or KernelSU is not installed on your device, you cannot use this feature
+Magisk'Modules Repo
+Maintains the display of application manifest declarations
+Make sure to reset?
+Make the app disappear from the launcher and system app management lists, but you can still retrieve it from the Scene
+Make your choice
+Makes the app icon gray and prevents the user from opening it, system requirements for Android P+
+Manage
+Manual brightness
+Manual control
+Manual installation of OTA packages for A/B (including VAB) partitioned devices
+Margin offset(MHz)
+Max Freq
+Max PowerLevel
+Meizu
+Memory usage
+Menu
+Merge TWRP into the boot or vendor_boot. * This operation is temporarily risky
+Middle
+Min Freq
+Min PowerLevel
+Mini Monitor
+Mini performance monitor showing Scene (Amoled please worry about the screen ~)
+Mobile
+Mode change to
+Model Please do not enter symbols!
+Compatible with the model code of [应用变量 Xposed module], copy it and reopen this window to use it!
+Modified through Magisk, please restart the phone ~
+Module Author
+Module Description
+Module Name
+Module Share
+Monitor the threads that consume the most CPU resources for the current application
+More than %1$d new notifications
+Most of Scene's modifications to the system can be done through Magisk.However, you will need to allow Scene to install an included module on your phone first, and then restart your phone (manually)!
+Mount a loop device
+My Devices
+My TimingTask
+My Triggers
+NFC
+NFC_PREFERRED_PAYMENT_INFO
+NFC_TRANSACTION_EVENT
+NFC服务
+NO
+NTP server
+Navigate to year %1$s
+Need to read and write external storage rights!
+Never show
+New Password
+New notification
+Next Cycle:
+Next Step
+Next release
+Next task
+Night mode
+No Sort
+No configuration file detected, [Automatic shift] automatically disabled!
+No modification occurred.
+No options available!
+No permission to read files!
+No related app found
+No(AOSP)
+None is selected!
+None of the apps are selected!
+Not Now
+Note not set, click here to enter
+Note: Some apps specify the installation path in the manifest file, and the installation location may not be controlled by this setting
+Note: Swapfile is a disk swap technology that runs at a speed dependent on UFS storage performance. Do not use this function on a small capacity or insufficient space mobile phone, otherwise it will quickly reduce the service life of the device
+Note: the reclamation of SWAP(including ZRAM) for an old Android phone is slow (1 to 5MB/s). You are advised to clear the background to reduce SWAP occupation and save reclamation time
+Nothing has been changed!
+Notification Filtering service
+Now drag the slider to resize the Swapfile
+Now, drag the slider to resize ZRAM
+Now, let's verify some permissions…
+Now, please check [Display contents] and [touch screen] and [screen fingerprint unlock] and [Passcode unlock] Whether everything is working properly
+
+If you don't click [Confirm] before the countdown ends, Scene will automatically restore the resolution and DPI!
+OCR + Camera
+OK, It is recommended to restart your phone once!
+OK, Please restart your phone.
+OK, The MAC has been modified
+OK, if you want your phone to automatically turn on this feature after reboot, please allow Scene to boot itself!
+OK, memory reclamation is over
+OP Spent
+OPPO
+OS Version
+Official
+Old people think it's great
+Once
+OnePlus 12
+Only some devices support bypass power supply
+Oops, Error code:
+Open the application to automatically perform operations
+Open the device's network debugging port, so that developers can connect the computer without a data cable, do not open this option in a public WIFI network environment!
+Operation complete!
+Operation completed!
+Operation failed, calculating capacity error!
+Optional features
+Options for ColorOS, RealmeUI
+Options for Flyme
+Options for MIUI, HyperOS
+Options for MTK'Soc
+Options for Qualcomm/Snapdragon'Soc
+Options for developers
+Options for vivo
+Options related to the interface display or screen
+Order
+Other Settings
+Other account
+Other miscellaneous features
+Out of range: %1$s
+Outside
+Outside(Uperf)
+Outstanding performance
+Overview
+Overwrite configuration file
+PD Quick charge has been activated
+PD Quick charge is not activated
+PERSISTENT_ACTIVITY
+PJD110@OnePlus@OnePlus@PJD110@OP5929L1
+PROCESS_OUTGOING_CALLS
+Package Name
+PackageName
+Page loaded successfully
+Page loading failure
+Parse wpa_supplicant.conf or wificonFigStore.xml in the /data/misc/wifi directory
+Parsing configuration
+Password verify
+Password: 
+Paste/enter the sh script to execute here
+Path
+Pause execution of cached apps. This feature comes from using Google AOSP, and may not be applicable to Chinese localized custom ROMs.
+Pay attention to the
+Peak value
+Pedestal
+Pedestal mode
+Perf Monitor
+Perform dex2oat reset, like reinstalling the application
+Performance
+Performing an operation……
+Period
+Permanent authorization lost
+Permanent authorization means that a certain device can use the ROOT mode indefinitely, but it does not imply that all devices associated with this account have permanent authorization. Losing permanent authorization after replacing the device or motherboard is an expected outcome.
+Permanently delete these backup files?
+Play games to pass the time
+Please activate it in system Settings[Scene AccessibilityService]
+Please allow Scene to display the application overlay first
+Please authorize Scene to modify system settings first!
+Please check the functionality of your device
+Please check whether the network is available and whether the Scene is updated to the latest version
+Please choose
+Please enter a value
+Please enter color
+Please enter the DPI
+Please enter the app that needs to record frame rate and click the small button showing [number] at the top right of the screen to start recording frame rate!
+Please enter your user name/password
+Please go back to [Tuner] and enable the [Automatic shift]
+Please log in first
+Please press and hold to select a directory
+Please select
+Please select Application
+Please select a color
+Please select a directory
+Please select file
+Please select the device you want to remove
+Please set the SWAP size first!
+Please wait patiently…
+Please wait while adjusting…
+Please wait while executing…
+Please wait, the last operation is not finished!
+Please wait…
+Plenty of memory, no need to clean up!
+Pop up at the top of the screen when you receive a notification
+Pop-up notification
+Popup/Window
+Portrait
+Power + Camera
+Power / Time
+Power Stats
+Power aware
+Power consumption record, low power
+Power limit capacity(%)
+PowerSave
+Powersave
+Precedence over ZRAM usage
+Precision monitor
+Preference
+Prime Cores Governor
+Priority
+Pro has been activated, Recommend to restart Scene!
+Pro mode
+Pro(Account)
+Pro(Alpha)
+Pro(Permanent)
+Pro(Trial)
+Process Killer
+Process Manager is not compatible with your phone!
+Processes
+Processes Monitor
+Profile update
+Profile-Balance
+Profile-Fast
+Profile-Performance
+Profile-Powersave
+Purchase
+Purchase | Payment
+Qualcomm/Snapdragon
+Quick start
+Quickly Grant
+Quickly grant
+Quickly（Android7.0+）
+REORDER_TASKS
+REQUEST_COMPANION_RUN_IN_BACKGROUND
+REQUEST_COMPANION_USE_DATA_IN_BACKGROUND
+REQUEST_PASSWORD_COMPLEXITY
+ROM .zip location
+ROOT mode
+ROOT permission
+Raise the CPU temperature threshold to 105°C.
+Range end,
+Range start,
+Read from SWAP: 
+Ready to parse configuration
+Reboot
+Reboot the system screen without rebooting the system (possibly causing bugs)
+Receiver
+Recommended apps
+Recover
+Recycling Swapfile
+Recycling ZRAM
+Red myopia
+Refresh rate display
+Refresh rate when not operating the phone
+Refresh rate when the screen brightness is low
+Refresh rate when you touch the screen or press a key
+Refresh rate while running the game
+Register/Login
+Reinstall the application
+Reinstall the application and restore the backup data
+Remote ADB debugging
+Remove ! and ×
+Remove %1$s
+Remove it from the list and defrost it
+Removes temperature and frame rate restrictions for the current device(For ColorOS/RealmeUI Only)
+Removes temperature and frame rate restrictions for the current device(For Meizu Only)
+Rendering……
+Repeat the refresh rate setting to reduce the probability of being overwritten by the system
+Replace the original file with the modified content
+Replace to /data/vendor/thermal, no need to restart the phone immediately effective. Configuration according to the system temperature control file, generated by the program automatically processing, please ensure that your system comes with temperature control is the official original version!
+Reserved after restart
+Reset configuration
+Reset password
+Resolution
+Rest Settings
+Restart
+Restart after switchover
+Restart to 9008 mode for some Qualcomm models available
+Restart to Fastboot mode
+Restart to recover emergency mode
+Restore
+Restore after restart
+Restore apps and data
+Restore data
+Restore selected
+Restore selected %d applications and permission Settings (if backed up)?
+Restore the app
+Restore the backup
+Restore the backup data for this application
+Restore to default
+Restricted
+Resume charge
+Retain settings after restart the phone
+Retry
+Rollback to the initial system version
+Rotate
+Run FSTRIM
+Run ended, but an error occurred
+Run out of exchanges
+Run out of life
+Running services
+Running state
+SCENE + Game center
+SCENE Default
+SCENE-AccessibilityService
+SEND_RESPOND_VIA_MESSAGE
+SEND_SMS
+SET_WALLPAPER_HINTS
+SIGNAL_PERSISTENT_PROCESSES
+SMS_FINANCIAL_TRANSACTIONS
+SSID: 
+START_VIEW_PERMISSION_USAGE
+STATUS_BAR
+SUU
+SWAP Control
+Save
+Save failed, please check whether ROOT permission has been granted, and whether the file is locked!
+Saved WIFI records
+Scene - AccessibilityService closed！
+Scene Plan task completed
+Scene Plan tasks
+Scene autoregulation requires this service
+Scene integrated Busybox does not support your current system, Download and install Busybox yourself!
+Scene'AccessibilityService have been disabled!
+Scene'module
+Scene-QuickSwitch
+Scope
+Screen OFF
+Screen OFF, No data
+Screen ON
+Screen ON, No data
+Screen Test
+Screen cast
+Screen orientation
+Screen rotation
+ScreenOFF
+ScreenON
+Script content cannot be empty!
+Script executor
+Script file loss
+
+Script output
+Scrolling Active time(毫秒)
+Search + AI
+Search name
+Search permission Name
+Search process name
+Security codes
+See the Google Security Code page for authorizing logins to new devices
+Select All
+Select a Date
+Select a Date Range
+Select a template
+Select dex2oat compilation mode
+Select the application backup directory
+Select the configuration source directory
+Select the file?
+Select working Mode
+Selected date
+Series double cell
+Service
+Set CPU control parameters…
+Set ZRAM capacity…
+Set scheduling policies for each app
+Set the hidden status bar icon
+Set the low battery level and the level that triggers the low battery mode
+Set the screen brightness forcibly
+Share Scene
+Shared by users
+Sharer(UID)
+Sharpen text and increase contrast to make it easier to see
+Shortcut
+Shortcut missing
+Show More
+Show alert box on every app crash
+Show as: 
+Show dropdown menu
+Show password
+Shows running processes, sorted by CPU usage
+Shutdown
+Size
+Skip
+Skip AD
+Slot
+Slow down, the world is beautiful
+Some apps cannot run if they are migrated to the system directory.
+In addition, you need to unlock the System partition, or install Magisk(19.3+).
+
+After the transfer, please restart the phone!
+Some phones will have dynamic CPU parameters that cause customized values to be overwritten quickly, in addition to temperature control that will limit you from cranking up the CPU frequency.
+Sorry
+Sorry, ROOT permission is not obtained
+Sorry, your Linux kernel does not support this feature.
+Source/Author:
+Specifies the direction of the screen when using this application
+Spent
+Start
+Start date
+Start date – %1$s
+Start date – End date
+Start downloading file
+Start reclaiming a little memory(Long press to recycle more)
+Start running
+Start the background compilation. Please check the notification to know the progress.
+Starting an app…
+Startup failed. Please try again
+State
+Statistical records have been cleared
+Statistics
+Step charging
+Stop charge
+Stop charging
+Stop charging at %d%%, resume below %d%%
+Stop charging when the specified battery level is reached 
+
+ Note: Long-term use may cause incorrect battery level display
+Stop(Android)
+Storage sandbox
+Strict mode
+Succeeded in applying the configuration~
+Successful
+Sufficient memory has been freed by ZRAM write back
+Sum +%.2fWh
+Sundry
+SuperSU
+Swap is heavily used (%sMB) and is difficult to recycle in a short time.
+So you need to restart the phone to complete this operation, please make sure your important data is saved!!
+Swapfile ahead of ZRAM
+Swaps
+Switch Core
+Switch HWUI rendering engine, this feature only supports Android O(8.x), Android P(9.0)
+Switch [su]
+Switch to calendar input mode
+Switch to new device
+Switch to text input mode
+Synchronize timeout. Ensure that the network connection is normal
+Synchronous activation state
+System
+System Background
+System Default
+System version too high
+TRANSMIT_IR
+TWRP inject for AB/VAB
+Tab
+Talk
+Tap Active duration(ms)
+Tap to switch to selecting a day
+Tap to switch to selecting a year
+Task canceled
+Task completely
+Temperature
+Temperature / Time
+Temperature Monitor
+Temperature aware
+Test Run
+Text Editor
+The AccessibilityService configuration has been updated~
+The AccessibilityService is faulty. Please reactivate it!
+The App has been uninstalled!
+The DPI must > 96. 0 indicates the default value
+The Magisk operation failed.
+The Module ID is required
+The Swapfile is created, Time consuming %ds, Average write speed: %dMB/s
+The amount of duration you remain active after triggering a scroll
+The amount of time that is determined to be active after tap the screen
+The application cannot be restored in base mode. Switch to ADB/ROOT mode or execute the following code through ADB shell:
+The application disappears from the launcher and cannot be started, but is still displayed in the application management list of the system
+The automatic optimization was unsuccessful
+The backup file %s was not found
+The battery is too low, please charge!
+The bypass power supply is activated only when the battery temperature reaches the threshold and the CPU temperature is no less than 80℃.
+The closer the system is to AOSP, the better
+The command name must be unique
+The command with the same name already exists.
+The configuration parameters have been updated!
+The content format is incorrect and cannot be saved!
+The conversion code has been used up. No more devices can be activated.
+The copied model information is detected. Procedure: 
+
+$copyData
+
+Whether to use it immediately?
+The current settings are automatically applied after the phone is restarted 
+ (need to allow Scene power-on self-start)
+The default margin for FAS Lite is 240 to 300 MHz (depending on the processor model). Fine-tuning the margin can affect energy consumption or performance.
+The default path is /data/swapfile and cannot be changed
+The device SN is not obtained
+The device actively decides whether to activate USB-PD or not, no need to change it manually.
+The device will reboot in 5 seconds~
+The entered MAC address is invalid, the format should be like a0:c0:9d:8b:95:01
+The entered color value is invalid, only a format like #ff88aa00 is supported
+The exchange code was used successfully, but there was an error when activating the device. The following is the detailed error information. You can contact the developer with screenshots(Email:1191634433@qq.com)
+The following was added to the application of Freezer, The shortcut has been lost, Do you want to recreate it now?
+The foreground app changed, Frame rate recording finished
+The hover window position is locked. You can also [long press] this icon to make the hover window inoperable
+The monitor suspension window remains open in standby, which may increase power consumption
+The operation has been completed through Magisk, please restart the phone ~
+The order does not exist?
+The points have not increased.
+The refresh rate when staying on the lock screen
+The refresh rate when the battery is low
+The refresh rate when triggering a gesture or touch the Launcher
+The selected application has been uninstalled
+The selected file has been deleted, please re-select!
+The selected file is invalid (should be a *.img file)!
+The selected file was not found!
+The self-start script is executing…
+The self-start task is not executed
+The specified configuration file does not exist or has no read permission
+The specified item has been lost
+The statistics here are as follows: ring each application foreground running average battery [current|temperature], Does not mean the [temperature | electricity] all the applications!
+
+You need to activate the AccessibilityService and keep the Scene running in the background. If there is still no recorded data, please try to calibrate the current unit!
+The system adjusts the upper limit of charging speed in stages according to the battery capacity, which helps protect the battery life
+The system does not support or the directory is damaged. The configuration cannot be applied!
+The system increases the CPU frequency within a short period of time according to the user's operation, which greatly improves the fluency
+The system version does not match
+The system version is too early.
+The target application has been uninstalled
+The trial period has ended and you need to purchase the professional version to use ROOT mode
+The value cannot be empty
+Theme Color
+There are no available optimization items, and Scene has not made any changes
+There are no files in this directory!
+There are no parameters to change!
+There have been some mistakes
+There is a compilation instruction in progress.
+There is not enough SWAP space for automatic reclamation!
+Thermal Editor
+Thermal config switch
+These applications could not be recovered
+These are some of the swappiness, watermark_scale adjustments
+Third party application related options
+This activity cannot be started
+This change takes effect after restarting the phone
+This configuration does not work on the current device
+This configuration focuses more on performance and fluency
+This configuration provides extreme performance and speed
+This configuration tends to reduce heat and power
+This exchange code can be used %d times.%d has been used to activate the following devices:
+This feature can only be used in ADB mode
+This feature does not support adding shortcuts
+This feature is locked
+This feature is not supported on your device!
+This feature is only available in ADB/ROOT mode
+This feature only supports Android N (7.0) or higher!
+This feature only works on systems with SDK %d
+This feature runs only on systems with SDK %d ~ %d
+This file name does not appear to be a temperature control configuration file ~
+This function can be used only in ROOT mode
+This function does not support adding shortcuts
+This is the device you have activated before, this activation does not consume the valid times of exchange code.
+This is the device you have activated before, this activation does not consume the valid times of exchange code.However, an error occurred when activating the device. The following is the detailed error information. You can contact the developer with a screenshot(Email:1191634433@qq.com)
+This option is only available for the MIUI13 launcher
+This page may require a virtual private network to be accessed normally in China.
+This will clear your [performance tuning, manual brightness, screen rotation, memory (Cgroup), auto boost, performance monitor] options for individual app configurations!
+This will replace all the content in the editing box. Are you sure you want to continue?
+This will reset all configurations (not limited to the content being edited), and roll back to the system's built-in version. Are you sure that's the case?
+Thread Monitor
+Thread statistics
+Threshold (℃)
+Through the graphical interface to set the parameters of each mode
+Time in state
+TimeSU
+Timing
+Tips
+Tips:
+Increase this value and swap will be more active
+Title
+To delete the battery logs, restart the phone immediately. Do you want to continue?
+To enter edit mode, long press the icon to drag the position
+To export a block image, you need to make sure that you have enough storage space. Otherwise, the exported file may be broken and invalid.
+To kill the process, click it again
+To pay for
+To start the SWAP…
+Toast通知
+Toggle night mode
+Toggles the frozen state of this app
+Top App
+Transfer to system
+Translation
+Tuner
+Turn on charging acceleration…
+Turn this option off to disable the App security scanner
+Turn this option off to temporarily disable Google services framework to save power
+Type
+UFS storage life
+UI/Display
+USB-PD
+USE_FULL_SCREEN_INTENT
+USE_SIP
+Unable to activate: 
+Unable to create shortcut, may not have permission
+Unable to get details, the process may have exited!
+Unable to launch
+Unable to recover an application
+Unable to start activity~
+Unfreeze all
+Unfreeze all apps and clear this list
+Unfreeze all apps in the current list
+Unfreeze the application through Scene: 
+Unfrozen applications √
+Uninstall
+Uninstall ?
+Uninstall and keep data for this application
+Do not check if you are planning to downgrade this app or install a different signed version!
+Uninstall only from the current user, other users can continue to use
+Uninstall the app
+Uninstall the app (if it can be uninstalled)
+Uninstall the selected app
+Uninstall the update
+Uninstall(Current user)
+Unknow
+Unknown
+Unknown error: 
+Unknown state
+Unlogged account
+Up time
+Update logs and a complete description of the module
+Updated
+Uperf variant, More emphasis on performance
+Upgrade badge
+Use ColorMatrix to change the appearance of the screen
+Use Daemon to keep AccessibilityService active
+Use FAS to reduce game power consumption
+Use ForegroundService to keep the Scene from sleeping as much as possible
+Use an auxiliary governor to suppress processor performance and power consumption while running games
+Use exchange code
+Use of the Vulkan-based HWUI rendering engine, which is a new feature of Android Q and can lead to serious compatibility errors and even system corruption
+Use only when zRAM runs out
+Use settings/peak_refresh_rate to switch the refresh rate, which can be easily overwritten by the system
+Use: %1$s
+Used in conjunction with ZRAM
+User
+User rating
+V2324A@vivo@vivo@PD2324@PD2324
+V2EX
+VM parameters
+VPN服务
+Verify
+Verify or exchange
+Version Code
+Version Name
+View and manage paid content you subscribe to on the Play Store
+View details
+View the current value of the temperature sensors
+View the saved WIFI
+View thread load statistics
+Virtual key/Full screen device
+Visit the Git for the fas-rs (designed by shadow3) project, download the Release version and install it via Magisk Manager, reboot your phone and it will work with Scene!
+Visit the Git of the Uperf (designed by yc9559), download the Release version and install it via Magisk Manager, and then reboot your phone to use it with Scene.
+Visit the Git of the Uperf (modified by Ginyan Engineering to improve the performance of the game) project, download the Release version and install it via Magisk Manager, and then reboot your phone to use it with Scene.
+Volume/Mute
+WRITE_GSERVICES
+Wait for a timeout, Make sure your Root manager is running in the background and try again!
+
+Make sure you don't prevent the authorization Manager (SuperSu, Magisk Manager, etc.) from starting itself, And grant background pop-up window, display superimposed window permissions.
+If no authorization dialog box is displayed, restart the phone and try again.
+
+Waiting for the next release(SCENE9)
+Want to overwrite an existing command with the same name?
+Warn: SCENE FAS keeps track of on-screen content updates in real time, but can't distinguish between game content or [notifications] or other [floating windows] updates. It's important to reduce interference to improve FAS stability
+Warning
+Warning: %s and %s are different data. To avoid causing malfunctions, Scene has refused to import.
+Warning: Changing the resolution or DPI may cause touch failure, or the interface is mispositioned and cannot operate normally!
+Warning: Modifying the model may cause you to fail to boot, or some features cannot be used!
+Warning: The data of SmartP.db and teg_config.db are not interchangeable. To avoid causing malfunctions, Scene has refused to import.
+Warning: This is an experimental feature and may cause damage to the system or equipment!
+WeChat Scanner + Alipay Scanner
+WeChatPay + Alipay
+When a start application process is detected, it is allowed to briefly exceed the frequency upper limit of the current gear (mode)
+When the battery level exceeds 10%, charging via USB or low-speed chargers is prohibited
+When the phone screen is off, Scene will stop recording the battery status to reduce power consumption, shown as a gray dotted line in the chart.
+When the temperature is higher than this value, the bypass power supply is activated
+When you block notifications, the Scene automatically clears new notifications, which may cause missed messages
+When you go to this app, Switch to the mode specified by the [Global Default]
+When you go to this app, switch to [Efficiency] mode
+When you go to this app, switch to [Performance] mode
+When you go to this app, switch to the [Balance] mode
+When you go to this app, switch to top [Extreme] mode
+Whether to download files?
+Why don't you try Scene? I think it's great. Here it is:
+ http://vtools.omarea.com/
+Written to SWAP: 
+Xiaomi
+Xiaomi 14
+Xposed Features
+Xposed global
+YES
+Yes
+You are using a scheduling configuration provided by another author
+You can customize the DisplayModeID corresponding to 120, 90, 60Hz, If you don't know it, don't change it. The default value -1 indicates that the program automatically matches
+You can customize the MAC address of the WIFI network card of a mobile phone, which is applicable only to some devices
+You can customize the MAC address of the WIFI network card of your mobile phone. It supports only some devices and is suitable for Android Q+
+You can use most of the view function and some of the modify function
+You can use part of the view function
+You can view the task progress and logs in the system notification center
+You can't kill the Scene here!
+You cannot confirm whether the configuration is successfully applied. Please check logs or verify the validity of the configuration by using dump thermal-engine.
+You cannot enable this feature until a valid scheduling configuration is installed
+You have installed Magisk Manager, it is recommended to download the Enhancement Module to make SWAP control more reliable, which serves the main purpose:
+You have installed the scheduling configuration provided by other authors (in /data/powercfg.sh), and changing the configuration source requires removing it first. Do you want to remove it now and reboot the phone?
+You have selected %d apps and you want to change their status to?
+You haven't created any actions yet
+You haven't even opened the file yet!
+You may have entered an invalid exchange code!
+You may need to manually remove shortcuts that have been added!
+You need root mode to save
+You need the Read/Write external Storage permission to use the system wallpaper as the software background
+You need to enable
+You need to restart the SCENE for it to work
+You need to restart the phone to restore the default LMK parameters!
+You need to restart your phone
+Your account(email)
+ZRAM Writeback
+Writeback dev: %s
+Written back: %dMB
+Total read: %dMB
+Total writeback: %dMB
+ZRAM ahead of Swapfile
+ZRAM is in use and the compression algorithm cannot be changed at this time.
+
+To make your Settings take effect, click the Adjust button below
+ZRAM is one way to implement SWAP. Improve multitasking by compressing data in memory..
+ZRAM is used in the same order as Swapfile
+ZRAM stats
+ZRAM typically has compression rates between 20 and 45%
+Zen mode
+Zram is used after Swapfile.This is a bad idea, the performance will be poor.
+[Automatic shift] is turned off, Scene will not adjust performance based on the foreground application, only settings such as [Location Services, Brightness] will work.
+[Backup
+[ClearCache
+[ClearData
+[Compile
+[Copy
+[Delete
+[Disable
+[Enable
+[Hide
+[Hide/Uninstalled]Apps
+[Install
+[Link
+[Module]System self-rescue
+[Module]Temperature controlled removal
+[Recommended] Swapfile is used after Zram.
+[Restore
+[Show
+[Skip
+[Uninstall
+activated
+adjust
+algorithm
+android
+bin.mt.plus
+browse
+ceui.lisa.pixiv
+ch.deletescape.lawnchair.plah
+cn.missfresh.application
+com.absinthe.libchecker
+com.ak.mi
+com.alipay.mobile.scan.as.main.MainCaptureActivity
+com.android.camera
+com.android.documentsui
+com.android.launcher
+com.android.packageinstaller
+com.android.permissioncontroller
+com.android.quicksearchbox
+com.android.settings
+com.android.systemui
+com.android.vending
+com.android.voicemail.permission.ADD_VOICEMAIL
+com.android.voicemail.permission.READ_VOICEMAIL
+com.android.voicemail.permission.WRITE_VOICEMAIL
+com.android.vpndialogs
+com.android.wallpapercropper
+com.autonavi.minimap
+com.baidu.BaiduMap
+com.bbk.launcher2
+com.bst.airmessage
+com.c4x.roundcorner
+com.chaozh.iReaderFree
+com.coloros.backuprestore
+com.coloros.smartsidebar
+com.cyngn.screencast
+com.dna.tools
+com.dragon.read
+com.dundastech.sqlitemasterlight
+com.duokan.free
+com.etao.feimagesearch.capture.CaptureActivity
+com.futuremark.dmandroid.application
+com.gamebench.metricscollector
+com.google.android.apps.nexuslauncher
+com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior
+com.google.android.material.behavior.HideBottomViewOnScrollBehavior
+com.google.android.material.bottomsheet.BottomSheetBehavior
+com.google.android.material.theme.MaterialComponentsViewInflater
+com.google.android.material.transformation.FabTransformationScrimBehavior
+com.google.android.material.transformation.FabTransformationSheetBehavior
+com.google.android.packageinstaller
+com.goseet.vidtrim
+com.gvsoft.gofun
+com.handsgo.jiakao.android
+com.heytap.speechassist
+com.hskj.palmmetro
+com.ijsoft.socl
+com.ioncannon.cpuburn.gpugflops
+com.ioncannon.memlatency
+com.jd.lib.scan.lib.zxing.client.android.CaptureActivity
+com.jd.lib.scan.lib.zxing.client.android.NewCaptureActivity
+com.kmxs.reader
+com.lbe.security.miui
+com.mediatek.expert.mtkcamhelper
+com.meizu.datamigration
+com.meizu.flyme.launcher
+com.mfashiongallery.emag
+com.mi.android.globallauncher
+com.miHoYo.Yuanshen
+com.miHoYo.bh3.wdj
+com.miHoYo.cloudgames.ys
+com.miHoYo.ys.bilibili
+com.miHoYo.ys.mi
+com.microsoft.launcher
+com.mihoyo.bh3
+com.mihoyo.bh3.mi
+com.mihoyo.bh3.uc
+com.mihoyo.hyperion
+com.miui.aod
+com.miui.backup
+com.miui.contentextension
+com.miui.freeform
+com.miui.home
+com.miui.huanji
+com.miui.hybrid
+com.miui.notification
+com.miui.packageinstaller
+com.miui.securityadd
+com.miui.securitycenter
+com.miui.systemAdSolution
+com.miui.touchassistant
+com.miui.weather2
+com.motorola.ccc.ota
+com.motorola.launcher3
+com.mxtech.videoplayer.ad
+com.mxtech.videoplayer.pro
+com.nearme.gamecenter
+com.netease.dwrg
+com.netease.hyxd
+com.netease.moba.aligames
+com.netease.mrzh
+com.netease.mrzh.aligames
+com.niksoftware.snapseed
+com.omarea.filter
+com.omarea.gesture
+com.omarea.scene
+com.omarea.vaddin
+com.omarea.vtools
+com.omarea.vtools.CreateShortcut
+com.omarea.vtools.Dex2oatCompact
+com.omarea.vtools.EverythingCompile
+com.omarea.vtools.ResetCompile
+com.omarea.vtools.SpeedCompile
+com.omarea.vtools.SpeedProfileCompile
+com.oneplus.hydrogen.launcher
+com.oplus.ota
+com.oplus.pscanvas
+com.oppo.launcher
+com.pinguo.edit.sdk
+com.pittvandewitt.viperfx
+com.primatelabs.banff
+com.projectkr.shell
+com.pubg.newstate
+com.pupumall.customer
+com.qidian.QDReader
+com.qiyi.video
+com.qiyi.video.pad
+com.rarlab.rar
+com.reveny.nativecheck
+com.ruqi.travel
+com.samsung.agc.gcam84
+com.samsung.android.MtpApplication
+com.samsung.android.app.aodservice
+com.samsung.android.app.assistantmenu
+com.samsung.android.app.cocktailbarservice
+com.samsung.android.game.gametools
+com.sankuai.meituan
+com.sdu.didi.psnger
+com.sec.app.screenrecorder
+com.sf.activity
+com.slanissue.apps.mobile.erge
+com.speedsoftware.rootexplorer
+com.stupeflix.replay
+com.superpaninbros.glng
+com.tencent.aelight.camera.aebase.QIMCameraCaptureActivity
+com.tencent.cldts
+com.tencent.gamehelper.smoba
+com.tencent.ig
+com.tencent.lolm
+com.tencent.map
+com.tencent.mm.plugin.appbrand.launching.AppBrandLaunchProxyUI
+com.tencent.mm.plugin.appbrand.ui.AppBrandLauncherUI
+com.tencent.mm.plugin.recordvideo.activity.MMRecordUI
+com.tencent.mm.plugin.scanner.ui.BaseScanUI
+com.tencent.mm:appbrand
+com.tencent.mm:toolsmp
+com.tencent.mobileqq
+com.tencent.mobileqq.olympic.activity.ScanTorchActivity
+com.tencent.tmgp.pubgm
+com.tencent.tmgp.pubgmhd
+com.tencent.tmgp.pubgmhdce
+com.tencent.tmgp.sgame
+com.tencent.tmgp.sgamece
+com.tencent.tmgp.speedmobile
+com.tencent.weread
+com.tencent.wework.login.controller.LoginScannerActivity
+com.termux
+com.teslacoilsw.launcher
+com.topjohnwu.magisk
+com.v2ray.ang
+com.wandoujia.phoenix2
+com.waterdaaan.cpufloat
+com.wn.app.np
+com.x7890.shortcutcreator
+com.xiaomi.gamecenter.sdk.service
+com.youdao.note
+com.zbar.lib
+com.zte.mifavor.launcher
+d
+details >
+dev.nick.app.screencast
+dex2oat compile
+dex2oat compile……
+dex2oat reset……
+dov.com.qq.im.QIMCameraCaptureActivity
+email
+eu.chainfire.perfmon
+eu.chainfire.supersu
+experimental
+fail to modify!
+failure
+failure!
+free version
+general
+get-up time
+https://vtools.oss-cn-beijing.aliyuncs.com/addin/swap-controller-4.2.4.zip
+ignore this app
+inactive
+ioncannon.com.andspecmod
+ioncannon.com.anspec17
+jp.pxv.android
+kr.clpeak
+kt.com.fcbox.hiveconsumer.app.business.scan.ScanActivity
+later
+learn more
+lmk optimization
+log out
+logcat -d To the specified location
+logcat dump
+m
+magisk su -mm
+make.more.r2d2.cellular_z
+me.ele
+mqsas
+net.oneplus.h2launcher
+net.oneplus.launcher
+no record
+not activated
+not available
+org.codeaurora.snapcam
+org.lineageos.trebuchet
+org.meowcat.edxposed.manager
+org.mokee.lawnchair
+org.swiftapps.swiftbackup
+org.telegram.messenger
+org.thunderdog.challegram
+org.videolan.vlc
+password
+principle >
+res/anim-v21/design_bottom_sheet_slide_in.xml
+res/anim-v21/design_bottom_sheet_slide_out.xml
+res/anim-v21/mtrl_bottom_sheet_slide_in.xml
+res/anim-v21/mtrl_bottom_sheet_slide_out.xml
+res/anim/abc_fade_in.xml
+res/anim/abc_fade_out.xml
+res/anim/abc_grow_fade_in_from_bottom.xml
+res/anim/abc_popup_enter.xml
+res/anim/abc_popup_exit.xml
+res/anim/abc_shrink_fade_out_from_bottom.xml
+res/anim/abc_slide_in_bottom.xml
+res/anim/abc_slide_in_top.xml
+res/anim/abc_slide_out_bottom.xml
+res/anim/abc_slide_out_top.xml
+res/anim/abc_tooltip_enter.xml
+res/anim/abc_tooltip_exit.xml
+res/anim/activity_close_enter.xml
+res/anim/activity_close_exit.xml
+res/anim/activity_open_enter.xml
+res/anim/activity_open_exit.xml
+res/anim/btn_checkbox_to_checked_box_inner_merged_animation.xml
+res/anim/btn_checkbox_to_checked_box_outer_merged_animation.xml
+res/anim/btn_checkbox_to_checked_icon_null_animation.xml
+res/anim/btn_checkbox_to_unchecked_box_inner_merged_animation.xml
+res/anim/btn_checkbox_to_unchecked_check_path_merged_animation.xml
+res/anim/btn_checkbox_to_unchecked_icon_null_animation.xml
+res/anim/btn_radio_to_off_mtrl_dot_group_animation.xml
+res/anim/btn_radio_to_off_mtrl_ring_outer_animation.xml
+res/anim/btn_radio_to_off_mtrl_ring_outer_path_animation.xml
+res/anim/btn_radio_to_on_mtrl_dot_group_animation.xml
+res/anim/btn_radio_to_on_mtrl_ring_outer_animation.xml
+res/anim/btn_radio_to_on_mtrl_ring_outer_path_animation.xml
+res/anim/design_snackbar_in.xml
+res/anim/design_snackbar_out.xml
+res/anim/dialog_enter.xml
+res/anim/dialog_exit.xml
+res/anim/dialog_fade_in.xml
+res/anim/dialog_fade_out.xml
+res/anim/input_method_enter.xml
+res/anim/input_method_exit.xml
+res/anim/mtrl_card_lowers_interpolator.xml
+res/anim/task_close_enter.xml
+res/anim/task_close_exit.xml
+res/anim/task_open_enter.xml
+res/anim/task_open_exit.xml
+res/anim/toast_enter.xml
+res/anim/toast_exit.xml
+res/animator-v21/design_appbar_state_list_animator.xml
+res/animator/design_fab_hide_motion_spec.xml
+res/animator/design_fab_show_motion_spec.xml
+res/animator/fragment_enter.xml
+res/animator/fragment_exit.xml
+res/animator/mtrl_btn_state_list_anim.xml
+res/animator/mtrl_btn_unelevated_state_list_anim.xml
+res/animator/mtrl_card_state_list_anim.xml
+res/animator/mtrl_chip_state_list_anim.xml
+res/animator/mtrl_extended_fab_change_size_motion_spec.xml
+res/animator/mtrl_extended_fab_hide_motion_spec.xml
+res/animator/mtrl_extended_fab_show_motion_spec.xml
+res/animator/mtrl_extended_fab_state_list_animator.xml
+res/animator/mtrl_fab_hide_motion_spec.xml
+res/animator/mtrl_fab_show_motion_spec.xml
+res/animator/mtrl_fab_transformation_sheet_collapse_spec.xml
+res/animator/mtrl_fab_transformation_sheet_expand_spec.xml
+res/color-v23/abc_btn_colored_borderless_text_material.xml
+res/color-v23/abc_btn_colored_text_material.xml
+res/color-v23/abc_color_highlight_material.xml
+res/color-v23/abc_tint_btn_checkable.xml
+res/color-v23/abc_tint_default.xml
+res/color-v23/abc_tint_edittext.xml
+res/color-v23/abc_tint_seek_thumb.xml
+res/color-v23/abc_tint_spinner.xml
+res/color-v23/abc_tint_switch_track.xml
+res/color/abc_background_cache_hint_selector_material_dark.xml
+res/color/abc_background_cache_hint_selector_material_light.xml
+res/color/abc_hint_foreground_material_dark.xml
+res/color/abc_hint_foreground_material_light.xml
+res/color/abc_primary_text_disable_only_material_dark.xml
+res/color/abc_primary_text_disable_only_material_light.xml
+res/color/abc_primary_text_material_dark.xml
+res/color/abc_primary_text_material_light.xml
+res/color/abc_search_url_text.xml
+res/color/abc_secondary_text_material_dark.xml
+res/color/abc_secondary_text_material_light.xml
+res/color/checkbox_themeable_attribute_color.xml
+res/color/design_box_stroke_color.xml
+res/color/design_error.xml
+res/color/design_icon_tint.xml
+res/color/material_on_background_disabled.xml
+res/color/material_on_background_emphasis_high_type.xml
+res/color/material_on_background_emphasis_medium.xml
+res/color/material_on_primary_disabled.xml
+res/color/material_on_primary_emphasis_high_type.xml
+res/color/material_on_primary_emphasis_medium.xml
+res/color/material_on_surface_disabled.xml
+res/color/material_on_surface_emphasis_high_type.xml
+res/color/material_on_surface_emphasis_medium.xml
+res/color/material_on_surface_stroke.xml
+res/color/material_slider_active_tick_marks_color.xml
+res/color/material_slider_active_track_color.xml
+res/color/material_slider_halo_color.xml
+res/color/material_slider_inactive_tick_marks_color.xml
+res/color/material_slider_inactive_track_color.xml
+res/color/material_slider_thumb_color.xml
+res/color/mtrl_bottom_nav_colored_item_tint.xml
+res/color/mtrl_bottom_nav_colored_ripple_color.xml
+res/color/mtrl_bottom_nav_item_tint.xml
+res/color/mtrl_bottom_nav_ripple_color.xml
+res/color/mtrl_btn_bg_color_selector.xml
+res/color/mtrl_btn_ripple_color.xml
+res/color/mtrl_btn_stroke_color_selector.xml
+res/color/mtrl_btn_text_btn_bg_color_selector.xml
+res/color/mtrl_btn_text_btn_ripple_color.xml
+res/color/mtrl_btn_text_color_selector.xml
+res/color/mtrl_calendar_item_stroke_color.xml
+res/color/mtrl_calendar_selected_range.xml
+res/color/mtrl_card_view_foreground.xml
+res/color/mtrl_card_view_ripple.xml
+res/color/mtrl_chip_background_color.xml
+res/color/mtrl_chip_close_icon_tint.xml
+res/color/mtrl_chip_ripple_color.xml
+res/color/mtrl_chip_surface_color.xml
+res/color/mtrl_chip_text_color.xml
+res/color/mtrl_choice_chip_background_color.xml
+res/color/mtrl_choice_chip_ripple_color.xml
+res/color/mtrl_choice_chip_text_color.xml
+res/color/mtrl_error.xml
+res/color/mtrl_fab_bg_color_selector.xml
+res/color/mtrl_fab_icon_text_color_selector.xml
+res/color/mtrl_fab_ripple_color.xml
+res/color/mtrl_filled_background_color.xml
+res/color/mtrl_filled_icon_tint.xml
+res/color/mtrl_filled_stroke_color.xml
+res/color/mtrl_indicator_text_color.xml
+res/color/mtrl_navigation_item_background_color.xml
+res/color/mtrl_navigation_item_icon_tint.xml
+res/color/mtrl_navigation_item_text_color.xml
+res/color/mtrl_on_primary_text_btn_text_color_selector.xml
+res/color/mtrl_outlined_icon_tint.xml
+res/color/mtrl_outlined_stroke_color.xml
+res/color/mtrl_popupmenu_overlay_color.xml
+res/color/mtrl_tabs_colored_ripple_color.xml
+res/color/mtrl_tabs_icon_color_selector.xml
+res/color/mtrl_tabs_icon_color_selector_colored.xml
+res/color/mtrl_tabs_legacy_text_color_selector.xml
+res/color/mtrl_tabs_ripple_color.xml
+res/color/mtrl_text_btn_text_color_selector.xml
+res/color/radiobutton_themeable_attribute_color.xml
+res/color/switch_thumb_material_dark.xml
+res/color/switch_thumb_material_light.xml
+res/color/test_mtrl_calendar_day.xml
+res/color/test_mtrl_calendar_day_selected.xml
+res/drawable-hdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png
+res/drawable-hdpi-v4/abc_btn_check_to_on_mtrl_000.png
+res/drawable-hdpi-v4/abc_btn_check_to_on_mtrl_015.png
+res/drawable-hdpi-v4/abc_btn_radio_to_on_mtrl_000.png
+res/drawable-hdpi-v4/abc_btn_radio_to_on_mtrl_015.png
+res/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+res/drawable-hdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png
+res/drawable-hdpi-v4/abc_cab_background_top_mtrl_alpha.9.png
+res/drawable-hdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png
+res/drawable-hdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png
+res/drawable-hdpi-v4/abc_ic_menu_cut_mtrl_alpha.png
+res/drawable-hdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png
+res/drawable-hdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png
+res/drawable-hdpi-v4/abc_ic_menu_share_mtrl_alpha.png
+res/drawable-hdpi-v4/abc_ic_star_black_16dp.png
+res/drawable-hdpi-v4/abc_ic_star_black_36dp.png
+res/drawable-hdpi-v4/abc_ic_star_black_48dp.png
+res/drawable-hdpi-v4/abc_ic_star_half_black_16dp.png
+res/drawable-hdpi-v4/abc_ic_star_half_black_36dp.png
+res/drawable-hdpi-v4/abc_ic_star_half_black_48dp.png
+res/drawable-hdpi-v4/abc_list_divider_mtrl_alpha.9.png
+res/drawable-hdpi-v4/abc_list_focused_holo.9.png
+res/drawable-hdpi-v4/abc_list_longpressed_holo.9.png
+res/drawable-hdpi-v4/abc_list_pressed_holo_dark.9.png
+res/drawable-hdpi-v4/abc_list_pressed_holo_light.9.png
+res/drawable-hdpi-v4/abc_list_selector_disabled_holo_dark.9.png
+res/drawable-hdpi-v4/abc_list_selector_disabled_holo_light.9.png
+res/drawable-hdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png
+res/drawable-hdpi-v4/abc_popup_background_mtrl_mult.9.png
+res/drawable-hdpi-v4/abc_scrubber_control_off_mtrl_alpha.png
+res/drawable-hdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png
+res/drawable-hdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png
+res/drawable-hdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png
+res/drawable-hdpi-v4/abc_scrubber_track_mtrl_alpha.9.png
+res/drawable-hdpi-v4/abc_spinner_mtrl_am_alpha.9.png
+res/drawable-hdpi-v4/abc_switch_track_mtrl_alpha.9.png
+res/drawable-hdpi-v4/abc_tab_indicator_mtrl_alpha.9.png
+res/drawable-hdpi-v4/abc_text_select_handle_left_mtrl_dark.png
+res/drawable-hdpi-v4/abc_text_select_handle_left_mtrl_light.png
+res/drawable-hdpi-v4/abc_text_select_handle_middle_mtrl_dark.png
+res/drawable-hdpi-v4/abc_text_select_handle_middle_mtrl_light.png
+res/drawable-hdpi-v4/abc_text_select_handle_right_mtrl_dark.png
+res/drawable-hdpi-v4/abc_text_select_handle_right_mtrl_light.png
+res/drawable-hdpi-v4/abc_textfield_activated_mtrl_alpha.9.png
+res/drawable-hdpi-v4/abc_textfield_default_mtrl_alpha.9.png
+res/drawable-hdpi-v4/abc_textfield_search_activated_mtrl_alpha.9.png
+res/drawable-hdpi-v4/abc_textfield_search_default_mtrl_alpha.9.png
+res/drawable-hdpi-v4/notification_bg_low_normal.9.png
+res/drawable-hdpi-v4/notification_bg_low_pressed.9.png
+res/drawable-hdpi-v4/notification_bg_normal.9.png
+res/drawable-hdpi-v4/notification_bg_normal_pressed.9.png
+res/drawable-hdpi-v4/notify_panel_notification_icon_bg.png
+res/drawable-ldrtl-hdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png
+res/drawable-ldrtl-hdpi-v17/abc_ic_menu_cut_mtrl_alpha.png
+res/drawable-ldrtl-hdpi-v17/abc_spinner_mtrl_am_alpha.9.png
+res/drawable-ldrtl-mdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png
+res/drawable-ldrtl-mdpi-v17/abc_ic_menu_cut_mtrl_alpha.png
+res/drawable-ldrtl-mdpi-v17/abc_spinner_mtrl_am_alpha.9.png
+res/drawable-ldrtl-xhdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png
+res/drawable-ldrtl-xhdpi-v17/abc_ic_menu_cut_mtrl_alpha.png
+res/drawable-ldrtl-xhdpi-v17/abc_spinner_mtrl_am_alpha.9.png
+res/drawable-ldrtl-xxhdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png
+res/drawable-ldrtl-xxhdpi-v17/abc_ic_menu_cut_mtrl_alpha.png
+res/drawable-ldrtl-xxhdpi-v17/abc_spinner_mtrl_am_alpha.9.png
+res/drawable-ldrtl-xxxhdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.png
+res/drawable-ldrtl-xxxhdpi-v17/abc_ic_menu_cut_mtrl_alpha.png
+res/drawable-ldrtl-xxxhdpi-v17/abc_spinner_mtrl_am_alpha.9.png
+res/drawable-mdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png
+res/drawable-mdpi-v4/abc_btn_check_to_on_mtrl_000.png
+res/drawable-mdpi-v4/abc_btn_check_to_on_mtrl_015.png
+res/drawable-mdpi-v4/abc_btn_radio_to_on_mtrl_000.png
+res/drawable-mdpi-v4/abc_btn_radio_to_on_mtrl_015.png
+res/drawable-mdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+res/drawable-mdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png
+res/drawable-mdpi-v4/abc_cab_background_top_mtrl_alpha.9.png
+res/drawable-mdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png
+res/drawable-mdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png
+res/drawable-mdpi-v4/abc_ic_menu_cut_mtrl_alpha.png
+res/drawable-mdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png
+res/drawable-mdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png
+res/drawable-mdpi-v4/abc_ic_menu_share_mtrl_alpha.png
+res/drawable-mdpi-v4/abc_ic_star_black_16dp.png
+res/drawable-mdpi-v4/abc_ic_star_black_36dp.png
+res/drawable-mdpi-v4/abc_ic_star_black_48dp.png
+res/drawable-mdpi-v4/abc_ic_star_half_black_16dp.png
+res/drawable-mdpi-v4/abc_ic_star_half_black_36dp.png
+res/drawable-mdpi-v4/abc_ic_star_half_black_48dp.png
+res/drawable-mdpi-v4/abc_list_divider_mtrl_alpha.9.png
+res/drawable-mdpi-v4/abc_list_focused_holo.9.png
+res/drawable-mdpi-v4/abc_list_longpressed_holo.9.png
+res/drawable-mdpi-v4/abc_list_pressed_holo_dark.9.png
+res/drawable-mdpi-v4/abc_list_pressed_holo_light.9.png
+res/drawable-mdpi-v4/abc_list_selector_disabled_holo_dark.9.png
+res/drawable-mdpi-v4/abc_list_selector_disabled_holo_light.9.png
+res/drawable-mdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png
+res/drawable-mdpi-v4/abc_popup_background_mtrl_mult.9.png
+res/drawable-mdpi-v4/abc_scrubber_control_off_mtrl_alpha.png
+res/drawable-mdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png
+res/drawable-mdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png
+res/drawable-mdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png
+res/drawable-mdpi-v4/abc_scrubber_track_mtrl_alpha.9.png
+res/drawable-mdpi-v4/abc_spinner_mtrl_am_alpha.9.png
+res/drawable-mdpi-v4/abc_switch_track_mtrl_alpha.9.png
+res/drawable-mdpi-v4/abc_tab_indicator_mtrl_alpha.9.png
+res/drawable-mdpi-v4/abc_text_select_handle_left_mtrl_dark.png
+res/drawable-mdpi-v4/abc_text_select_handle_left_mtrl_light.png
+res/drawable-mdpi-v4/abc_text_select_handle_middle_mtrl_dark.png
+res/drawable-mdpi-v4/abc_text_select_handle_middle_mtrl_light.png
+res/drawable-mdpi-v4/abc_text_select_handle_right_mtrl_dark.png
+res/drawable-mdpi-v4/abc_text_select_handle_right_mtrl_light.png
+res/drawable-mdpi-v4/abc_textfield_activated_mtrl_alpha.9.png
+res/drawable-mdpi-v4/abc_textfield_default_mtrl_alpha.9.png
+res/drawable-mdpi-v4/abc_textfield_search_activated_mtrl_alpha.9.png
+res/drawable-mdpi-v4/abc_textfield_search_default_mtrl_alpha.9.png
+res/drawable-mdpi-v4/notification_bg_low_normal.9.png
+res/drawable-mdpi-v4/notification_bg_low_pressed.9.png
+res/drawable-mdpi-v4/notification_bg_normal.9.png
+res/drawable-mdpi-v4/notification_bg_normal_pressed.9.png
+res/drawable-mdpi-v4/notify_panel_notification_icon_bg.png
+res/drawable-v21/abc_action_bar_item_background_material.xml
+res/drawable-v21/abc_btn_colored_material.xml
+res/drawable-v21/abc_dialog_material_background.xml
+res/drawable-v21/abc_edit_text_material.xml
+res/drawable-v21/abc_list_divider_material.xml
+res/drawable-v21/action_menu_icon_bg.xml
+res/drawable-v21/design_bottom_navigation_item_background.xml
+res/drawable-v21/dialog_icon_bg.xml
+res/drawable-v21/filter_toolbar_bg.xml
+res/drawable-v21/fw_fps_watch_bg.xml
+res/drawable-v21/fw_fps_watch_bg_on.xml
+res/drawable-v21/notification_action_background.xml
+res/drawable-v21/quickly_grant_dialog.xml
+res/drawable-v23/abc_control_background_material.xml
+res/drawable-v23/confirm_dialog_bg.xml
+res/drawable-v23/delete.png
+res/drawable-v23/history.png
+res/drawable-v23/ic_cycle.png
+res/drawable-v23/ic_light.png
+res/drawable-v23/ic_locked.png
+res/drawable-v23/ic_unlocked.png
+res/drawable-v23/icon_filter.png
+res/drawable-v23/kr_shape_corner.xml
+res/drawable-v23/krscript_item_ripple_active.xml
+res/drawable-v23/krscript_item_ripple_inactive.xml
+res/drawable-v23/list_view_bg.xml
+res/drawable-v23/menu_background.xml
+res/drawable-v23/mtrl_popupmenu_background_dark.xml
+res/drawable-v23/tab_widget_background.xml
+res/drawable-watch-v20/abc_dialog_material_background.xml
+res/drawable-xhdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png
+res/drawable-xhdpi-v4/abc_btn_check_to_on_mtrl_000.png
+res/drawable-xhdpi-v4/abc_btn_check_to_on_mtrl_015.png
+res/drawable-xhdpi-v4/abc_btn_radio_to_on_mtrl_000.png
+res/drawable-xhdpi-v4/abc_btn_radio_to_on_mtrl_015.png
+res/drawable-xhdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+res/drawable-xhdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png
+res/drawable-xhdpi-v4/abc_cab_background_top_mtrl_alpha.9.png
+res/drawable-xhdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png
+res/drawable-xhdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png
+res/drawable-xhdpi-v4/abc_ic_menu_cut_mtrl_alpha.png
+res/drawable-xhdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png
+res/drawable-xhdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png
+res/drawable-xhdpi-v4/abc_ic_menu_share_mtrl_alpha.png
+res/drawable-xhdpi-v4/abc_ic_star_black_16dp.png
+res/drawable-xhdpi-v4/abc_ic_star_black_36dp.png
+res/drawable-xhdpi-v4/abc_ic_star_black_48dp.png
+res/drawable-xhdpi-v4/abc_ic_star_half_black_16dp.png
+res/drawable-xhdpi-v4/abc_ic_star_half_black_36dp.png
+res/drawable-xhdpi-v4/abc_ic_star_half_black_48dp.png
+res/drawable-xhdpi-v4/abc_list_divider_mtrl_alpha.9.png
+res/drawable-xhdpi-v4/abc_list_focused_holo.9.png
+res/drawable-xhdpi-v4/abc_list_longpressed_holo.9.png
+res/drawable-xhdpi-v4/abc_list_pressed_holo_dark.9.png
+res/drawable-xhdpi-v4/abc_list_pressed_holo_light.9.png
+res/drawable-xhdpi-v4/abc_list_selector_disabled_holo_dark.9.png
+res/drawable-xhdpi-v4/abc_list_selector_disabled_holo_light.9.png
+res/drawable-xhdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png
+res/drawable-xhdpi-v4/abc_popup_background_mtrl_mult.9.png
+res/drawable-xhdpi-v4/abc_scrubber_control_off_mtrl_alpha.png
+res/drawable-xhdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png
+res/drawable-xhdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png
+res/drawable-xhdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png
+res/drawable-xhdpi-v4/abc_scrubber_track_mtrl_alpha.9.png
+res/drawable-xhdpi-v4/abc_spinner_mtrl_am_alpha.9.png
+res/drawable-xhdpi-v4/abc_switch_track_mtrl_alpha.9.png
+res/drawable-xhdpi-v4/abc_tab_indicator_mtrl_alpha.9.png
+res/drawable-xhdpi-v4/abc_text_select_handle_left_mtrl_dark.png
+res/drawable-xhdpi-v4/abc_text_select_handle_left_mtrl_light.png
+res/drawable-xhdpi-v4/abc_text_select_handle_middle_mtrl_dark.png
+res/drawable-xhdpi-v4/abc_text_select_handle_middle_mtrl_light.png
+res/drawable-xhdpi-v4/abc_text_select_handle_right_mtrl_dark.png
+res/drawable-xhdpi-v4/abc_text_select_handle_right_mtrl_light.png
+res/drawable-xhdpi-v4/abc_textfield_activated_mtrl_alpha.9.png
+res/drawable-xhdpi-v4/abc_textfield_default_mtrl_alpha.9.png
+res/drawable-xhdpi-v4/abc_textfield_search_activated_mtrl_alpha.9.png
+res/drawable-xhdpi-v4/abc_textfield_search_default_mtrl_alpha.9.png
+res/drawable-xhdpi-v4/notification_bg_low_normal.9.png
+res/drawable-xhdpi-v4/notification_bg_low_pressed.9.png
+res/drawable-xhdpi-v4/notification_bg_normal.9.png
+res/drawable-xhdpi-v4/notification_bg_normal_pressed.9.png
+res/drawable-xhdpi-v4/notify_panel_notification_icon_bg.png
+res/drawable-xxhdpi-v4/abc_ab_share_pack_mtrl_alpha.9.png
+res/drawable-xxhdpi-v4/abc_btn_check_to_on_mtrl_000.png
+res/drawable-xxhdpi-v4/abc_btn_check_to_on_mtrl_015.png
+res/drawable-xxhdpi-v4/abc_btn_radio_to_on_mtrl_000.png
+res/drawable-xxhdpi-v4/abc_btn_radio_to_on_mtrl_015.png
+res/drawable-xxhdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+res/drawable-xxhdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png
+res/drawable-xxhdpi-v4/abc_cab_background_top_mtrl_alpha.9.png
+res/drawable-xxhdpi-v4/abc_ic_commit_search_api_mtrl_alpha.png
+res/drawable-xxhdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png
+res/drawable-xxhdpi-v4/abc_ic_menu_cut_mtrl_alpha.png
+res/drawable-xxhdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png
+res/drawable-xxhdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png
+res/drawable-xxhdpi-v4/abc_ic_menu_share_mtrl_alpha.png
+res/drawable-xxhdpi-v4/abc_ic_star_black_16dp.png
+res/drawable-xxhdpi-v4/abc_ic_star_black_36dp.png
+res/drawable-xxhdpi-v4/abc_ic_star_black_48dp.png
+res/drawable-xxhdpi-v4/abc_ic_star_half_black_16dp.png
+res/drawable-xxhdpi-v4/abc_ic_star_half_black_36dp.png
+res/drawable-xxhdpi-v4/abc_ic_star_half_black_48dp.png
+res/drawable-xxhdpi-v4/abc_list_divider_mtrl_alpha.9.png
+res/drawable-xxhdpi-v4/abc_list_focused_holo.9.png
+res/drawable-xxhdpi-v4/abc_list_longpressed_holo.9.png
+res/drawable-xxhdpi-v4/abc_list_pressed_holo_dark.9.png
+res/drawable-xxhdpi-v4/abc_list_pressed_holo_light.9.png
+res/drawable-xxhdpi-v4/abc_list_selector_disabled_holo_dark.9.png
+res/drawable-xxhdpi-v4/abc_list_selector_disabled_holo_light.9.png
+res/drawable-xxhdpi-v4/abc_menu_hardkey_panel_mtrl_mult.9.png
+res/drawable-xxhdpi-v4/abc_popup_background_mtrl_mult.9.png
+res/drawable-xxhdpi-v4/abc_scrubber_control_off_mtrl_alpha.png
+res/drawable-xxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png
+res/drawable-xxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png
+res/drawable-xxhdpi-v4/abc_scrubber_primary_mtrl_alpha.9.png
+res/drawable-xxhdpi-v4/abc_scrubber_track_mtrl_alpha.9.png
+res/drawable-xxhdpi-v4/abc_spinner_mtrl_am_alpha.9.png
+res/drawable-xxhdpi-v4/abc_switch_track_mtrl_alpha.9.png
+res/drawable-xxhdpi-v4/abc_tab_indicator_mtrl_alpha.9.png
+res/drawable-xxhdpi-v4/abc_text_select_handle_left_mtrl_dark.png
+res/drawable-xxhdpi-v4/abc_text_select_handle_left_mtrl_light.png
+res/drawable-xxhdpi-v4/abc_text_select_handle_middle_mtrl_dark.png
+res/drawable-xxhdpi-v4/abc_text_select_handle_middle_mtrl_light.png
+res/drawable-xxhdpi-v4/abc_text_select_handle_right_mtrl_dark.png
+res/drawable-xxhdpi-v4/abc_text_select_handle_right_mtrl_light.png
+res/drawable-xxhdpi-v4/abc_textfield_activated_mtrl_alpha.9.png
+res/drawable-xxhdpi-v4/abc_textfield_default_mtrl_alpha.9.png
+res/drawable-xxhdpi-v4/abc_textfield_search_activated_mtrl_alpha.9.png
+res/drawable-xxhdpi-v4/abc_textfield_search_default_mtrl_alpha.9.png
+res/drawable-xxxhdpi-v4/abc_btn_check_to_on_mtrl_000.png
+res/drawable-xxxhdpi-v4/abc_btn_check_to_on_mtrl_015.png
+res/drawable-xxxhdpi-v4/abc_btn_radio_to_on_mtrl_000.png
+res/drawable-xxxhdpi-v4/abc_btn_radio_to_on_mtrl_015.png
+res/drawable-xxxhdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+res/drawable-xxxhdpi-v4/abc_btn_switch_to_on_mtrl_00012.9.png
+res/drawable-xxxhdpi-v4/abc_ic_menu_copy_mtrl_am_alpha.png
+res/drawable-xxxhdpi-v4/abc_ic_menu_cut_mtrl_alpha.png
+res/drawable-xxxhdpi-v4/abc_ic_menu_paste_mtrl_am_alpha.png
+res/drawable-xxxhdpi-v4/abc_ic_menu_selectall_mtrl_alpha.png
+res/drawable-xxxhdpi-v4/abc_ic_menu_share_mtrl_alpha.png
+res/drawable-xxxhdpi-v4/abc_ic_star_black_16dp.png
+res/drawable-xxxhdpi-v4/abc_ic_star_black_36dp.png
+res/drawable-xxxhdpi-v4/abc_ic_star_black_48dp.png
+res/drawable-xxxhdpi-v4/abc_ic_star_half_black_16dp.png
+res/drawable-xxxhdpi-v4/abc_ic_star_half_black_36dp.png
+res/drawable-xxxhdpi-v4/abc_ic_star_half_black_48dp.png
+res/drawable-xxxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_000.png
+res/drawable-xxxhdpi-v4/abc_scrubber_control_to_pressed_mtrl_005.png
+res/drawable-xxxhdpi-v4/abc_spinner_mtrl_am_alpha.9.png
+res/drawable-xxxhdpi-v4/abc_switch_track_mtrl_alpha.9.png
+res/drawable-xxxhdpi-v4/abc_tab_indicator_mtrl_alpha.9.png
+res/drawable-xxxhdpi-v4/abc_text_select_handle_left_mtrl_dark.png
+res/drawable-xxxhdpi-v4/abc_text_select_handle_left_mtrl_light.png
+res/drawable-xxxhdpi-v4/abc_text_select_handle_right_mtrl_dark.png
+res/drawable-xxxhdpi-v4/abc_text_select_handle_right_mtrl_light.png
+res/drawable/$avd_hide_password__0.xml
+res/drawable/$avd_hide_password__1.xml
+res/drawable/$avd_hide_password__2.xml
+res/drawable/$avd_show_password__0.xml
+res/drawable/$avd_show_password__1.xml
+res/drawable/$avd_show_password__2.xml
+res/drawable/abc_btn_borderless_material.xml
+res/drawable/abc_btn_check_material.xml
+res/drawable/abc_btn_check_material_anim.xml
+res/drawable/abc_btn_default_mtrl_shape.xml
+res/drawable/abc_btn_radio_material.xml
+res/drawable/abc_btn_radio_material_anim.xml
+res/drawable/abc_cab_background_internal_bg.xml
+res/drawable/abc_cab_background_top_material.xml
+res/drawable/abc_ic_ab_back_material.xml
+res/drawable/abc_ic_arrow_drop_right_black_24dp.xml
+res/drawable/abc_ic_clear_material.xml
+res/drawable/abc_ic_go_search_api_material.xml
+res/drawable/abc_ic_menu_overflow_material.xml
+res/drawable/abc_ic_search_api_material.xml
+res/drawable/abc_ic_voice_search_api_material.xml
+res/drawable/abc_item_background_holo_dark.xml
+res/drawable/abc_item_background_holo_light.xml
+res/drawable/abc_list_selector_background_transition_holo_dark.xml
+res/drawable/abc_list_selector_background_transition_holo_light.xml
+res/drawable/abc_list_selector_holo_dark.xml
+res/drawable/abc_list_selector_holo_light.xml
+res/drawable/abc_ratingbar_indicator_material.xml
+res/drawable/abc_ratingbar_material.xml
+res/drawable/abc_ratingbar_small_material.xml
+res/drawable/abc_seekbar_thumb_material.xml
+res/drawable/abc_seekbar_tick_mark_material.xml
+res/drawable/abc_seekbar_track_material.xml
+res/drawable/abc_spinner_textfield_background_material.xml
+res/drawable/abc_switch_thumb_material.xml
+res/drawable/abc_tab_indicator_material.xml
+res/drawable/abc_text_cursor_material.xml
+res/drawable/abc_textfield_search_material.xml
+res/drawable/abc_vector_test.xml
+res/drawable/add.png
+res/drawable/alpha_gradient.xml
+res/drawable/app_donate.png
+res/drawable/app_filter.png
+res/drawable/app_gesture.png
+res/drawable/app_home.png
+res/drawable/app_like.png
+res/drawable/app_menu.png
+res/drawable/app_more.png
+res/drawable/app_options_apk.png
+res/drawable/app_options_appstore.png
+res/drawable/app_options_as_system.png
+res/drawable/app_options_clear.png
+res/drawable/app_options_clear2.png
+res/drawable/app_options_copy.png
+res/drawable/app_options_data.png
+res/drawable/app_options_details.png
+res/drawable/app_options_dex2oat.png
+res/drawable/app_options_disable.png
+res/drawable/app_options_freeze.png
+res/drawable/app_options_hide.png
+res/drawable/app_options_magisk.png
+res/drawable/app_options_restore.png
+res/drawable/app_options_shortcut.png
+res/drawable/app_options_uninstall.png
+res/drawable/app_options_uninstall_apk.png
+res/drawable/app_options_uninstall_user.png
+res/drawable/app_settings.png
+res/drawable/app_user.png
+res/drawable/arrow.png
+res/drawable/arrow_down.png
+res/drawable/arrow_up.png
+res/drawable/auto.png
+res/drawable/avd_hide_password.xml
+res/drawable/avd_show_password.xml
+res/drawable/b_0.png
+res/drawable/b_1.png
+res/drawable/b_2.png
+res/drawable/b_3.png
+res/drawable/b_4.png
+res/drawable/bg_gradient.xml
+res/drawable/blue_gradient.xml
+res/drawable/booster.png
+res/drawable/btn_bg.xml
+res/drawable/btn_bg_active.xml
+res/drawable/btn_bg_active_large.xml
+res/drawable/btn_bg_disabled.xml
+res/drawable/btn_bg_disabled_large.xml
+res/drawable/btn_bg_inactive.xml
+res/drawable/btn_bg_inactive_large.xml
+res/drawable/btn_bg_inactive_large_secondary.xml
+res/drawable/btn_bg_inactive_large_warning.xml
+res/drawable/btn_bg_inactive_light.xml
+res/drawable/btn_bg_large.xml
+res/drawable/btn_bg_large_secondary.xml
+res/drawable/btn_bg_large_warning.xml
+res/drawable/btn_bg_light.xml
+res/drawable/btn_checkbox_checked_mtrl.xml
+res/drawable/btn_checkbox_checked_to_unchecked_mtrl_animation.xml
+res/drawable/btn_checkbox_unchecked_mtrl.xml
+res/drawable/btn_checkbox_unchecked_to_checked_mtrl_animation.xml
+res/drawable/btn_confirm.png
+res/drawable/btn_radio_off_mtrl.xml
+res/drawable/btn_radio_off_to_on_mtrl_animation.xml
+res/drawable/btn_radio_on_mtrl.xml
+res/drawable/btn_radio_on_to_off_mtrl_animation.xml
+res/drawable/check.png
+res/drawable/checkbox_false.xml
+res/drawable/checkbox_style.xml
+res/drawable/checkbox_true.xml
+res/drawable/close_black.png
+res/drawable/close_white.png
+res/drawable/copy.png
+res/drawable/design_fab_background.xml
+res/drawable/design_ic_visibility.xml
+res/drawable/design_ic_visibility_off.xml
+res/drawable/design_password_eye.xml
+res/drawable/design_snackbar_background.xml
+res/drawable/dialog_maximize.png
+res/drawable/dialog_minimize.png
+res/drawable/dialog_performance.png
+res/drawable/dialog_pin.png
+res/drawable/dialog_search_bg.xml
+res/drawable/dialog_search_clear.png
+res/drawable/dialog_transparent_bg.xml
+res/drawable/eye_off.xml
+res/drawable/eye_on.xml
+res/drawable/eye_style.xml
+res/drawable/file.png
+res/drawable/filter_logo.png
+res/drawable/folder.png
+res/drawable/freeze_logo.png
+res/drawable/fw_float_fps.png
+res/drawable/fw_float_monitor.png
+res/drawable/fw_float_monitor_mini.png
+res/drawable/fw_icon_temperature.png
+res/drawable/fw_process.png
+res/drawable/gesture_logo.png
+res/drawable/graph.png
+res/drawable/green_gradient.xml
+res/drawable/ic_activities.png
+res/drawable/ic_bat_stats.png
+res/drawable/ic_battery.png
+res/drawable/ic_battery2.png
+res/drawable/ic_capacity.png
+res/drawable/ic_clock.png
+res/drawable/ic_cpu.png
+res/drawable/ic_frame.png
+res/drawable/ic_freezer.png
+res/drawable/ic_gpu.png
+res/drawable/ic_menu_addon.png
+res/drawable/ic_menu_charge.png
+res/drawable/ic_menu_click.png
+res/drawable/ic_menu_cpu.png
+res/drawable/ic_menu_digital.png
+res/drawable/ic_menu_download.png
+res/drawable/ic_menu_freeze.png
+res/drawable/ic_menu_hot.png
+res/drawable/ic_menu_img.png
+res/drawable/ic_menu_mask.png
+res/drawable/ic_menu_modules.png
+res/drawable/ic_menu_more.png
+res/drawable/ic_menu_oneplus.png
+res/drawable/ic_menu_profile.png
+res/drawable/ic_menu_qq.png
+res/drawable/ic_menu_reward.png
+res/drawable/ic_menu_share.png
+res/drawable/ic_menu_shell.png
+res/drawable/ic_menu_swap.png
+res/drawable/ic_menu_system.png
+res/drawable/ic_menu_xiaomi.png
+res/drawable/ic_mtrl_checked_circle.xml
+res/drawable/ic_mtrl_chip_checked_black.xml
+res/drawable/ic_mtrl_chip_checked_circle.xml
+res/drawable/ic_mtrl_chip_close_circle.xml
+res/drawable/ic_power.png
+res/drawable/ic_power_supply.png
+res/drawable/ic_processes.png
+res/drawable/ic_question.png
+res/drawable/ic_settings.xml
+res/drawable/ic_temperature.png
+res/drawable/ic_voltage.png
+res/drawable/ic_wx_mp.png
+res/drawable/icon_add_app.png
+res/drawable/icon_alarm.png
+res/drawable/icon_android.png
+res/drawable/icon_avatar.png
+res/drawable/icon_belittle.png
+res/drawable/icon_box.png
+res/drawable/icon_charge_control.png
+res/drawable/icon_chart.png
+res/drawable/icon_chart_android.png
+res/drawable/icon_chart_cpu.png
+res/drawable/icon_chart_phone.png
+res/drawable/icon_chart_scheduler.png
+res/drawable/icon_clear.png
+res/drawable/icon_command.png
+res/drawable/icon_compact.png
+res/drawable/icon_confirm.png
+res/drawable/icon_credible.png
+res/drawable/icon_danger.png
+res/drawable/icon_display.png
+res/drawable/icon_edit.png
+res/drawable/icon_export.png
+res/drawable/icon_global.png
+res/drawable/icon_gold.png
+res/drawable/icon_harddisk.png
+res/drawable/icon_leaf.png
+res/drawable/icon_magisk.png
+res/drawable/icon_menu.png
+res/drawable/icon_more.png
+res/drawable/icon_outlook.png
+res/drawable/icon_praise.png
+res/drawable/icon_refresh.png
+res/drawable/icon_share.png
+res/drawable/icon_sort.png
+res/drawable/icon_sort_by_time.png
+res/drawable/icon_svip.png
+res/drawable/icon_switchs.png
+res/drawable/icon_test.png
+res/drawable/icon_threads.png
+res/drawable/icon_upload.png
+res/drawable/icon_vip.png
+res/drawable/icon_vip_grey.png
+res/drawable/in_card_item.xml
+res/drawable/in_card_item_inactive.xml
+res/drawable/input_bg.xml
+res/drawable/kr_app.png
+res/drawable/kr_arrow.png
+res/drawable/kr_cancel.png
+res/drawable/kr_close.png
+res/drawable/kr_color.png
+res/drawable/kr_copy.png
+res/drawable/kr_fab.png
+res/drawable/kr_folder.png
+res/drawable/kr_hide.png
+res/drawable/kr_list.png
+res/drawable/kr_minus.png
+res/drawable/kr_param_label.xml
+res/drawable/kr_param_title.xml
+res/drawable/kr_params_view.xml
+res/drawable/kr_picker.png
+res/drawable/kr_plus.png
+res/drawable/kr_progress_color.xml
+res/drawable/kr_progress_shape.xml
+res/drawable/kr_run.png
+res/drawable/kr_script.png
+res/drawable/kr_shortcut_icon.png
+res/drawable/kr_shortcut_logo.png
+res/drawable/kr_stop.png
+res/drawable/kr_switch_thumb.xml
+res/drawable/kr_switch_track.xml
+res/drawable/kr_warn.png
+res/drawable/krscript_item_ripple.xml
+res/drawable/krscript_item_transparent.xml
+res/drawable/legend_dotted_line.png
+res/drawable/linux.png
+res/drawable/list_item_ripple.xml
+res/drawable/list_item_ripple_active.xml
+res/drawable/list_item_ripple_inactive.xml
+res/drawable/list_item_ripple_solid.xml
+res/drawable/list_selector.xml
+res/drawable/material_ic_calendar_black_24dp.xml
+res/drawable/material_ic_clear_black_24dp.xml
+res/drawable/material_ic_edit_black_24dp.xml
+res/drawable/material_ic_keyboard_arrow_left_black_24dp.xml
+res/drawable/material_ic_keyboard_arrow_right_black_24dp.xml
+res/drawable/material_ic_menu_arrow_down_black_24dp.xml
+res/drawable/material_ic_menu_arrow_up_black_24dp.xml
+res/drawable/memory_default.png
+res/drawable/memory_limit.png
+res/drawable/memory_linux.png
+res/drawable/memory_mem.png
+res/drawable/menu_loading.png
+res/drawable/mode_balance.png
+res/drawable/mode_empty.png
+res/drawable/mode_fast.png
+res/drawable/mode_keep.png
+res/drawable/mode_performance.png
+res/drawable/mode_powersave.png
+res/drawable/monitor_black_bg.xml
+res/drawable/monitor_game_bg.xml
+res/drawable/mtrl_dialog_background.xml
+res/drawable/mtrl_dropdown_arrow.xml
+res/drawable/mtrl_ic_arrow_drop_down.xml
+res/drawable/mtrl_ic_arrow_drop_up.xml
+res/drawable/mtrl_ic_cancel.xml
+res/drawable/mtrl_ic_error.xml
+res/drawable/mtrl_popupmenu_background.xml
+res/drawable/mtrl_tabs_default_indicator.xml
+res/drawable/nav_icon_warn.png
+res/drawable/navigation_empty_icon.xml
+res/drawable/notification_bg.xml
+res/drawable/notification_bg_low.xml
+res/drawable/notification_icon_background.xml
+res/drawable/notification_tile_bg.xml
+res/drawable/orientation_auto.png
+res/drawable/orientation_default.png
+res/drawable/orientation_lock.png
+res/drawable/p1.png
+res/drawable/p2.png
+res/drawable/p3.png
+res/drawable/p4.png
+res/drawable/p5.png
+res/drawable/pid_bg.xml
+res/drawable/power_emergency.png
+res/drawable/power_fastboot.png
+res/drawable/power_hot_reboot.png
+res/drawable/power_reboot.png
+res/drawable/power_recovery.png
+res/drawable/power_shutdown.png
+res/drawable/powercfg_balance.xml
+res/drawable/powercfg_disabled.xml
+res/drawable/powercfg_fast.xml
+res/drawable/powercfg_none.xml
+res/drawable/powercfg_pedestal.xml
+res/drawable/powercfg_performance.xml
+res/drawable/powercfg_powersave.xml
+res/drawable/process.png
+res/drawable/process_android.png
+res/drawable/process_linux.png
+res/drawable/qq_logo.png
+res/drawable/radio_false.xml
+res/drawable/radio_style.xml
+res/drawable/radio_true.xml
+res/drawable/red_gradient.xml
+res/drawable/save.png
+res/drawable/seekbar_progress_drawable.xml
+res/drawable/seekbar_progress_icon.xml
+res/drawable/seekbar_thumb.xml
+res/drawable/settings.png
+res/drawable/shape_corner.xml
+res/drawable/share_logo.png
+res/drawable/shortcut_android_logo.png
+res/drawable/shortcut_freeze_logo.png
+res/drawable/shortcut_p1.png
+res/drawable/shortcut_p2.png
+res/drawable/shortcut_p3.png
+res/drawable/shortcut_p4.png
+res/drawable/shortcut_p5.png
+res/drawable/shortcut_process_logo.png
+res/drawable/side_nav_bar.xml
+res/drawable/skip_ad_confirm.xml
+res/drawable/source_balance.png
+res/drawable/source_custom.png
+res/drawable/source_fas_rs.png
+res/drawable/source_game.png
+res/drawable/source_lab.png
+res/drawable/source_perf.png
+res/drawable/source_switch.png
+res/drawable/source_ugt.png
+res/drawable/source_uperf.png
+res/drawable/swap_after.png
+res/drawable/swap_auto_start.png
+res/drawable/swap_data.png
+res/drawable/swap_delete.png
+res/drawable/swap_loop.png
+res/drawable/swap_sync.png
+res/drawable/switch_thumb.xml
+res/drawable/switch_track.xml
+res/drawable/switch_track_close.xml
+res/drawable/switch_track_disabled.xml
+res/drawable/switch_track_open.xml
+res/drawable/tab_app.png
+res/drawable/tab_help.png
+res/drawable/tab_package.png
+res/drawable/tab_security.png
+res/drawable/tab_settings.png
+res/drawable/tag_false.xml
+res/drawable/tag_style.xml
+res/drawable/tag_true.xml
+res/drawable/test_custom_background.xml
+res/drawable/text_underline.xml
+res/drawable/theme_light.png
+res/drawable/theme_wallpaper.png
+res/drawable/theme_wallpaper2.png
+res/drawable/thumb.xml
+res/drawable/tooltip_frame_dark.xml
+res/drawable/tooltip_frame_light.xml
+res/drawable/widget_bg_ripple.xml
+res/drawable/window_transparent.xml
+res/font/aldrich.xml
+res/font/arbutus.xml
+res/interpolator-v21/mtrl_fast_out_linear_in.xml
+res/interpolator-v21/mtrl_fast_out_slow_in.xml
+res/interpolator-v21/mtrl_linear_out_slow_in.xml
+res/interpolator/btn_checkbox_checked_mtrl_animation_interpolator_0.xml
+res/interpolator/btn_checkbox_checked_mtrl_animation_interpolator_1.xml
+res/interpolator/btn_checkbox_unchecked_mtrl_animation_interpolator_0.xml
+res/interpolator/btn_checkbox_unchecked_mtrl_animation_interpolator_1.xml
+res/interpolator/btn_radio_to_off_mtrl_animation_interpolator_0.xml
+res/interpolator/btn_radio_to_on_mtrl_animation_interpolator_0.xml
+res/interpolator/fast_out_slow_in.xml
+res/interpolator/mtrl_linear.xml
+res/layout-land/mtrl_picker_header_dialog.xml
+res/layout-sw600dp-v13/design_layout_snackbar.xml
+res/layout-sw600dp-v13/mtrl_layout_snackbar.xml
+res/layout-v21/notification_action.xml
+res/layout-v21/notification_action_tombstone.xml
+res/layout-v21/notification_template_custom_big.xml
+res/layout-v21/notification_template_icon_group.xml
+res/layout-v26/abc_screen_toolbar.xml
+res/layout-v26/mtrl_calendar_month.xml
+res/layout-watch-v20/abc_alert_dialog_button_bar_material.xml
+res/layout-watch-v20/abc_alert_dialog_title_material.xml
+res/layout/abc_action_bar_title_item.xml
+res/layout/abc_action_bar_up_container.xml
+res/layout/abc_action_menu_item_layout.xml
+res/layout/abc_action_menu_layout.xml
+res/layout/abc_action_mode_bar.xml
+res/layout/abc_action_mode_close_item_material.xml
+res/layout/abc_activity_chooser_view.xml
+res/layout/abc_activity_chooser_view_list_item.xml
+res/layout/abc_alert_dialog_button_bar_material.xml
+res/layout/abc_alert_dialog_material.xml
+res/layout/abc_alert_dialog_title_material.xml
+res/layout/abc_cascading_menu_item_layout.xml
+res/layout/abc_dialog_title_material.xml
+res/layout/abc_expanded_menu_layout.xml
+res/layout/abc_list_menu_item_checkbox.xml
+res/layout/abc_list_menu_item_icon.xml
+res/layout/abc_list_menu_item_layout.xml
+res/layout/abc_list_menu_item_radio.xml
+res/layout/abc_popup_menu_header_item_layout.xml
+res/layout/abc_popup_menu_item_layout.xml
+res/layout/abc_screen_content_include.xml
+res/layout/abc_screen_simple.xml
+res/layout/abc_screen_simple_overlay_action_mode.xml
+res/layout/abc_screen_toolbar.xml
+res/layout/abc_search_dropdown_item_icons_2line.xml
+res/layout/abc_search_view.xml
+res/layout/abc_select_dialog_material.xml
+res/layout/abc_tooltip.xml
+res/layout/activity_action_page.xml
+res/layout/activity_action_page_online.xml
+res/layout/activity_addin.xml
+res/layout/activity_addin_online.xml
+res/layout/activity_app_activities.xml
+res/layout/activity_app_activity.xml
+res/layout/activity_app_config2.xml
+res/layout/activity_app_contents.xml
+res/layout/activity_app_details.xml
+res/layout/activity_app_retrieve.xml
+res/layout/activity_app_xposed_config.xml
+res/layout/activity_app_xposed_details.xml
+res/layout/activity_applictions.xml
+res/layout/activity_auto_click.xml
+res/layout/activity_charge_control.xml
+res/layout/activity_charge_stat.xml
+res/layout/activity_command_list.xml
+res/layout/activity_cpu_control.xml
+res/layout/activity_custom_command.xml
+res/layout/activity_editor.xml
+res/layout/activity_file_selector.xml
+res/layout/activity_fps_session.xml
+res/layout/activity_fps_sessions.xml
+res/layout/activity_freeze_apps.xml
+res/layout/activity_img.xml
+res/layout/activity_magisk.xml
+res/layout/activity_main.xml
+res/layout/activity_miui_cloud.xml
+res/layout/activity_miui_thermal.xml
+res/layout/activity_oplus_orms.xml
+res/layout/activity_other_settings.xml
+res/layout/activity_perf_bench.xml
+res/layout/activity_perf_options.xml
+res/layout/activity_power_bench.xml
+res/layout/activity_power_stat.xml
+res/layout/activity_quick_start.xml
+res/layout/activity_screen_test.xml
+res/layout/activity_start_splash.xml
+res/layout/activity_swap.xml
+res/layout/activity_threads_stat.xml
+res/layout/activty_module_detail.xml
+res/layout/activty_module_upload.xml
+res/layout/activty_modules.xml
+res/layout/activty_process.xml
+res/layout/app_multiple_chooser_item.xml
+res/layout/app_single_chooser_item.xml
+res/layout/custom_dialog.xml
+res/layout/design_bottom_navigation_item.xml
+res/layout/design_bottom_sheet_dialog.xml
+res/layout/design_layout_snackbar.xml
+res/layout/design_layout_snackbar_include.xml
+res/layout/design_layout_tab_icon.xml
+res/layout/design_layout_tab_text.xml
+res/layout/design_menu_item_action_area.xml
+res/layout/design_navigation_item.xml
+res/layout/design_navigation_item_header.xml
+res/layout/design_navigation_item_separator.xml
+res/layout/design_navigation_item_subheader.xml
+res/layout/design_navigation_menu.xml
+res/layout/design_navigation_menu_item.xml
+res/layout/design_text_input_end_icon.xml
+res/layout/design_text_input_start_icon.xml
+res/layout/dialog_addin_compile.xml
+res/layout/dialog_addin_device.xml
+res/layout/dialog_addin_dpi.xml
+res/layout/dialog_addin_dpi_confirm.xml
+res/layout/dialog_addin_mac.xml
+res/layout/dialog_alert.xml
+res/layout/dialog_app_backup_mode.xml
+res/layout/dialog_app_chooser.xml
+res/layout/dialog_app_clear_mode.xml
+res/layout/dialog_app_dex2oat_mode.xml
+res/layout/dialog_app_disable_mode.xml
+res/layout/dialog_app_options_basic.xml
+res/layout/dialog_app_options_system.xml
+res/layout/dialog_app_options_user.xml
+res/layout/dialog_app_restore.xml
+res/layout/dialog_app_restore_multiple.xml
+res/layout/dialog_app_trans_mode.xml
+res/layout/dialog_app_uninstall_mode.xml
+res/layout/dialog_apply_thermal.xml
+res/layout/dialog_basic_agreement.xml
+res/layout/dialog_confirm.xml
+res/layout/dialog_confirm_custom.xml
+res/layout/dialog_cpu_inputboost.xml
+res/layout/dialog_danger_agreement.xml
+res/layout/dialog_dpi_input.xml
+res/layout/dialog_electricity_unit.xml
+res/layout/dialog_faq.xml
+res/layout/dialog_features.xml
+res/layout/dialog_features_faq.xml
+res/layout/dialog_float_monitor.xml
+res/layout/dialog_freeze_app_opt.xml
+res/layout/dialog_freeze_menu.xml
+res/layout/dialog_help_info.xml
+res/layout/dialog_item_chooser.xml
+res/layout/dialog_item_chooser_small.xml
+res/layout/dialog_key_code.xml
+res/layout/dialog_key_payment.xml
+res/layout/dialog_key_payment_methods.xml
+res/layout/dialog_loading.xml
+res/layout/dialog_loading_accurate.xml
+res/layout/dialog_login.xml
+res/layout/dialog_number_input.xml
+res/layout/dialog_password_verify.xml
+res/layout/dialog_power_bench_faq.xml
+res/layout/dialog_power_legend.xml
+res/layout/dialog_power_operation.xml
+res/layout/dialog_powercfg_source.xml
+res/layout/dialog_process_detail.xml
+res/layout/dialog_scene_app_orientation.xml
+res/layout/dialog_scene_app_powercfg.xml
+res/layout/dialog_set_main.xml
+res/layout/dialog_swap_active.xml
+res/layout/dialog_swap_create.xml
+res/layout/dialog_swap_delete.xml
+res/layout/dialog_swap_module.xml
+res/layout/dialog_swappines.xml
+res/layout/dialog_user_agreement.xml
+res/layout/dialog_warning.xml
+res/layout/dialog_xposed_global_config.xml
+res/layout/dialog_zram_resize.xml
+res/layout/fragment_app_list.xml
+res/layout/fragment_cpu_cluster.xml
+res/layout/fragment_home.xml
+res/layout/fragment_nav.xml
+res/layout/fragment_nav_adb.xml
+res/layout/fragment_nav_basic.xml
+res/layout/fragment_perf.xml
+res/layout/fragment_user.xml
+res/layout/fw_fps_watch.xml
+res/layout/fw_frame_time.xml
+res/layout/fw_logview.xml
+res/layout/fw_monitor.xml
+res/layout/fw_monitor_mini.xml
+res/layout/fw_process.xml
+res/layout/fw_quick_panel.xml
+res/layout/fw_quick_panel_adb.xml
+res/layout/fw_quickly_grant.xml
+res/layout/fw_temperature.xml
+res/layout/fw_threads.xml
+res/layout/item_multiple_chooser_item.xml
+res/layout/item_single_chooser_item.xml
+res/layout/kr_action_list_fragment.xml
+res/layout/kr_action_list_item.xml
+res/layout/kr_color_picker.xml
+res/layout/kr_dialog_app_chooser.xml
+res/layout/kr_dialog_log.xml
+res/layout/kr_dialog_params.xml
+res/layout/kr_dialog_params_small.xml
+res/layout/kr_group_list_item.xml
+res/layout/kr_group_list_root.xml
+res/layout/kr_param_app.xml
+res/layout/kr_param_checkbox.xml
+res/layout/kr_param_color.xml
+res/layout/kr_param_file.xml
+res/layout/kr_param_multiple_select.xml
+res/layout/kr_param_row.xml
+res/layout/kr_param_seekbar.xml
+res/layout/kr_param_single_select.xml
+res/layout/kr_param_spinner.xml
+res/layout/kr_param_switch.xml
+res/layout/kr_param_text.xml
+res/layout/kr_params_list.xml
+res/layout/kr_shell_executor_dialog.xml
+res/layout/kr_spinner_default.xml
+res/layout/kr_spinner_dropdown.xml
+res/layout/kr_switch_list_item.xml
+res/layout/kr_task_notification.xml
+res/layout/kr_text_list_item.xml
+res/layout/kr_text_list_item_white.xml
+res/layout/layout_accessibility_state.xml
+res/layout/layout_app_bar.xml
+res/layout/layout_battery_status.xml
+res/layout/layout_games.xml
+res/layout/layout_help_icon.xml
+res/layout/layout_notification.xml
+res/layout/layout_perf_apps.xml
+res/layout/layout_perf_boolean.xml
+res/layout/layout_perf_decimal.xml
+res/layout/layout_perf_group.xml
+res/layout/layout_perf_groups.xml
+res/layout/layout_perf_number.xml
+res/layout/layout_perf_select.xml
+res/layout/layout_perf_string.xml
+res/layout/layout_seekbar.xml
+res/layout/list_app_pure.xml
+res/layout/list_battery.xml
+res/layout/list_content_switch.xml
+res/layout/list_header_app.xml
+res/layout/list_item_action.xml
+res/layout/list_item_app.xml
+res/layout/list_item_app_icon_only.xml
+res/layout/list_item_app_simple.xml
+res/layout/list_item_battery.xml
+res/layout/list_item_battery_record.xml
+res/layout/list_item_command.xml
+res/layout/list_item_cpu_core.xml
+res/layout/list_item_cpu_freq.xml
+res/layout/list_item_dir.xml
+res/layout/list_item_file.xml
+res/layout/list_item_fps.xml
+res/layout/list_item_freeze_app.xml
+res/layout/list_item_module.xml
+res/layout/list_item_process_item.xml
+res/layout/list_item_process_small.xml
+res/layout/list_item_scene_app.xml
+res/layout/list_item_swap.xml
+res/layout/list_item_tab.xml
+res/layout/list_item_tab2.xml
+res/layout/list_item_text.xml
+res/layout/list_item_thread.xml
+res/layout/list_item_thread_stat.xml
+res/layout/list_item_xposed_app.xml
+res/layout/mtrl_alert_dialog.xml
+res/layout/mtrl_alert_dialog_actions.xml
+res/layout/mtrl_alert_dialog_title.xml
+res/layout/mtrl_alert_select_dialog_item.xml
+res/layout/mtrl_alert_select_dialog_multichoice.xml
+res/layout/mtrl_alert_select_dialog_singlechoice.xml
+res/layout/mtrl_calendar_day.xml
+res/layout/mtrl_calendar_day_of_week.xml
+res/layout/mtrl_calendar_days_of_week.xml
+res/layout/mtrl_calendar_horizontal.xml
+res/layout/mtrl_calendar_month.xml
+res/layout/mtrl_calendar_month_labeled.xml
+res/layout/mtrl_calendar_month_navigation.xml
+res/layout/mtrl_calendar_months.xml
+res/layout/mtrl_calendar_vertical.xml
+res/layout/mtrl_calendar_year.xml
+res/layout/mtrl_layout_snackbar.xml
+res/layout/mtrl_layout_snackbar_include.xml
+res/layout/mtrl_picker_actions.xml
+res/layout/mtrl_picker_dialog.xml
+res/layout/mtrl_picker_fullscreen.xml
+res/layout/mtrl_picker_header_dialog.xml
+res/layout/mtrl_picker_header_fullscreen.xml
+res/layout/mtrl_picker_header_selection_text.xml
+res/layout/mtrl_picker_header_title_text.xml
+res/layout/mtrl_picker_header_toggle.xml
+res/layout/mtrl_picker_text_input_date.xml
+res/layout/mtrl_picker_text_input_date_range.xml
+res/layout/nav_item.xml
+res/layout/nav_item2.xml
+res/layout/notification_media_action.xml
+res/layout/notification_media_cancel_action.xml
+res/layout/notification_template_big_media.xml
+res/layout/notification_template_big_media_custom.xml
+res/layout/notification_template_big_media_narrow.xml
+res/layout/notification_template_big_media_narrow_custom.xml
+res/layout/notification_template_lines_media.xml
+res/layout/notification_template_media.xml
+res/layout/notification_template_media_custom.xml
+res/layout/notification_template_part_chronometer.xml
+res/layout/notification_template_part_time.xml
+res/layout/select_dialog_item_material.xml
+res/layout/select_dialog_multichoice_material.xml
+res/layout/select_dialog_singlechoice_material.xml
+res/layout/support_simple_spinner_dropdown_item.xml
+res/layout/tag.xml
+res/layout/tags.xml
+res/layout/test_action_chip.xml
+res/layout/test_chip_zero_corner_radius.xml
+res/layout/test_design_checkbox.xml
+res/layout/test_design_radiobutton.xml
+res/layout/test_reflow_chipgroup.xml
+res/layout/test_toolbar.xml
+res/layout/test_toolbar_custom_background.xml
+res/layout/test_toolbar_elevation.xml
+res/layout/test_toolbar_surface.xml
+res/layout/text_view_with_line_height_from_appearance.xml
+res/layout/text_view_with_line_height_from_layout.xml
+res/layout/text_view_with_line_height_from_style.xml
+res/layout/text_view_with_theme_line_height.xml
+res/layout/text_view_without_line_height.xml
+res/layout/widget.xml
+res/layout/widget_preview.xml
+res/menu/command.xml
+res/menu/loading.xml
+res/menu/main.xml
+res/menu/menu_app_retrieve.xml
+res/menu/menu_miui_cloud.xml
+res/menu/menu_miui_thermal.xml
+res/menu/power_stat.xml
+res/menu/refresh.xml
+res/menu/save.xml
+res/menu/scene_apps.xml
+res/mipmap-anydpi-v26/ic_launcher.xml
+res/mipmap-anydpi-v26/ic_launcher_round.xml
+res/mipmap-hdpi-v4/ic_launcher.png
+res/mipmap-hdpi-v4/ic_launcher_background.png
+res/mipmap-hdpi-v4/ic_launcher_foreground.png
+res/mipmap-hdpi-v4/ic_launcher_round.png
+res/mipmap-mdpi-v4/ic_launcher.png
+res/mipmap-mdpi-v4/ic_launcher_background.png
+res/mipmap-mdpi-v4/ic_launcher_foreground.png
+res/mipmap-mdpi-v4/ic_launcher_round.png
+res/mipmap-xhdpi-v4/ic_launcher.png
+res/mipmap-xhdpi-v4/ic_launcher_background.png
+res/mipmap-xhdpi-v4/ic_launcher_foreground.png
+res/mipmap-xhdpi-v4/ic_launcher_round.png
+res/mipmap-xxhdpi-v4/ic_launcher.png
+res/mipmap-xxhdpi-v4/ic_launcher_background.png
+res/mipmap-xxhdpi-v4/ic_launcher_foreground.png
+res/mipmap-xxhdpi-v4/ic_launcher_round.png
+res/mipmap-xxxhdpi-v4/ic_launcher.png
+res/mipmap-xxxhdpi-v4/ic_launcher_background.png
+res/mipmap-xxxhdpi-v4/ic_launcher_foreground.png
+res/mipmap-xxxhdpi-v4/ic_launcher_round.png
+res/raw/bpf_arm64_bpfel.o
+res/raw/change_mac_1
+res/raw/change_mac_2
+res/raw/daemon
+res/raw/install_image
+res/raw/kprobe_sys_execve.o
+res/raw/module_system_prop
+res/raw/perf_bypass_power
+res/raw/perf_controller
+res/raw/perf_core_allocation
+res/raw/perf_limiter
+res/raw/perf_stune
+res/raw/perf_uclamp
+res/raw/rish
+res/raw/rish_shizuku.dex
+res/raw/static_ops.json
+res/raw/static_ops_map.json
+res/raw/up
+res/raw/up_adb_android12.sh
+res/xml-v24/phone_accessibility.xml
+res/xml-v25/shortcuts.xml
+res/xml-v25/shortcuts_adb.xml
+res/xml/appwidget_info.xml
+res/xml/file_paths.xml
+res/xml/network_security_config.xml
+res/xml/phone_accessibility.xml
+res/xml/standalone_badge.xml
+res/xml/standalone_badge_gravity_bottom_end.xml
+res/xml/standalone_badge_gravity_bottom_start.xml
+res/xml/standalone_badge_gravity_top_start.xml
+res/xml/standalone_badge_offset.xml
+sans-serif-light
+saturation(%)
+screen orientation
+sign in
+sign up
+sleep time
+standby
+su
+su -M
+success
+successfully
+suu
+sync;am restart || svc power reboot userspace || busybox killall system_server;
+sync;reboot bootloader;
+sync;reboot edl;
+sync;reboot recovery;
+sync;svc power reboot || reboot;
+sync;svc power shutdown || reboot -p;
+temperature sensor
+timesu
+toolkit
+tv.danmaku.bilibilihd
+unknown
+vivo
+vivo x100 Pro
+xsu
+xzr.hkf
+xzr.konabess
+y
+√ The icon shows that the status is switched
+♻AboveBacked
+♻Installed(new)
+❄Forzen
+⭐Backed
+⭐Installed
+使用指纹
+使用生物识别
+保持唤醒
+修改APN设置
+修改后可点击“还原”->“确认”恢复修改前的机型。
+修改日历
+修改联系人
+修改通话记录
+修改音频设置
+全局搜索
+写入剪贴板
+写入手机存储
+删除缓存文件
+卸载快捷方式
+卸载文件系统
+后台定位
+壁纸
+媒体位置权限
+媒体音量
+安装应用
+展开状态栏
+工厂测试
+应用使用统计
+录音
+快速设置磁贴
+忽略电池优化
+打印服务
+拨号
+捕获音频输出
+接收手机启动完成事件
+接收用户首次解锁事件
+播放声音
+显示悬浮窗
+更改WIFI状态
+更改同步设置
+更改安全设置
+更改组件启用状态
+更改网络状态E
+更改设置
+更改配置
+更新设备统计
+杀死后台进程
+格式化文件系统
+清理APP缓存
+电池数据
+监听WAP推送
+监听彩信通知
+监听短信通知
+相机
+硬件定位
+禁用锁屏
+管理手机存储
+粗略定位
+精准定位
+绑定呼叫重定向服务
+绑定小部件
+绑定自动填充服务
+绑定辅助服务
+网络访问
+获取任务
+获取使用状态
+获取同步状态
+获取同步设置
+获取已安装应用列表
+获取应用大小
+获取账户
+获取通话记录
+蓝牙管理员
+设备管理
+设置动画速度
+设置壁纸
+设置时区
+设置时间
+设置调试APP
+设置进程限制
+设置闹钟
+设置闹钟完成
+设置首选(默认)应用
+访问WIFI状态
+访问网络状态
+访问联系人
+访问超级用户权限
+访问通知策略
+请求删除应用
+请求安装应用
+读取剪贴板
+读取手机号码
+读取手机存储
+读取手机状态
+读取日历
+读取日志
+读取短信
+读取精准手机状态
+读取输入状态
+账户管理
+通知监听服务
+重启应用
+震动
+音频焦点
+������BelowBacked
+������Installed(old)
+������FullBacked
+������Updated(sys)
+������Suspended
+使用MT编辑
+保存修改
+导入配置
+导出
+未发生修改
+自动优化
+重置配置
+sans-serif
+sans-serif-medium
+sans-medium
+sans-serif-condensed-light
+Delete
+999+
+Alt+
+Ctrl+
+Meta+
+Shift+
+delete
+enter
+全选
+加载中……
+我知道了
+执行失败
+执行成功
+搜索可选择项
+查找应用
+正在执行，请稍等…
+说明提示
+Menu +
+Shift +
+Fn +
+Function+
+Menu+
+Sym+
+OK
+space
+Fn+
+Alt +
+Ctrl +
+Meta +
+Sym +
+9008(EDL)
+Abnormal voltage, unable to count power consumption
+Activities
+Activity Boost
+Adaptive adjustment
+All
+Allow Clicker
+Are you sure you want to delete the frame rate logs for %s?
+Are you sure you want to reset all apps?
+Are you sure?
+Auxiliary governor pop-up alert on startup
+Average
+Average delay
+Average delay: Allows the FAS engine to dynamically adjust the frame interval(time) smoothing algorithm based on the frame rate variance
+Temperature aware: According to the battery and SOC temperatures, dynamically adjust the target frame rate to slow down the heating rate.
+Batch uninstall
+Big only
+Blocking the system's GPU Boost to avoid the frequency being raised even when the load is very low
+CMDLine
+CSV
+Click Allow automatically for you when third party requests are limited
+Compact
+Compile the app using the [everything] mode
+Configuration backup
+Conservative
+Desirable(third party)
+Dex2oat
+Disable
+Disable GPU Boost
+Disable LTPO
+Disable throttle
+Duration(minutes)
+Editing with MT
+Enabling window monitors in scene-daemon
+Environment
+Everything mode
+Expected
+Export
+Export content
+Exported
+Extended Memory
+Backing dev: %s
+Used: %dMB
+FAS Engine
+FPS Offset(‰)
+Fastboot
+Files
+Find contents
+Frametime Monitor
+Frametime statistics are displayed on the screen when FPS stats is activated.
+Free
+Games
+Get latest version
+Governor used by big cores during FAS/FEAS operation
+Governor used by little cores during FAS/FEAS operation
+Governor used by middle cores during FAS/FEAS operation
+Governor(big)
+Governor(little)
+Governor(middle)
+If the app cannot be recovered, You can try to delete /data/system/users/0/package-restrictions.xml
+Import content
+Jiffies stat
+Keep the screen on
+LTPO is forcibly disabled when in high refresh rate
+Language Package
+Launcher Boost
+License expired in %s(yyyy-MM-dd), please re-purchase.
+Limit the frequency as much as possible, as long as no serious lag occurs
+Load strings.xml from external storage
+Low Memory Killer
+Make up the full 16 points in one go and get the gold standard immediately
+Middle/Big
+Monitor in daemon
+No available configuration file found。You can visit other configuration sources to download configurations for this device
+No available mode configuration found
+No modification
+Not exported
+ORMS Editor
+Others
+Peak
+Performance tuning notifications use the system's own notification style
+Please download a configuration file first
+Points(available): 
+Points(details): 
+Points(total): 
+Points(used): 
+Points: --
+Points: 
+Powered by Scene
+Pro
+RAM
+Reads load statistics in jiffies from /proc/stat, which are usually accurate to 4ms.
+Refresh rate
+Refresh rate(active)
+Refresh rate(inactive)
+Remove the game?
+Reset content
+Restart your phone for the changes to take effect
+Restore to system initialization?
+Run the delete dexopt command to restore the storage space
+SCENE employs unique performance tuning strategies for games, and if you remove a game from this list, the experience may change!
+SWAP IO
+Save changes
+Scene
+Scene EP
+Scene HP
+Scene LP
+Scheduling
+Screenshot
+Search application
+Search for alternatives
+Select the FAS implementation to prioritize. The default prioritizes the system's own FAS, if it doesn't work well try switching to Scene'FAS
+Simplified notification
+SlowScroll
+Speed mode
+Status alerts
+Swappiness
+Target clusters
+The coexistence relationship between SCENE and system scheduling is dealt with
+The configuration has been disabled. However, it still works until the device is restarted!
+The functions on this page require the activation of accessibility services
+The number of available credits for this account is 0, please re-purchase, or check that you are logged in to the correct account!
+The refresh rate is maintained until the phone is restarted!
+Try delete /data/system/users/0/package-restrictions.xml to force reset all apps.
+UID
+Uperf designed by yc9559 for snapdragon 888 and older socs
+Uperf'Auto
+Upload
+Use FAS to limit which clusters are frequent
+Used
+User space FAS(Frame Aware Scheduling) implementation
+Violent braking
+WebDebug
+When the frame interval time returns to the normal range, the frequency should be reduced more promptly.
+When the remaining memory is insufficient, actively transfer the data in ZRAM to the write-back block (if supported).
+You cannot use this function if you have not obtained the ROOT permission
+ZRAM
+ZRAM Writeback
+[Experimental!] When the activity changes, it is allowed to briefly exceed the frequency upper limit of the current gear (mode)
+all apps
+automatic deduction
+automatic optimization
+export strings.xml
+fine-tuning the target frame rate, -50 means target frame rate -5%
+loading……
+shadow3'fas-rs
+yc9559'Uperf
+yinwanxi'UperfGT
+此配置专注于追求卓越的性能和体验
+此配置偏向于延长续航和减少发热
+此配置提供更均衡的性能和能耗表现
+访问fas-rs(由shadow3设计)项目的Git，下载Release版本并通过Magisk刷入，重启手机后即可在Scene里体验调度切换功能
+Enter 鍵
+使用「%s」分享
+分享對象
+刪除
+向上瀏覽
+提交查詢
+搜尋
+搜尋…
+搜尋查詢
+收合
+更多選項
+清除查詢
+瀏覽主頁
+空白鍵
+語音搜尋
+選擇應用程式
+開啟
+關閉
+$ bms/uevent
+$ usb/uevent
+%02d:%02d
+%s不存在!
+%s不是有效的JSON数据
+(*#*#4244#*#*)适用于Origin OS 3或更高版本
+(当前)
+* DownloadUrl(下载地址)
+* ID(模块ID)
+* Scene可能会收集您的设备型号、设备厂家、设备ID信息、硬件配置参数、性能统计、温控配置等数据，并发送至云端用于用户群体分析，和改进适配情况。
+* This prompt is displayed by the SCENE
+* 数值仅供参考
+1. 如果你是通过支付宝付款购买，因订单同步延迟，需耐心等待24小时再试。
+2. 如果你是通过发卡平台使用支付，则应该从发卡平台提取卡密进行兑换，而不是输入订单号。
+3. 如果你支付了低于套餐定价的金额，订单将永远不会被系统记录。
+4. 如果你使用的是云闪付、银行APP、AlipayHK、PayPal支付，请邮件联系索取兑换码！
+1.提高手机重启后还原ZRAM、Swapfile设置的速度
+2.根据设备RAM容量调整LMK参数，加强后台留存能力
+3.调整VM参数，提高ZRAM、Swapfile使用积极性
+AB/VAB TWRP注入
+ADB模式
+AOSP专属
+Activity变化时，允许短暂的突破当前档位(模式)的频率上限。此功能存在死机风险！
+App
+Author(模块作者)
+CPU 控制
+CPU频率限制
+ColorMatrix
+DPI、分辨率修改
+DPI不可低于96，0表示默认
+DPI的值必须 > 96
+Daemon中的监视器
+Delete 键
+Description(模块简介)
+DetailContent(详细介绍)
+DisplayModes [120] [90] [60]
+DownloadUrl(模块下载地址)是必要的
+EMMC存储寿命
+Enter 键
+Everything模式
+FAS
+FAS Lite默认余量为240~300MHz(按处理器区分)，微调余量可改变能耗或流畅度
+FAS 开发者选项
+FAS/FEAS工作期间，中核使用的频率调速器
+FAS/FEAS工作期间，大核使用的频率调速器。如果帧率表现不佳，可以尝试切换为performance
+FAS/FEAS工作期间，小核使用的频率调速器
+FAS引擎
+FAS状态提示
+FAS目标帧率
+FAS运行状态发生改变时弹出通知
+FEAS通过Perfmgr实现，启用该特性可以在某些游戏中大幅降低功耗。切勿在非游戏场景下开启！
+Feedback
+Frametime监视器
+Google 安全码
+Google 订阅管理
+Google服务器
+Google设置
+Google键事件
+HWUI使用Vulkan
+HWUI渲染引擎
+ID(模块ID)是必要的
+MAC已修改
+MIUI专属
+MIUI服务器
+MIUI温控
+MTK/天玑专属
+MTK/天玑处理器用于调试性能的选项
+Magisk 副作用警告
+Magisk操作失败！
+Magisk模块
+Magisk的仓库
+Meizu专属
+Memory Info
+Name(模块名称)
+OK，如果你要手机重启后自动开启本功能，请允许Scene开机自启！
+OK，建议重启手机一次！
+OPPO专属
+ORMS配置
+Prime核心(中核、大核)使用的调速器
+Prime核调速器
+ROM文件路径
+ROOT权限
+ROOT模式
+Recovery
+SCENE + 游戏中心
+SCENE-辅助服务
+SCENE与系统调度的兼容处理
+SCENE会针对游戏采用独特的性能调节策略，如果你将一个游戏从此列表移除，那么体验可能会发生改变
+SCENE默认
+SWAP设置
+Scene - 辅助服务已关闭！
+Scene-Online
+Scene-快速切换模式
+Scene增强服务
+你需要激活本服务，才能使用以下功能：
+
+1.性能调节（根据前台应用自动调整性能）.
+
+2.自动行为（在开关屏幕时切换网络或切换应用时回收进程）.
+
+3.自动安装（安装第三方应用时自动点击下一步）
+Scene对系统的大部分修改操作，现在都可以通过Magisk模块的形式进行了。但是，你先要同意Scene在你的手机上自动安装附加模块，并重启手机（建议）！
+Scene计划任务
+Scene计划任务完成
+Scene附加模块
+Scene集成的Busybox不支持你当前系统，请自己下载并安装Busybox
+Speed模式
+Swapfile
+Swapfile创建完毕，耗时%ds，平均写入速度：%dMB/s
+Swapfile效率远不及ZRAM，不推荐使用此优先级
+Swap被大量使用(%sMB)，短时间内很难完成回收。
+因此需要重启手机来完成此操作，请确保你的重要数据都已保存！！！
+UFS存储寿命
+UI/显示
+USB-PD快充
+Uperf
+Uperf衍生版本，更加强调游戏性能
+Use Freezer
+V2EX服务器
+VM Stat
+VM参数
+VersionCode(版本号)
+VersionName(版本名称)
+Web调试
+Xposed全局配置
+Xposed功能
+Yc9559设计的Uperf，适用于骁龙888和更旧的soc
+ZRAM 状态
+ZRAM回写
+回写块：%s
+已回写：%dMB
+总读取：%dMB
+总回写：%dMB
+ZRAM正在使用中，现在无法更改压缩算法。
+
+如需让设置生效，请点击下方的“调整”按钮
+ZRAM用尽之后，再使用Swapfile。推荐使用此优先级
+ZRAM的压缩率通常在20~45%之间
+[删除
+[卸载
+[启用
+[备份
+[复制
+[安装
+[性能调节]未开启，Scene不会根据前台应用调节性能，仅有[启用定位、独立亮度]等设置会起作用。
+[显示
+[模块]温控移除
+[模块]系统自救
+[清除数据
+[清除缓存
+[禁用
+[编译
+[跳过
+[还原
+[链接
+[隐藏
+[隐藏/卸载]的应用
+dex2oat编译中
+dex2oat编译可提升(低端机)运行应用时的响应速度，但会显著增加存储空间占用。
+
+确定为选中的 %d 个应用进行dex2oat编译吗？
+dex2oat编译完成
+dex2oat重置中
+extra_free_kbytes(KB)
+https://source.android.com/devices/tech/dalvik/jit-compiler?hl=zh-cn
+https://tinyurl.com/y3j7vszf
+jiffies统计
+logcat -d 到指定到位置
+ro.product.brand=
+ro.product.device=
+ro.product.manufacturer=
+ro.product.model=
+ro.product.name=
+vivo专属
+watermark_scale_factor
+√ 图标显示状态已切换
+♻已安装新版
+♻高于备份版本
+❄已冻结
+⭐已备份
+⭐已安装
+一个应用也没有选中！
+一律显示崩溃对话框
+一次
+一次性扣满16分，立刻获得金标
+一般应用
+一般系统会定时执行
+上传
+下一个任务
+下一步
+下个发行版
+下次计分:
+下载
+下载失败
+不再显示
+不可为空
+不排序
+不支持增量包更新。全量更新完之后，ROOT会丢失，需要自行重新获取ROOT权限。由于不正确操作或【意外】导致的损失，需自行承担！！！
+不是有效的JSON数据！
+不要同时执行多次内存回收操作~
+不要显示应用崩溃和未响应弹窗
+不需要（AOSP）
+与%s分享
+与ZRAM同时使用
+与界面显示或屏幕相关的选项
+专业模式
+专业版
+专业版(Account)
+专业版(Alpha)
+专业版(Trial)
+专业版(永久)
+严格模式
+中
+中核/大核
+中核调速器
+串联双电池
+为OnePlus/OPPO手机，机身左上角的快捷键增加短按和双击功能
+为后台应用程序显示“应用程序未响应（ANR）”对话框
+为当前设备安装去温控、锁帧模块 (仅适用于ColorOS、RealmeUI)
+为当前设备安装去温控、锁帧模块 (仅适用于Meizu)
+为每个应用单独设置调度策略
+为确保您是当前账号持有者，请输入登录密码
+主题色调
+了解工作原理
+了解更多
+交换分区
+亮度
+什么也没有修改！
+仅一部分设备支持旁路供电
+仅大核
+仅限当前用户
+从/proc/stat读取jiffies为单位的负载统计，该数据通常精确到4ms
+从SWAP读出：
+从“Scene-高级设定”组件同步Xposed设定失败！
+从云端恢复以下设置(与本机配置合并)
+ 应用偏见-冻结列表和设置； 应用策略-应用性能档位； 应用策略-应用刷新率； 应用策略-启用定位的应用列表； 应用策略-FAS-黑/白名单； SWAP设置； SCENE个性化设置； 卸载的应用列表； 自动点击黑名单； 应用/游戏分类设置；
+从偏见列表移除此应用并将其解冻
+从外部存储加载strings.xml
+从当前用户卸载
+付费购买
+以下应用未能恢复
+以下被加入偏见模式的应用，启动快捷方式已丢失或未创建成功，是否立即重新创建？
+以下设置会被上传(覆盖云端数据)
+ 应用偏见-冻结列表和设置； 应用策略-应用性能档位； 应用策略-应用刷新率； 应用策略-启用定位的应用列表； 应用策略-FAS-黑/白名单； SWAP设置； SCENE个性化设置； 卸载的应用列表； 自动点击黑名单； 应用/游戏分类设置；
+任务已取消
+任务结束
+优先于ZRAM使用
+优先级
+但如果图表中出现蓝色虚线，Scene后台进程被休眠，未能按计划的频率记录电池状态。
+低
+低亮度刷新率
+低亮度阈值(%)
+低内存优化
+低电量刷新率
+低电量提示级别
+低电量模式
+低电量模式触发级别
+低电量级别
+低电量阈值(%)
+余量偏移(MHz)
+作用范围
+你不能在这里杀死Scene
+你也来试试Scene吧，我觉得还不错，下载地址：
+ http://vtools.omarea.com/
+你可以通过系统的通知中心，查看任务运行进度和日志
+你可能输入了无效的兑换码，或该订单尚未记录！
+你可能需要手动删除已添加的快捷方式！
+你已安装其它作者提供的性能调节配置(位于/data/powercfg.sh)，更改配置源需先将其删除。现在要删除它并重启手机吗？
+你希望将“%s”添加到桌面，方便快速使用吗？
+你正在使用其它作者提供的性能调节配置~
+你的账号(邮箱)
+你确定要删除%s的帧率记录吗？
+你还没创建自定义命令
+你都还没打开文件呢，应用个毛啊！
+使ZRAM和Swapfile的使用顺序相同，数据交换过程中等量使用
+使应用从桌面消失且不可启动，但仍会在系统的应用管理列表显示
+使应用图标变为灰色，并阻止用户打开，系统要求 Android P+
+使用Daemon进程保持辅助服务存活，可能增加耗电
+使用Everything模式对应于进行dex2oat编译
+使用FAS限制哪些cluster的频率
+使用Speed模式对应于进行dex2oat编译
+使用settings/peak_refresh_rate实现刷新率切换，很容易被系统覆盖
+使用中
+使用云端记录的一些按钮数据，来点击特殊的跳过按钮
+使用兑换码
+使用协议
+使用场景
+使用基于Vulkan的HWUI渲染引擎，这是Android Q的新特性，已知会导致“播放视频”严重卡顿，部分软件偶尔未响应。有些手机甚至可能无法进入桌面！
+使用监视器
+使用过程
+使用高级设定，请在Xposed管理器中启用SCENE并重启手机！
+保存
+保存失败！
+保存失败，请检查是否已授予ROOT权限，以及文件是否被锁定！
+保存对温控的修改到选中的源文件
+保存配置失败！
+保存配置文件失败！
+保守升频
+保持应用程序清单声明的显示方式
+保持状态
+保活测试
+保留区块磨损
+保留应用数据
+保留桌面图标
+修复OTA更新验证
+修改MAC地址…
+修改MAC地址（方案1）
+修改MAC地址（方案2）
+修改后可点击“还原”->“确认”恢复修改前的机型
+
+使用DualBootPatcher多系统软件切勿使用本功能修改机型！！！
+修改失败！
+修改权限失败！
+偏好
+停止
+停止充电
+停留在锁屏界面时的刷新率
+允许
+充满容量
+充电
+充电中
+充电保护
+充电加速服务已禁用，可能需要重启手机才能恢复默认设置！
+充电应显示为正数，放电应显示为负数
+充电控制
+充电时保持屏幕点亮
+充电统计
+充电耗电
+充电调速
+先输入一个名称吧！
+免费
+免费版
+兑换后，积分没有增加
+兑换失败
+兑换成功
+兑换时提示订单号不存在
+兑换次数耗尽
+兑换码使用成功，但激活设备时出现错误，以下是详细错误信息，可以截图联系开发者(Email:1191634433@qq.com)
+兑换码使用次数已用完，无法激活更多设备。
+兑换码有效
+入睡时间
+全局搜索 + 小布助手
+全局设置
+全局负优化
+全局默认
+全部
+关机
+关注下个发行版更新(SCENE9)
+关闭
+关闭Swapfile
+关闭Swapfile后，删除/data/swapfile文件
+关闭此选项以临时禁用谷歌框架节省电量
+关闭此选项以禁用APP安全扫描程序
+关闭自动亮度
+其它
+其它 [su]
+其它杂七杂八的功能
+其它进程
+兼容模式
+内存使用情况
+内存充足，不需要清理！
+内容格式错误，无法保存！
+内核版本
+内部存储（本机）
+写入到SWAP：
+冻结(停用)应用
+冻结/解冻
+冻结偏见应用…
+冻结全部
+冻结应用时不隐藏桌面图标，而仅仅将其置灰（与应用管理中的[暂停使用]效果相同），从而避免冻结应用时破坏桌面布局，此功能需要Android P+
+准备解析配置
+减少存储占用，但运行性能大幅下降
+出现了一些错误
+出现错误，错误码：
+分享对象
+分享应用
+分享者(UID)
+分类
+分辨率
+切换HWUI渲染引擎，本功能仅支持Android O(8.x)、Android P(9.0)
+切换NTP服务器
+切换后重启
+切换夜间模式开关设置
+切换此应用的冻结状态
+创建
+创建Magisk模块
+创建Magisk模块，以空文件占位达到移除温控的效果
+创建Swapfile
+创建下载任务失败
+创建失败
+创建完成
+创建文件中
+初始化失败…
+删除
+删除Swapfile
+删除备份
+删除应用
+删除模块
+删除此应用的备份数据
+删除电池使用记录需要立即重启手机，是否继续？
+删除电池记录
+删除该任务？
+删除该系统应用的安装包
+删除选中的文件？
+利用FAS降低游戏功耗
+利用ForegroundService，让Scene尽量避免被休眠
+刷入分区镜像
+刷新率
+刷新率(活动)
+刷新率(非活动)
+刷新率显示
+刷新率管理
+前台允许
+前台应用发生变化，帧率录制结束
+前台服务
+前台进程
+剩余积分：
+剩余空间
+功率 / 时间
+功能
+加载候选列表
+动态充电速度
+动画程序时长
+勿扰模式
+包名
+千分比微调目标帧率，-50表示目标帧率-5%
+升级徽标
+卓越性能
+卸载
+卸载应用
+卸载时保留此应用所有数据
+如果你准备降级此应用或安装不同签名版本，请勿勾选！
+卸载更新
+卸载此应用(如果可以卸载的话)
+卸载选中的应用
+压缩
+压缩算法
+去支付
+去除！和×
+反转横屏
+反转竖屏
+取消
+取消偏见
+只从当前用户卸载，其它用户可以继续使用
+只重启系统界面而不重新引导系统（可能引发Bug）
+可以使用大部分[查看]功能和部分[修改]功能
+可以使用所有[查看/修改]功能
+可以使用部分[查看]功能
+可尝试删除 /data/system/users/0/package-restrictions.xml 强制重置所有应用状态
+可用的模板
+可选特性
+同意继续
+同步激活状态
+同步激活状态失败,
+同步超时，请确保网络连接畅通
+名称（不可重复，不可修改）
+后台任务开始运行
+后台任务通知
+后台编译
+后运行
+向桌面批量添加快捷方式
+否
+启动
+启动SWAP…
+启动后台过程失败
+启动失败
+启动失败，请重试
+启动帧率记录时，在屏幕上时显示Frametime统计图
+启动应用失败！
+启用
+启用FAS
+启用Google服务
+启用HAL和EIS，从而支持谷歌相机HDR+功能或避免闪退。可能导致相机无法开启或切换缓慢
+启用SCENE提供的辅助调速器降低功耗
+启用scene-daemon中的窗口监视器
+启用任务
+启用定位
+启用定位（离开后还原）
+启用更高的触摸采样率，这可能造成轻微的功耗增加
+启用状态
+启用的Swap
+吹牛扯淡
+命令
+命令列表
+命令行
+回头再说
+回收 ZRAM
+回收Swapfile
+回收缓存
+回退为系统自带版本
+图标
+图标顺序已保存
+在/data下创建
+在ADB模式下，除了可以访问Scene更多信息查看功能外，还会额外开放系统应用卸载、权限管理等功能，如果你误操作卸载了重要的系统应用，可能需要恢复出厂设置才能开机。
+
+如您愿意接受风险，使用时请务必小心谨慎，认真阅读功能提示警示信息，不要轻易卸载不明用途的系统程序！
+
+* Scene可能会收集您的设备型号、设备厂家、设备ID信息、硬件配置参数、性能统计、温控配置等数据，并发送至云端用于用户群体分析，和改进适配情况。
+在APP中启用
+在ROOT模式下，Scene提供的所有功能都可以被访问，其中也包括一些具有一定危险性的功能。
+例如：删除出厂自带应用、控制处理器性能、写入或还原系统文件。
+
+使用过程中可能会因为操作不当或功能缺陷，导致你无法进入系统界面，或者丢失重要数据。如果你从未听说过刷机、变砖、恢复出厂设置，并且没有备用设备，该模式可能并不适于你！
+
+如您愿意接受这些风险，使用时请务必小心谨慎，认真阅读各个功能提示警示信息，不要轻易触动不理解的功能按钮开关！
+务必不要在你[用于工作]或存有[重要数据]的手机上使用ROOT模式，以免造成无法挽回的损失！
+
+* Scene可能会偶尔收集设备型号、设备厂家、设备ID信息、硬件配置参数、性能统计、温控配置等数据，用于改进适配情况。
+在ZRAM之后使用
+在使用性能、极速模式运行游戏时启用旁路供电
+在剩余内存不足时，主动将ZRAM中的数据转移到回写块(如果支持)
+在变更配置源后，建议重启手机，是否现在就重启？
+在安装有效的性能调节配置之前，你不能开启本功能~
+在寻找其它功能吗？
+在屏幕上显示当前刷新率
+在屏幕上长距离滑动后判定为活动状态的时长
+在应用商店寻找并查看此应用
+在应用商店查看
+在应用请求显示悬浮窗、安装第三方应用时，弹出快捷授权窗口
+在手机屏幕关闭时，Scene会停止记录电池状态以减少耗电，在图表中显示为灰色虚线。
+在接近充满时调至缓慢充电
+
+并在夜间主动降低充电速度
+在未发生连续卡顿前不提升频率，最大程度压制频率
+在桌面显示“应用偏见”管理界面快捷入口
+在此粘贴/输入要执行的sh脚本
+在此输入
+在每次应用崩溃时显示对话框
+在游戏中启用
+在游戏中启用旁路供电减少发热
+在游戏过程中，根据帧率调节CPU频率限制。这可能是一种FAS实现。你可以强制关闭，但不能对未适配的游戏强制打开。
+均衡
+均衡模式
+基础模式
+基础模式下无法恢复应用，请切换至ADB/ROOT模式，或通过adb shell执行以下代码:
+基础模式下，仅供查看，无法保存
+增强LMK
+处于高刷新率档位时，强制禁用LTPO
+备份APK
+备份分区镜像
+备份应用
+备份应用安装包文件
+备份权限配置
+备份此应用的权限设置(Appops)
+备份设置
+备份还原
+备份选中的 %d 个应用？
+复制包名
+复制失败
+复制成功
+复制此应用的PackageName
+复制输出
+外部存储(SD卡)
+外部来源
+外部来源(Uperf)
+外部附加(Magisk)模块
+夜间模式
+大小
+大核调速器
+大约还需
+奇怪的错误出现了，以下是错误详情:
+好了, 请重启手机
+好咯，内存回收结束~
+如果ZRAM太小，设备性能会下降且功耗上升
+如果你是通过支付宝付款购买，因订单同步延迟，需耐心等待24小时再试。
+如果你的系统能正常同步时间，就没必要更换NTP服务器
+如果应用无法恢复，可尝试删除 /data/system/users/0/package-restrictions.xml
+如果开启Swapfile后出现死机情况，可尝试开启此选项。正常情况下不需要
+如果当前设备已经消耗了16积分，可以免费升级为永久许可证，升级后此设备将不再消耗积分。但这会改变积分消耗记录，并且不可撤销。也可以选择一次性扣满16分，使本机立刻获得永久许可，但不建议这么做。
+如果系统更新时，下载了全量包仍提示解压失败或dm-verify，可以尝试点击本选项
+如果输入的账号不存在，将会自动创建。在多个设备上登录同一账号时，账号积分也会共享。
+如需使用“充电调速”、“充电保护”功能，请务必保持Scene后台运行！
+如需结束进程，请再次点击
+安卓应用
+安装OTA更新
+安装一个自动救砖模块，以应对操作不慎导致的系统故障
+安装点击
+安装第三方应用时，自动帮你点“下一步”和“安装”
+安装路径
+完全隐藏
+完成
+官方上传
+定位图标
+实时修正
+实际上限电流：
+实验性
+密码
+密码校验
+密码：
+对应用进行dex2oat编译，降低运行时的CPU和RAM占用。编译过程可能需要半个小时，系统更新后需要重新编译！
+对所有函数进行AOT编译(优化性能和RAM占用)
+对所有应用都生效的配置选项(LSPosed需要自行配置作用域)
+对此应用进行dex2oat处理
+对热点函数进行AOT编译(平衡性能和存储占用)
+导出strings.xml
+导出为CSV
+导出为长截图
+导出分区镜像，你需要确保还有足够的存储空间，否则导出的文件可能会残缺、无效。
+导出失败
+导出成功
+导出记录为CSV？
+导出配置
+将CPU温度墙提高到105°C
+将TWRP合并到boot分区。*此操作具有一定风险。
+将会提取APK文件到/sdcard/backups目录下
+将修改后的温控配置拷贝到 /data/vendor/thermal/config 目录，使配置立即生效。
+
+经测试，在未遭到破坏性修改的 MIUI 12&12.5系统上，此功能工作正常。其中测试设备包括：855、865870、888处理器机型
+
+配置生效情况自行检查 /data/vendor/thermal/decrypt.txt 或 /data/vendor/thermal/thermal.dump 判断！
+将偏见列表中的所有应用冻结
+将应用偏见列表中的所有应用解冻
+将应用复制到/system/app目录下，适用于大多数情况
+将应用复制到/system/priv-app目录下
+将应用复制到系统目录
+将当前统计会话数据导出到/sdcard/%s。如果文件已存在，将直接覆盖。
+将正在浏览的配置导出到%s，如果文件已存在将会直接覆盖。
+小布识屏 + 相机
+小核调速器
+屏幕亮度低于此值时判定为低亮度
+屏幕关闭
+屏幕关闭，未记录电池状态
+屏幕处于较低亮度时的刷新率
+屏幕捕获(录屏)
+屏幕旋转
+屏幕显示方式
+屏幕显示状态变化，帧率录制结束
+屏幕测试
+屏幕滤镜
+屏幕点亮
+屏幕点亮，未记录电池状态
+屏蔽按键
+屏蔽通知
+屏蔽通知时Scene会自动清除新通知，可能错过重要消息
+峰值记录
+已使用
+已使用寿命
+已保存的WIFI记录
+已充满
+已冻结应用 ×
+已发送创建快捷方式申请
+已启用
+已复制：
+已存在同名命令，内容为：
+已完成开机自启动
+已导出
+已开机
+已更新
+已激活
+已用
+已禁用
+已解冻应用 √
+已超过预估寿命
+已过期
+已进入PD快充模式
+已选择 %d 个应用，删除系统应用可能导致功能不正常，甚至无法开机，确定要继续删除？
+已通过Magisk完成操作，请重启手机~
+已通过Magisk更改参数，请重启手机~
+已通过Scene解冻应用：
+已通过ZRAM回写释放足够的内存
+已锁定悬浮窗位置，你也可以 [长按] 此图标，使悬浮窗不可操作
+帧率录制结束！
+帧率微调(‰)
+帧率记录
+帧率记录器
+帮助
+常用于刷入boot、recovery、persist、devcfg、dtbo等img类型文件。刷入错误的文件，可能会导致手机无法进入系统，甚至需要返厂维修。请确保选择的文件有效且适用！
+常见问题
+常驻通知
+平均功耗
+平均延迟
+平均延迟：允许FAS引擎根据帧率方差，动态调整帧间隔(时间)平滑算法
+温度感知：根据电池和SOC温度，动态调节目标帧率，以减缓发热速度
+广告流量是一些软件开发者/商的重要收入来源，如果你的时间不是非常紧迫，那么建议您浏览并点击你喜欢的广告内容^_^
+应用
+应用&权限
+应用[%s]正在请求获取权限
+[%s]
+是否允许？
+应用似乎已被卸载！
+应用偏见
+应用包名
+应用名
+应用安装位置
+应用安装扫描
+应用没有自带适用于你手机的性能调节配置。可以访问其它配置源查找和下载适用于本设备的配置。
+应用温控
+应用温控配置成功~
+应用程序
+应用策略
+应用管理
+应用设置
+应用请求以下权限时，自动点击允许。* 发送通知, 获取已安装的应用, 获取位置信息
+底座模式
+开关CPU核心
+开关原生安卓系统自带的省电模式（不是第三方UI定制的省电模式）
+开发者工具
+开发者选项
+开启
+开启充电加速…
+开启沙箱后，所有应用程序将无法访问本机存储根目录（而不仅限于TargetAPI >= Q的应用）
+开启设备的网络调试端口，方便开发人员免数据线连接电脑，千万不要在公共WIFI网络环境下开启本选项！
+开始下载文件
+开始后台编译，请查看通知了解进度
+开始回收少量内存(长按回收更多~)
+开始运行
+开机后应用
+开机后应用当前设置，需要允许Scene开机自启动
+开机后自动修改
+开机完成
+开机自启(要允许Scene自启动)
+弹性慢速滚动
+弹窗动画时长
+强制dex2oat编译
+强制分屏
+强制压缩内存
+强制旋转
+强制旋转屏幕方向（不能使竖屏应用强制横屏，但可以把手机倒过来用？）
+强制更改屏幕亮度
+强制横屏
+强制横屏显示此应用
+强制此应用竖屏显示
+强制竖屏
+强制重新编译
+当前充电速度，除以
+当前插槽
+当前状态：
+当前账号
+当帧间隔时间回到正常范围内时，更快的降低频率
+录制时长(分)
+很好，现在来设置一些细节的参数
+微信付款 + 支付宝付款
+微信扫码 + 支付宝扫码
+微调参数
+忘了账号/密码？
+快乐总是短暂的
+快捷启动
+快捷授权
+快捷方式
+快捷方式丢失
+快捷方式创建失败
+快捷键增强
+快速授权
+快速更改（Android7.0+）
+快速降频
+忽略
+忽略此应用
+性能
+性能模式
+性能监视器
+性能调节通知使用系统自带的通知样式
+性能配置-均衡
+性能配置-性能
+性能配置-极速
+性能配置-省电
+恢复
+恢复充电
+恢复应用
+恢复设置
+恢复选中
+息屏时监视器悬浮窗保持开启，可能增加耗电
+您已安装Magisk框架，建议使用附加模块最新版本增强SWAP控制的可靠性，附加主要作用如下：
+您的设备未安装Magisk框架，不能使用本功能~
+悬浮通知
+慢点 世界赏心悦目
+我不同意
+我同意更改我的激活状态和账单历史
+我已了解并愿意承担风险
+我已了解并接受协议
+我已支付
+我的定时任务
+我的游戏
+我的触发器
+我的设备
+所有回环设备都已被占用，无法完成挂载！
+所有应用
+所有来源
+所有进程
+所选应用已卸载
+所选的应用已被卸载！
+所选的文件已被删除，请重新选择！
+手动控制
+手势刷新率
+手势导航
+手机会根据兼容情况决定是否激活USB-PD充电，无需手动设置。手动开关会导致充电速度缓慢，因此不允许手动修改！
+手机信号
+手机重新启动后，自动应用当前设置
+(需要允许Scene自启动)
+手速太快了，上个操作还没完成！
+打开SCENE时，自动更新性能调节配置
+打开应用时保持当前性能调节状态
+打开应用自动执行操作
+打开此应用时，切换到均衡模式
+打开此应用时，切换到性能模式
+打开此应用时，切换到极速模式
+打开此应用时，切换到省电模式
+打赏
+执行
+执行FSTRIM
+执行dexopt删除，恢复存储空间
+执行操作
+执行时机
+批量卸载
+批量添加快捷方式
+批量添加快捷方式可能会失败，你可以长按应用图标，发送单个快捷方式到桌面！
+找回应用
+抱歉
+抱歉，您的内核不支持该功能特性~
+抱歉，没有获取到ROOT权限
+拒绝
+拓展内存
+回写块：%s
+已使用：%dMB
+挂载为回环设备
+指定此应用运行期间，屏幕显示方向
+指定的配置文件不存在或无读取权限
+指定项已丢失
+按CPU
+按PID
+按RES
+授权已于%s过期，请重新购买。
+接受协议
+接受风险
+接口未响应，请检查网络连接或稍后再试！
+控制内存使用率，避免致命卡顿
+提交查询
+提示
+提高监视器悬浮窗刷新速率
+搜索
+搜索 模块名/ID/作者
+搜索…
+搜索内容
+搜索应用名
+搜索权限名称
+搜索查询
+搜索进程名
+搞不定，你这内核不支持！
+操作失败！
+操作失败，计算容量出错!
+操作完成！
+操作已完成！
+操作成功
+支付完成需12~24小时后，转账单号/订单号才可用于激活，在此之前提示无效属于正常现象！
+收到消息时在屏幕顶部显示悬浮通知
+收起
+数值范围为0~1000，其中1000表示10%，表示内存水位线low/min/high三个数值之间各相差(物理RAM容量的)10%。
+
+例如(我的手机)：
+pageSize=4KB
+managed=1951743(pages)
+min_free_kbytes=10900(KB)
+watermark_scale_factor=500
+
+此时min值为
+10900(KB)/4(PageSize)=2725(pages)
+low值大约是
+1951743*5%+2725≈100312(pages)
+high值大约是
+1951743*10%+2725≈197899(pages)
+注：最终的low、high值，可能受extra_free_kbytes影响而偏大
+
+这个例子中，
+min=2725=10MB
+low=100312≈392MB
+high=197899≈773MB
+
+意味着，内存低于392M便会开始回收内存，直到可用内存高于773MB~
+数据伪装
+数据压缩算法：%s
+原始数据大小：%s
+压缩后的大小：%s
+物理内存占用：%s
+内存占用限制：%s
+压缩率　　　：%s
+数据压缩算法：%s
+原始数据大小：%s
+压缩后的大小：%s
+物理内存占用：%s
+最高内存占用：%s
+内存占用限制：%s
+压缩率　　　：%s
+文件下载中
+文件下载成功
+文件导入
+文件浏览
+文本编辑
+断开充电器
+新的密码
+旁路供电
+旋转屏幕
+无可用优化项，Scene未做出任何更改
+无帧率记录
+无效的快捷方式！
+无效的页面配置输出
+无法创建快捷方式，可能没有权限
+无法打开活动~
+无法执行恢复
+无法确认温控是否应用成功，请检查日志或通过dump thermal-engine验证生效情况！
+无法获取详情，该进程可能已经退出!
+无论应用是否已经进行过dex2oat，都强制重新编译它
+无障碍Daemon
+日志已转储到
+日志转储
+时段限制
+是
+是否下载文件
+是否导出
+显示CPU、GPU、RAM和电池状态
+Tip: 悬浮窗口可点击[展开/折叠]，双击关闭
+显示CPU、GPU负载和电池温度
+显示Scene判定前台应用过程的日志
+显示Scene的迷你性能监视器(OLED设备小心烧屏哦~)
+显示为：
+显示各个温度传感器的数值
+显示后台应用未响应
+显示用于分析游戏帧率的录制工具
+显示运行中的进程，按CPU占用排序
+暂不可用
+暂停执行已缓存的应用。此特性来源于使用Google AOSP，可能不适用于中国本土化定制的ROM。
+暂无可用选项！
+更多选项
+更换手机/主板后激活失效
+更换设备
+更换账号
+更改应用的禁用、隐藏状态
+更改未生效
+替换到/data/vendor/thermal，无需重启手机立即生效。配置根据系统温控文件，由程序自动处理生成，请确保你的系统自带温控是官方原版！
+最大功耗级别
+最大频率
+最小功耗级别
+最小频率
+最高
+有一个后台编译过程正在进行~
+有效期至----/--/--
+有效期至:
+未充电
+未创建
+未启动
+未启用
+未定义
+未导出(android:exported=false)的活动无法正常打开，需以ADB/ROOT等更高权限打开
+未找到可用的配置文件
+未找到备份文件 %s
+未找到对应应用
+未操作手机时的刷新率
+未检测到配置文件，已自动禁用性能调节！
+未激活
+未登录账号
+未知
+未知模式
+未知设置
+未知错误:
+未能启动浏览器！
+未能应用温控配置！
+未能获取当前应用进程，请检查辅助服务是否激活！
+未获取到设备SN(主板ID或CPUID)，无法完成激活。需要先切换到ROOT模式！
+未获取到设备SN(主板ID或CPUID)，无法完成激活。需要先切换到ROOT模式！
+注意：如果你无需使用ROOT模式下的功能，是不需要购买专业版的！
+未获得设备SN
+未设置备注，点击此处输入
+未进入PD快充模式
+未选中任何一项！
+本功能为了方便隐藏了“Google设置”的定制系统，打开“Google设置”
+本页设定，修改后重启手机才会生效
+本页面的功能需要激活无障碍服务
+机型信息请不要输入特殊符号！
+已兼容【应用变量】模块的机型代码，复制后重新打开此窗口即可使用！
+机型修改
+杀死安卓应用
+杂项
+杂项设置
+来自SCENE
+极速
+极速模式
+查看 >
+查看Google安全码页面，用于授权登录新的设备
+查看保存的WIFI
+查看全部
+查看和管理你在Play商店上订阅的付费内容
+查看温度传感器当前数值
+查看统计的线程负载情况
+查看详情
+标识当前设备没有实体按键，关闭此选项后系统将不会提供手势和虚拟导航键。重启生效
+标题
+核心分配
+根据传感器自动旋转屏幕方向
+根据线程负载分配合适的CPU核心
+桌面快捷入口
+检查CPU温度
+检查并获取必需权限…
+检测到你已开启“性能调节”，你手动对CPU、GPU的修改随时可能被覆盖。
+
+同时，手动调整参数还可能对“性能调节”的工作造成不利影响！
+检测到你正在使用Magisk作为ROOT权限管理器，并且/system/app和/system/priv-app目录已被某些模块修改，这可能导致这些目录被Magisk劫持并且无法写入！！
+检测到已复制的机型信息：
+
+$copyData
+
+是否立即使用？
+检测到应用启动时，允许短暂的突破当前档位(模式)的频率上限。
+检测到系统中可能限制性能的组件，是否将其禁用(重启手机后还原)？
+检测工具
+概况
+概览
+模块下载后，请自行在Magisk Manager中刷入,并重启手机！
+模块分享
+横屏
+正在关闭SWAP，这可能很慢
+正在加载数据…
+正在启动应用……
+正在执行操作……
+正在执行操作，请稍等…
+正在执行自启动脚本…
+正在调整，请耐心等候…
+正常
+正常关机
+正常重启
+此修改重启手机后生效
+此值指定Linux内核会额外保留多少物理内存，当内存不足时会立即开始压缩内存到SWAP/ZRAM，在可用内存回升到合理范围之前设备会明显变得缓慢
+
+简单地说extra_free_kbytes设置越大，则内存回收(swap或杀死进程)越积极，但不建议设置过大，以免浪费物理内存而加重磁盘/处理器负担！
+此兑换码可使用%d次。已使用%d，用于激活了以下设备：
+此功能仅在ADB/ROOT模式下可用
+此功能只在SDK%d ~ %d的系统运行
+此功能只在SDK%d的系统运行
+此功能已被锁定
+此功能需要在ADB模式下才能使用
+此功能需要在ROOT模式下才能使用
+此处统计的数据为：在每个应用前台显示期间的电池[电流|温度]平均值，并非指该[耗电|温度]均由此应用造成！
+
+你需要激活辅助服务，并让Scene保持后台运行，如果还是没有记录数据，请尝试校准电流单位！
+此应用的性能调节模式跟随“全局默认”的设置
+此页面，在国内(CN)可能需要“虚拟专用网络”才能正常访问
+每天
+永久删除这些备份文件？
+永久授权丢失
+永久授权是指某台设备可以无限期使用ROOT模式，但不意味着与该账号关联的所有设备都具有永久授权。
+更换设备/主板后丢失永久授权，属于预期内结果。
+沉浸式体验
+沙箱机制
+没有参数需要更改!
+没有权限启动这个Activity
+没有获得ROOT权限，不能使用本功能
+没有读取到这个文件，也许不支持您的设备吧！
+没有读取文件的权限！
+注册
+注册/登录
+注意：%s与%s是不同的数据。为避免引起故障，Scene已拒绝导入。
+注意：SmartP.db与teg_config.db的数据并不通用。为避免引起故障，Scene已拒绝导入。
+注意：你需要允许Scene自启动，下次开机才会生效！
+注意：这是试验性功能，可能导致系统/设备损坏！
+注意：部分应用在清单文件里指定了安装路径，安装位置可能不受此设置控制
+注：SCENE FAS实时跟踪屏幕内容更新，但无法区分是游戏内容或是[通知]、[悬浮窗]、[小窗]引发的更新，务必减少各种干扰以提高FAS稳定性.
+活动
+活动/服务
+活动刷新率
+活动时间限制（分钟）
+测试运行
+浏览选定目录
+消耗积分：
+添加已冻结的普通应用，到应用偏见列表
+添加应用
+添加快捷方式
+添加成功！
+添加此应用的快捷方式到桌面
+清logcat缓冲区
+清理电池优化白名单
+清空logcat缓冲区，以便于重新开始抓取错误
+清空列表
+清空应用在当前用户的数据，不影响其它用户
+清空应用数据，回收存储空间
+清除数据
+清除查询
+温度
+温度 / 时间
+温度传感器
+温度感知
+温度监视器
+温度高于此值时激活旁路供电
+温控编辑
+温控配置切换
+渲染界面……
+游戏
+游戏中刷新率
+滑动活动时长(毫秒)
+激活SWAP
+激活信息无效
+激活失败：
+激活已失效
+激活成功，建议重启Scene！
+激活状态:--
+点击允许
+点击右上角的菜单，选择并编辑温控文件，编辑完成后点击保存~
+
+注意：随着安卓系统不断更新，要修改系统分区变得越来越困难，可能修改无法成功保存，或重启后即被自动还原，建议使用magisk模块来完成温控修改！
+
+温控文件一般是在/system/etc或/vendor/etc目录下，名称以“thermal”开头，后缀为“.conf”
+点按活动时长(毫秒)
+点此去激活无障碍服务
+热重启
+物理内存
+特定场景优化配置(Joyose)
+状态提示
+状态未知
+独立亮度
+玩把游戏压压惊
+环境配置
+现在，先校验一些权限设置…
+现在，拖动滑块调整Swapfile大小
+现在，拖动滑块调整ZRAM大小
+现在，请检查 [界面显示]、[触摸操作]、[屏幕指纹解锁]、[密码解锁] 等功能是否正常。
+
+如果倒计时结束你还没有点击“确认修改”，Scene将会自动恢复默认分辨率和DPI！
+理论续航
+用完ZRAM再使用
+用户
+用户分享
+用户后台进程
+用户空间FAS(Frame Aware Scheduling)实现
+用户评价
+由Scene增强内存管理，主动进行回写、压缩、进程终止等操作
+电压异常，无法计算功耗
+电池
+电池(充电)状态变化，帧率录制结束
+电池、充电
+电池优化
+电池温度达到阈值，且CPU温度不低于80℃时，才激活旁路供电
+电池电量
+电池电量过低时的刷新率
+电池：
+电流 / 时间
+电流单位校准
+电源键 + 相机
+电量 / 时间
+电量不低于10%时，禁止通过USB或低速充电器进行充电
+电量不足
+电量低于
+电量低于此值时判定为低电量
+电量过低，请及时充电！
+电量限制值（%）
+电量高于
+界面切换动画时长
+登录
+登录失败，未知错误
+登陆成功
+监测当前应用消耗CPU资源最多的线程
+监视器保持开启
+省电
+省电模式
+知道了
+确定
+确定从Scene服务器删除此模块？
+确定切换[虚拟键/全面屏设备]标识，这可能导致界面异常？
+确定删除属于 %s 的%d条记录吗？
+确定删除？
+确定刷入？
+确定卸载选中的 %d 个应用？
+确定卸载选中的 %d 个系统应用？
+确定取消编辑返回上级页面吗？未保存的修改将会丢失。
+确定导出？
+确定将选中的 %d 个应用数据清空？
+确定要导入%s到编辑框吗？
+确定要将 %s 写入到 %s 分区吗？
+确定要将 %s 导出为 /sdcard/%s.img吗，此操作会覆盖已存在的同名文件。
+确定重置所有应用?
+确定重置？
+确认修改
+确认卸载？
+确认重启手机？
+禁止GPU Boost
+禁止USB/低速充电
+禁止充电
+禁止前台服务
+禁止在部分应用中查找和点击跳过按钮
+禁止应用创建前台(foreground)服务，有助于消除“**正在后台运行”通知
+禁止系统boost GPU频率，以免在低负载状态下拉升到较高频率
+禁用
+禁用ColorOS的GameOpt服务，可以消除系统策略与第三方(性能调节)策略的冲突，但会导致游戏工具箱的一些功能失效
+禁用GameOpt
+禁用LTPO
+禁用温控
+禁用硬件加速，并减少UI缓存大小，这将卡到怀疑人生
+禁用网络验证
+离开应用界面超过此时间后冻结，0表示不限制。锁屏1分钟后自动冻结所有偏见应用，不受此设置影响！
+积分: --
+积分明细：
+积分：
+移除该游戏？
+空格键
+空闲SWAP不足以完成自动回收~
+立即兑换
+第三方应用程序相关选项
+等待超时，请确保你的Root管理器正在后台运行，并重试！
+
+请确保你没有阻止“授权管理器(SuperSu、Magisk Manager等)”自启动，并允许后台弹出窗口、显示悬浮窗等权限。如果一直没有弹出授权对话框，建议重启手机再试！
+
+简化通知
+管理
+类型
+精准监视器
+系统
+系统不支持或目录已被破坏，无法应用温控配置！
+系统后台进程
+系统根据用户操作短时间内提高CPU频率，极大的提高流畅度，关闭后可能会出现卡顿
+系统根据电量分阶段调整充电速度上限，有助于保护电池寿命
+
+一般建议保持默认设置
+系统版本
+系统版本不符
+系统版本过低
+系统版本过高
+系统默认
+累计积分：
+红色视弱（红绿不分）
+约充入 %.2fWh
+线程监视器
+线程负载统计
+给你分享了一份性能测试报告:
+ %s
+统计记录已清理
+继续
+绿色视弱（红绿不分）
+缓存已清理
+编译一切可以被编译的内容(优化性能和RAM占用)
+网络：
+老年人直呼内行
+耗电
+耗电统计
+耗电记录、低电量
+耳机
+联系/求助(Email)
+能耗感知
+脚本内容不能为空哦！
+脚本执行
+脚本资源丢失
+
+脚本输出内容
+脚本运行结束
+自动
+自动优化未成功
+自动旋转
+自动添加
+自动点击
+自动点击“跳过”按钮，可帮你自动跳过一些开屏广告，但会降低系统性能且存在误点现象
+* 只在简体中文下使用才有较好的效果
+自动补扣
+自动跳过广告或点击应用安装界面的下一步
+自动隐藏状态栏、导航栏
+自动（系统自动决定）
+自启动
+自启动任务未执行
+自启动提示
+自定义
+自定义NTP服务器
+自定义WLAN MAC
+自定义与120、90、60Hz对应的DisplayModeID，如果你不了解请不要修改，默认值-1表示程序自动匹配
+自定义命令
+自定义手机DPI或分辨率，可能导致设备无法正常启动，或UI错误
+自定义手机WIFI网卡MAC地址，仅支持部分设备
+自定义手机WIFI网卡MAC地址，仅支持部分设备，比较适合Android Q+
+自定义未完成，%s调度参数尚未配置
+至少应该开启一个核心
+色彩校正
+色彩校正模式
+色彩饱和度
+获取云端配置失败
+获取最新版
+获取状态
+获取用户ID失败！
+获取账户积分记录失败
+蓝牙
+蓝色视弱（蓝黄不分）
+虚拟键/全面屏设备
+要覆盖已存在的同名命令？
+覆盖配置
+解冻全部
+解冻所有应用，并清空应用偏见列表
+解析/data/misc/wifi目录下的wpa_supplicant.conf或WifiConfigStore.xml
+解析配置中
+触发事件
+触发手势或操作桌面时的刷新率
+触摸屏幕或按下按键时的刷新率
+警告
+警告：修改分辨率、DPI可能导致触摸失灵，或界面错位无法正常操作！
+警告：修改机型可能导致无法开机，或部分功能不能使用！
+订单号 / 兑换码(卡密)
+讨论、分享
+让SCENE控制屏幕刷新率
+让Scene根据你的RAM容量，自动调整LMK参数，从而增强后台能力（可能导致低内存时卡顿）。如需恢复，请关闭该选项重启手机，如需开机后自动设置，请允许工具箱自启动
+让应用从桌面和系统的应用管理列表消失，但你仍然可以在Scene找回它
+设备信息
+设备将在5秒重启~
+设备性能
+设备解绑失败
+设定将一直生效，直至重启手机！
+设定重置
+设置CPU控制参数…
+设置ZRAM容量…
+设置低电量级别，以及触发低电量模式的级别
+设置备份
+设置隐藏的状态栏图标
+访问Scene官网
+访问Uperf(由yc9559设计)项目的Git，下载Release版本并通过Magisk刷入，重启手机后即可在Scene里体验调度切换功能~
+访问Uperf(由吟惋兮为提升游戏性能改造)项目的Git，下载Release版本并通过Magisk刷入，重启手机后即可在Scene里体验调度切换功能~
+试用时间已结束，需要购买专业版才能使用ROOT模式
+该功能不支持添加快捷方式
+该功能只支持Android N（7.0）以上的系统！
+该功能暂不支持您的设备！
+该方案未适配本设备~
+该目录下没有文件！
+该账号可用积分为0，请重新购买，或检查是否登录了正确的账号！
+该选项只在部分设备/场景生效，如MIUI 13的桌面动画速度
+详情
+语言包
+语音搜索
+说明：
+数值越高会越积极的使用SWAP，此设置对流畅度的影响难以感知，酌情调整即可~
+说明： Swapfile属于磁盘交换技术，速度受UFS性能影响。请勿在小容量或空间不足的手机上使用此功能，以防闪存老化过快！
+说明： ZRAM是SWAP的一种实现。可用内存变得不足时，会对内存中的部分数据进行压缩。但CPU会因此变得繁忙~
+说明：旧的Android手机回收SWAP(包括ZRAM)的速度非常慢(1~5MB/s)，建议清空后台以减少SWAP占用，节省回收时间
+请从Scene官网下载安装“Scene-高级设定(Scene Xposed Plug-in)”，并将其设为允许后台自启动！
+请先下载一个配置文件
+请先为Scene授权显示悬浮窗权限！
+请先回到调节界面，开启 [性能调节] 功能
+请先在Xposed管理器中启用“Scene”，并重启手机
+请先完成登录
+请先授权允许Scene“修改系统设置”！
+请先授权允许Scene“通知使用权限”！
+请先设定SWAP大小！
+请在系统设置里激活[Scene 辅助服务]选项
+请检查你的设备
+请检查网络是否顺畅，以及Scene是否更新到最近版本
+请注意
+请确认
+请稍等…
+请耐心等待~
+请输入DPI
+请输入你所知道的NTP服务器地址
+请输入数值
+请输入用户名/密码
+请输入颜色
+请进入需要记录帧率的应用，并点击屏幕右上方显示[数字]的小按钮开始记录帧率！
+请选择
+请选择你要移除的设备
+请选择应用
+请选择应用备份目录
+请选择文件
+请选择目录
+请选择颜色
+请通过ADB执行以下代码，激活ADB模式
+请长按选择目录
+调度器参数
+调整
+调整LMK参数…
+调整ZRAM
+调整充电速度限制。疯狂调高毫无意义，因为并不会取得实际效果，请在有效范围内调节数值
+
+注意：上限数值仅供参考，请以实际充电速度为准！
+调整各种动画时长
+调整滚动速度和惯性阻尼、长按与短按触发时长等参数，使触控体验更佳
+调节
+调节性能至
+调试窗口
+调速器
+谷歌相机需要自行下载适合自己机型的版本
+负载监视器
+负载：
+购买专业版
+起床时间
+越接近原生的系统越适用
+路径
+跳过
+跳过广告
+跳过广告+
+转为系统应用
+转到上一层级
+转到首页
+轻触或点击屏幕后判定为活动状态的时长
+辅助服务已失效，请重新激活辅助服务！
+辅助服务已激活
+辅助服务配置已更新~
+辅助调速器
+辅助调速器启动时弹出提示
+输入法
+输入的MAC地址无效，格式应如 a0:c0:9d:8b:95:01
+输入的色值无效，仅支持类似 #ff88aa00 的格式
+达到%d%%停止充电，低于%d%%恢复
+达到指定电量后停止充电
+
+注意：长期使用可能导致电量显示失准
+过渡动画时长
+运行中的服务
+运行普通应用时使用辅助调速器抑制处理器性能和功耗
+运行游戏时使用辅助调速器抑制处理器性能和功耗
+运行游戏时的刷新率
+运行状态
+运行结束，但出现错误
+返回上一页
+还原
+还原备份
+还原应用&数据
+还原数据
+还原此应用的备份数据
+还原选中的 %d 个应用和权限设置(如果有)吗？
+还原默认
+这个Activity被禁用了，无法打开
+这个文件名，看上去不是一个温控配置文件~
+这将替换编辑框内所有内容，确定要继续吗？
+这将清空你对单个应用配置的【性能调节、独立亮度、屏幕旋转、内存(cgroup)、自动加速、性能监视器】选项！
+这将重置所有配置(不仅限于正在编辑的内容)，回退到系统自带的版本，确定如此吗？
+这是一些关于SWAP积极性、内存水位线的调整
+这是你以前激活过的设备，本次激活不消耗兑换码有效次数。
+这是你曾经激活过的设备，本次兑换不消耗兑换码有效次数。但激活设备时出现错误，以下是详细错误信息，可以截图联系开发者(Email:1191634433@qq.com)
+进入系统的电池优化设置界面
+进入编辑模式，长按图标可以拖动位置
+进程
+进程列表加载失败
+进程查杀
+进程监视器
+进程管理
+进程管理器暂未兼容你的手机！
+进阶功能
+远程ADB调试
+连接充电器
+连接到“Scene-高级设定”插件失败，请不要阻止插件自启动！
+迷你监视器
+退出
+退出登录
+退出登陆成功
+适用于A/B(含VAB)分区设备的手动安装更新
+适用于Android 7.0+，同开发者设置中的“强制将Activity设为可调整大小”选项。开启此项，从而对声明支持分屏的应用进行分屏操作！
+适用于Android M+，清理Doze模式白名单应用（某些系统喜欢把一些应用自动添加到白名单，导致这些应用无法被休眠！）
+适用于MIUI、HyperOS的选项
+适用于Meizu系的选项
+适用于OPPO系的选项
+适用于vivo系的选项
+适用于开发者的功能
+选中了 %d 个应用，你希望把它们的状态改成?
+选中的文件不存在!
+选中的文件无效 (必须是*.img文件)!
+选定文件？
+选择CPU最大频率
+选择CPU最小频率
+选择CPU调度模式
+选择GPU最大频率
+选择GPU最小频率
+选择GPU调度
+选择IMG
+选择dex2oat编译方式
+选择优先使用的FAS实现，默认优先系统自带的FAS，如果效果不佳可以尝试切换为Scene FAS
+选择分区
+选择动态壁纸
+选择工作模式
+选择应用
+选择性能调节策略
+选择操作
+选择文件
+选择模板
+选择要使用的核心
+选择要执行的动作
+选择要显示的监视器悬浮窗
+选择触发事件
+选择配置来源目录
+通知过滤服务
+通过创建并刷入Magisk模块，可在不修改系统分区的情况下，达到同样的效果
+通过图形界面自己设定各个模式的参数
+通过更改build.prop伪装机型，部分手机可能会无法开机或出现Bug
+通过更改网络检测服务器，解决状态栏的WIFI、LTE图标一直显示!或X
+通过色彩滤镜改变屏幕显示效果
+邮箱
+部分应用迁移到系统目录会无法运行。
+此外，你需要解锁System分区，或安装Magisk(19.3+)。
+
+转换完成后，请重启手机！
+部分手机具有CPU参数动态调整机制，会导致自定义的参数很快失效，此外，温控也会限制你调高CPU频率。
+配置保存失败！
+配置参数已更新，将在下次切换应用时生效！
+配置安装成功！
+配置已禁用。但是，在重启设备之前，它依然生效！
+配置更新
+配置源/作者：
+配置解析完成
+重启
+重启到9008模式，*此模式仅限部分骁龙设备可用
+重启到Fastboot模式（俗称USB线刷模式）
+重启到Recovery模式（俗称卡刷模式）
+重启后保持当前设置
+重启后还原系统设定
+重复执行刷新率设置，降低被系统覆盖的概率
+重新安装应用并恢复备份的数据
+重新安装此应用
+重置为系统默认配置?
+重置编译，恢复到为安装的状态
+重要提示
+重试
+锁定
+锁屏刷新率
+锐化文字，并增强对比度， 更容易看清文字
+闲置刷新率
+闹钟
+阈值(℃)
+阶梯式充电
+附加功能
+附加模块
+限制使用
+隐藏
+隐藏CM、LineageOS集成ROOT的状态栏提示图标
+隐藏ROOT图标
+隐藏后台
+隐藏导航栏
+隐藏状态栏
+隐藏状态栏图标
+隐藏错误弹窗
+需要“读写本地存储”的权限才能使用系统壁纸作为软件背景
+需要开启
+需要激活ADB/ROOT模式，才能监测和记录帧率。现在处于基础模式，只能查看历史数据。
+需要读写外置存储权限！
+需要重启应用才能生效
+需要重启手机才会恢复默认的LMK参数！
+音量/静音
+页面加载失败
+页面加载成功
+顶层的进程
+顺序
+预设模板
+频率使用记录
+频率控制目标
+飞行模式
+饱和度(%)
+首先确认登录的账号是否正确，以及是否仍有剩余积分(可在官网查询)，如积分为0则需要重新购买。
+验证
+验证/使用兑换码
+高
+高分(第三方)
+高刷新率策略
+高对比度模式
+高级设定 组件缺失
+高级设定功能依赖一个名为“Scene-高级设定”的无界面应用，你需要在自启动管理中找到它，并单独设置允许自启动。否则Scene无法与之通讯！
+高级设定组件未安装，请先点击此处去下载！
+高通/骁龙专属
+高通/骁龙处理器用于调试性能的选项
+高采样率触摸
+黑名单应用
+黑白模式
+默认
+默认位置为/data/swapfile，不可更改
+默认功耗级别
+默认应用设置
+默认服务器
+默认桌面
+������低于备份版本
+������已安装旧版
+������有备份数据
+������更新的系统应用
+������已停用
+Choose an app
+Clear query
+Collapse
+Done
+More options
+Navigate home
+Navigate up
+OFF
+ON
+Search
+Search query
+Search…
+See all
+Share with
+Share with %s
+Submit query
+Voice search
+Delete 鍵
+瀏覽首頁
+空格鍵
+與「%s」分享

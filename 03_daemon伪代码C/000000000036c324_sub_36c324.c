@@ -1,0 +1,68 @@
+// sub_36c324 at 0x36c324, from daemon_fixed.bin. Approximate pseudo-C from the built-in decompiler.
+int64_t sub_36c324(int64_t x0, int64_t x1, int64_t x2, int64_t x3, int64_t x4, int64_t x5, int64_t x6, int64_t x7)
+{
+    stack_8 = x29;
+    stack_8[0] = x0; stack_8[1] = x1;
+    stack_18[0] = x2; stack_18[1] = x3;
+    stack_28[0] = x4; stack_28[1] = x5;
+    stack_38[0] = x6; stack_38[1] = x7;
+    stack_48[0] = x8; stack_48[1] = x9;
+    stack_58[0] = x10; stack_58[1] = x11;
+    stack_68[0] = x12; stack_68[1] = x13;
+    stack_78[0] = x14; stack_78[1] = x15;
+    stack_88[0] = x16; stack_88[1] = x17;
+    stack_98[0] = x19; stack_98[1] = x20;
+    stack_a8[0] = x21; stack_a8[1] = x22;
+    stack_b8[0] = x23; stack_b8[1] = x24;
+    stack_c8[0] = x25; stack_c8[1] = x26;
+    __asm("mrs x0, s3_3_c4_c2_0");
+    stack_d8 = x0;
+    __asm("mrs x0, s3_3_c4_c4_1");
+    stack_e0 = x0;
+    x0 = *(void*)(x28 + 0x30);
+    x0 = *(void*)(x0 + 0xd0);
+    x27 = 0x35e8;
+    x0 += x27;
+    *(void*)(x0) = 0;
+    *(void*)(x0) = 0;
+    *(void*)(x0) = 0;
+    *(void*)(x0) = 0;
+    *(void*)(x0) = 0;
+    *(void*)(x0) = 0;
+    *(void*)(x0) = 0;
+    *(void*)(x0) = 0;
+    sub_36d2e0();
+    x0 = *(void*)(x28 + 0x30);
+    x0 = *(void*)(x0 + 0xd0);
+    x0 = *(void*)(x0 + 0x37e8);
+    __asm("ld1 {v0.16b, v1.16b, v2.16b, v3.16b}, [x0], #0x40");
+    __asm("ld1 {v4.16b, v5.16b, v6.16b, v7.16b}, [x0], #0x40");
+    __asm("ld1 {v8.16b, v9.16b, v10.16b, v11.16b}, [x0], #0x40");
+    __asm("ld1 {v12.16b, v13.16b, v14.16b, v15.16b}, [x0], #0x40");
+    __asm("ld1 {v16.16b, v17.16b, v18.16b, v19.16b}, [x0], #0x40");
+    __asm("ld1 {v20.16b, v21.16b, v22.16b, v23.16b}, [x0], #0x40");
+    __asm("ld1 {v24.16b, v25.16b, v26.16b, v27.16b}, [x0], #0x40");
+    __asm("ld1 {v28.16b, v29.16b, v30.16b, v31.16b}, [x0], #0x40");
+    x0 = stack_e0;
+    __asm("msr s3_3_c4_c4_1, x0");
+    x0 = stack_d8;
+    __asm("msr s3_3_c4_c2_0, x0");
+    x25 = stack_c8[0]; x26 = stack_c8[1];
+    x23 = stack_b8[0]; x24 = stack_b8[1];
+    x21 = stack_a8[0]; x22 = stack_a8[1];
+    x19 = stack_98[0]; x20 = stack_98[1];
+    x16 = stack_88[0]; x17 = stack_88[1];
+    x14 = stack_78[0]; x15 = stack_78[1];
+    x12 = stack_68[0]; x13 = stack_68[1];
+    x10 = stack_58[0]; x11 = stack_58[1];
+    x8 = stack_48[0]; x9 = stack_48[1];
+    x6 = stack_38[0]; x7 = stack_38[1];
+    x4 = stack_28[0]; x5 = stack_28[1];
+    x2 = stack_18[0]; x3 = stack_18[1];
+    x0 = stack_8[0]; x1 = stack_8[1];
+    x30 = stack_f0;
+    x29 = stack_8;
+    x27 = stack_0;
+    return x0;
+}
+

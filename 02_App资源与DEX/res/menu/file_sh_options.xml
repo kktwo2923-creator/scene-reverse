@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/mode_open"
+        android:visible="true"
+        android:orderInCategory="100"
+        android:title="打开"/>
+    <item
+        android:id="@+id/mode_run"
+        android:visible="true"
+        android:orderInCategory="100"
+        android:title="运行"/>
+</menu>

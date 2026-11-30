@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.omarea.ui.BlurViewLinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:layout_marginLeft="0dp"
+    android:layout_marginTop="10dp"
+    android:layout_marginRight="0dp"
+    android:layout_marginHorizontal="16dp"
+    style="@style/ListCardItem">
+    <ImageView
+        android:layout_width="22dp"
+        android:layout_height="22dp"
+        android:src="@drawable/nav_icon_warn"
+        app:tint="?android:attr/colorAccent"/>
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="vertical"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="10dp">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/accessibility_activate"
+            style="@style/textSmallTitle"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/accessibility_activate_desc"
+            style="@style/textSmall"/>
+    </LinearLayout>
+</com.omarea.ui.BlurViewLinearLayout>

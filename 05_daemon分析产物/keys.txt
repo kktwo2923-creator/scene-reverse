@@ -1,0 +1,15 @@
+exec-shell
+daemon-version
+features/fas.conf
+features/fas_whitelist.conf
+features/limiter.conf
+features/bypass_power.conf
+features/refresh_rate.conf
+sched_ext
+scx_bpf
+gold_first
+HeaviestThread
+CPU Limiters
+Scene FAS
+@Api:
+ListenTCP

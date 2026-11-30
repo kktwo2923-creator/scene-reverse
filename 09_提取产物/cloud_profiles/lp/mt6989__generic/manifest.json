@@ -1,0 +1,23 @@
+{
+  "version": "LP",
+  "versionCode": 20261007,
+  "author": "SCENE N1",
+  "target": "SCENE N1",
+  "projectUrl": "http://vtools.omarea.com/",
+  "features": {
+    "strict": true,
+    "pedestal": false,
+    "fas": true,
+    "reboot": false
+  },
+  "files": [
+    "_apps.json",
+    "_camera.json",
+    "_elp.json",
+    "_games.json",
+    "ddr_mapping.conf",
+    "fas_offset.conf",
+    "powercfg.sh",
+    "profile.json"
+  ]
+}

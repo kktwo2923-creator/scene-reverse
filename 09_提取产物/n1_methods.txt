@@ -1,0 +1,1591 @@
+
+########## La/k30;
+  field c Z
+  field a Landroid/content/Context;
+  field b La/w51;
+
+=== <init>(Landroid/content/Context;)V
+  const-string 'context'
+  invoke-static v3, v0, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-direct v2, Ljava/lang/Object;-><init>()V
+  invoke-direct v0, v3, v1, La/w51;-><init>(Landroid/content/Context; I)V
+
+=== a()Ljava/lang/String;
+  const-string 'up.sh'
+  const-string 'rish_shizuku.dex'
+  const-string 'rish.sh'
+  const-string 'this as java.lang.String).getBytes(charset)'
+  invoke-static v4, v9, La/xk1;->r0(Landroid/content/Context; I)[B
+  const-string 'daemon'
+  invoke-static v4, v13, v0, La/sg0;->k(Landroid/content/Context; Ljava/lang/String; [B)Ljava/lang/String;
+  invoke-static v4, v0, La/xk1;->s0(Landroid/content/Context; I)Ljava/lang/String;
+  invoke-virtual v0, v13, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+  invoke-static v0, v12, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v4, v3, v0, La/sg0;->k(Landroid/content/Context; Ljava/lang/String; [B)Ljava/lang/String;
+  const-string 'toolkit/busybox'
+  const-string 'file:///android_asset/'
+  invoke-static v0, v13, La/am1;->z2(Ljava/lang/String; Ljava/lang/String;)Z
+  invoke-virtual v4, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
+  invoke-virtual v0, v14, Ljava/lang/String;->substring(I)Ljava/lang/String;
+  const-string 'this as java.lang.String).substring(startIndex)'
+  invoke-static v14, v15, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v13, v14, Landroid/content/res/AssetManager;->open(Ljava/lang/String;)Ljava/io/InputStream;
+  invoke-virtual v4, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
+  invoke-virtual v13, v0, Landroid/content/res/AssetManager;->open(Ljava/lang/String;)Ljava/io/InputStream;
+  const-string 'if (file.startsWith("fil….open(file)\n            }'
+  invoke-static v13, v14, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v4, v0, La/sg0;->e(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+  invoke-direct v14, v0, Ljava/io/FileOutputStream;-><init>(Ljava/lang/String;)V
+  invoke-virtual v13, v15, Ljava/io/InputStream;->read([B)I
+  invoke-virtual v14, v15, v10, v9, Ljava/io/FileOutputStream;->write([B I I)V
+  invoke-virtual v14, Ljava/io/FileOutputStream;->close()V
+  invoke-virtual v13, Ljava/io/InputStream;->close()V
+  invoke-direct v9, v0, Ljava/io/File;-><init>(Ljava/lang/String;)V
+  invoke-virtual v9, v11, v10, Ljava/io/File;->setWritable(Z Z)Z
+  invoke-virtual v9, v11, v10, Ljava/io/File;->setExecutable(Z Z)Z
+  invoke-virtual v9, v11, v10, Ljava/io/File;->setReadable(Z Z)Z
+  invoke-virtual v0, Ljava/lang/Throwable;->printStackTrace()V
+  invoke-virtual v0, Ljava/lang/Throwable;->printStackTrace()V
+  invoke-static v4, v8, La/xk1;->s0(Landroid/content/Context; I)Ljava/lang/String;
+  invoke-virtual v0, v9, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+  invoke-static v0, v12, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v4, v7, v0, La/sg0;->k(Landroid/content/Context; Ljava/lang/String; [B)Ljava/lang/String;
+  invoke-static v4, v6, La/xk1;->r0(Landroid/content/Context; I)[B
+  invoke-static v4, v5, v0, La/sg0;->k(Landroid/content/Context; Ljava/lang/String; [B)Ljava/lang/String;
+  invoke-static v4, v8, La/xk1;->s0(Landroid/content/Context; I)Ljava/lang/String;
+  invoke-virtual v0, v8, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+  invoke-static v0, v12, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v4, v7, v0, La/sg0;->i(Landroid/content/Context; Ljava/lang/String; [B)Z
+  invoke-static v4, v7, La/sg0;->d(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+  invoke-virtual v2, v0, La/w51;->j(Ljava/lang/String;)V
+  invoke-static v4, v6, La/xk1;->r0(Landroid/content/Context; I)[B
+  invoke-static v4, v5, v0, La/sg0;->i(Landroid/content/Context; Ljava/lang/String; [B)Z
+  invoke-static v4, v5, La/sg0;->d(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+  invoke-virtual v2, v0, La/w51;->j(Ljava/lang/String;)V
+  const-string 'categories.json'
+  invoke-static v4, v0, v0, La/sg0;->h(Landroid/content/Context; Ljava/lang/String; Ljava/lang/String;)V
+  invoke-direct v0, La/ze0;-><init>()V
+  const-string 'features/fas_whitelist.conf'
+  invoke-static v4, v5, La/sg0;->d(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+  invoke-direct v0, v6, Ljava/io/File;-><init>(Ljava/lang/String;)V
+  invoke-virtual v0, Ljava/io/File;->exists()Z
+  const-string 'fas_whitelist.txt'
+  invoke-static v4, v0, v5, La/sg0;->j(Landroid/content/Context; Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  const-string 'features/fas_blacklist.conf'
+  invoke-static v4, v5, La/sg0;->d(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+  invoke-direct v0, v6, Ljava/io/File;-><init>(Ljava/lang/String;)V
+  invoke-virtual v0, Ljava/io/File;->exists()Z
+  const-string 'fas_blacklist.txt'
+  invoke-static v4, v0, v5, La/sg0;->j(Landroid/content/Context; Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  const-string 'features/fas_fps_offset.conf'
+  invoke-static v4, v5, La/sg0;->d(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+  invoke-direct v0, v6, Ljava/io/File;-><init>(Ljava/lang/String;)V
+  invoke-virtual v0, Ljava/io/File;->exists()Z
+  const-string 'fas_fps_offset.txt'
+  invoke-static v4, v0, v5, La/sg0;->j(Landroid/content/Context; Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  const-string 'features/fas_idle_fps.conf'
+  invoke-static v4, v5, La/sg0;->d(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+  invoke-direct v0, v6, Ljava/io/File;-><init>(Ljava/lang/String;)V
+  invoke-virtual v0, Ljava/io/File;->exists()Z
+  const-string 'fas_idle_fps.txt'
+  invoke-static v4, v0, v5, La/sg0;->j(Landroid/content/Context; Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  const-string ''
+  const-string 'scene-daemon'
+  const-string 'toolkit/'
+  const-string 'binder-sdk'
+  const-string 'MD5'
+  invoke-direct v13, v7, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+  invoke-virtual v13, v9, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+  const-string '.so'
+  invoke-virtual v13, v7, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v13, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-virtual v4, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
+  const-string 'binder12.bin'
+  const-string 'binder15.bin'
+  const-string 'binder14.bin'
+  const-string 'binder13.bin'
+  invoke-virtual v0, v14, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+  invoke-virtual v13, v0, Landroid/content/res/AssetManager;->open(Ljava/lang/String;)Ljava/io/InputStream;
+  const-string 'context.assets.open("too…n"\n                    })'
+  invoke-static v0, v9, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v0, La/xk1;->Y0(Ljava/io/InputStream;)[B
+  invoke-static v0, La/xk1;->R(Ljava/lang/Throwable;)La/se1;
+  invoke-static v4, v7, La/sg0;->d(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+  invoke-direct v0, v13, Ljava/io/File;-><init>(Ljava/lang/String;)V
+  invoke-virtual v0, Ljava/io/File;->exists()Z
+  invoke-static v0, La/nv1;->y(Ljava/io/File;)Ljava/lang/String;
+  invoke-static v10, Ljava/security/MessageDigest;->getInstance(Ljava/lang/String;)Ljava/security/MessageDigest;
+  invoke-virtual v0, v9, Ljava/security/MessageDigest;->update([B)V
+  invoke-virtual v0, Ljava/security/MessageDigest;->digest()[B
+  invoke-static v0, La/nv1;->e([B)Ljava/lang/String;
+  invoke-virtual v0, Ljava/lang/Throwable;->printStackTrace()V
+  invoke-static v13, v0, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-static v4, v7, v9, La/sg0;->i(Landroid/content/Context; Ljava/lang/String; [B)Z
+  const-string 'binder.so'
+  invoke-static v4, v0, v9, La/sg0;->k(Landroid/content/Context; Ljava/lang/String; [B)Ljava/lang/String;
+  invoke-static v4, v6, La/sg0;->d(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+  invoke-static v4, v9, La/xk1;->r0(Landroid/content/Context; I)[B
+  invoke-direct v0, v7, Ljava/io/File;-><init>(Ljava/lang/String;)V
+  invoke-virtual v0, Ljava/io/File;->exists()Z
+  const-string 'daemon_build_time'
+  const-string 'daemon_version_name'
+  invoke-static v15, v5, La/nv1;->F(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  invoke-static La/nv1;->w()La/i30;
+  invoke-static v8, v11, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-static v14, v5, La/nv1;->F(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  invoke-virtual v5, Ljava/lang/String;->length()I
+  invoke-static La/nv1;->w()La/i30;
+  invoke-virtual v5, v8, Ljava/lang/String;->compareTo(Ljava/lang/String;)I
+  invoke-static v0, La/nv1;->y(Ljava/io/File;)Ljava/lang/String;
+  invoke-static v10, Ljava/security/MessageDigest;->getInstance(Ljava/lang/String;)Ljava/security/MessageDigest;
+  invoke-virtual v0, v9, Ljava/security/MessageDigest;->update([B)V
+  invoke-virtual v0, Ljava/security/MessageDigest;->digest()[B
+  invoke-static v0, La/nv1;->e([B)Ljava/lang/String;
+  invoke-virtual v0, Ljava/lang/Throwable;->printStackTrace()V
+  invoke-static v5, v0, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  const-string 'scene-daemon-bak'
+  invoke-static v4, v0, v9, La/sg0;->i(Landroid/content/Context; Ljava/lang/String; [B)Z
+  invoke-static La/nv1;->w()La/i30;
+  invoke-static v15, v0, La/nv1;->P(Ljava/lang/String; Ljava/lang/String;)V
+  invoke-static La/nv1;->w()La/i30;
+  invoke-static v14, v0, La/nv1;->P(Ljava/lang/String; Ljava/lang/String;)V
+  invoke-static v4, v6, v9, La/sg0;->i(Landroid/content/Context; Ljava/lang/String; [B)Z
+  invoke-static v4, v0, La/xk1;->r0(Landroid/content/Context; I)[B
+  const-string 'bpf_arm64_bpfel.o'
+  invoke-static v4, v5, v0, La/sg0;->i(Landroid/content/Context; Ljava/lang/String; [B)Z
+  invoke-static v4, v0, La/xk1;->r0(Landroid/content/Context; I)[B
+  const-string 'kprobe_sys_execve.o'
+  invoke-static v4, v5, v0, La/sg0;->i(Landroid/content/Context; Ljava/lang/String; [B)Z
+  invoke-static v4, v0, La/xk1;->r0(Landroid/content/Context; I)[B
+  const-string 'sched_ext.o'
+  invoke-static v4, v5, v0, La/sg0;->i(Landroid/content/Context; Ljava/lang/String; [B)Z
+  invoke-static v4, v0, La/xk1;->r0(Landroid/content/Context; I)[B
+  const-string 'tracepoint_thread.o'
+  invoke-static v4, v5, v0, La/sg0;->i(Landroid/content/Context; Ljava/lang/String; [B)Z
+  invoke-virtual v2, v7, La/w51;->j(Ljava/lang/String;)V
+  invoke-static v4, v0, La/xk1;->s0(Landroid/content/Context; I)Ljava/lang/String;
+  invoke-virtual v0, v5, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+  invoke-static v0, v12, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v4, v3, v0, La/sg0;->i(Landroid/content/Context; Ljava/lang/String; [B)Z
+  invoke-static v4, v3, La/sg0;->d(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+  invoke-virtual v2, v0, La/w51;->j(Ljava/lang/String;)V
+  invoke-static v4, v3, La/sg0;->d(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+  invoke-static v4, v3, La/sg0;->d(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+
+########## La/ne0;
+  field c La/ne0;
+  field d La/ne0;
+  field e La/ne0;
+  field f La/ne0;
+  field g La/ne0;
+  field h La/ne0;
+  field i La/ne0;
+  field j La/ne0;
+  field k La/ne0;
+  field l La/ne0;
+  field m La/ne0;
+  field n La/ne0;
+  field o La/ne0;
+  field p La/ne0;
+  field q La/ne0;
+  field r La/ne0;
+  field s La/ne0;
+  field t La/ne0;
+  field u La/ne0;
+  field v La/ne0;
+  field w La/ne0;
+  field x La/ne0;
+  field y [La/ne0;
+
+=== <clinit>()V
+  const-string 'POWER_CONNECTED'
+  invoke-direct v0, v1, v2, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'POWER_DISCONNECTED'
+  invoke-direct v1, v2, v3, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'BATTERY_LOW'
+  invoke-direct v2, v3, v4, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'BATTERY_CAPACITY_CHANGED'
+  invoke-direct v3, v4, v5, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'BATTERY_CHANGED'
+  invoke-direct v4, v5, v6, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'BATTERY_FULL'
+  invoke-direct v5, v6, v7, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'CHARGE_CONFIG_CHANGED'
+  invoke-direct v6, v7, v8, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'SCREEN_ON'
+  invoke-direct v7, v8, v9, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'SCREEN_OFF'
+  invoke-direct v8, v9, v10, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'APP_SWITCH'
+  invoke-direct v9, v10, v11, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'BOOT_COMPLETED'
+  invoke-direct v10, v11, v12, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'TIMER'
+  invoke-direct v11, v12, v13, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'ACCESSIBILITY_SERVICE'
+  invoke-direct v12, v13, v14, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'SERVICE_DEBUG'
+  invoke-direct v13, v14, v15, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'SERVICE_UPDATE'
+  invoke-direct v14, v15, v13, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'STATE_RESUME'
+  invoke-direct v15, v13, v14, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'SCENE_MODE_ACTION'
+  invoke-direct v14, v13, v15, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'SCENE_NOTIFY_UPDATE'
+  invoke-direct v15, v13, v14, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'SCENE_CONFIG'
+  invoke-direct v14, v13, v15, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'SCENE_APP_CONFIG'
+  invoke-direct v15, v13, v14, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'DAEMON_FRAME_TIME'
+  invoke-direct v14, v13, v15, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'DAEMON_FAS_STAT'
+  invoke-direct v15, v13, v14, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+  const-string 'DAEMON_SCENE_NOTIFY'
+  invoke-direct v14, v13, v15, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+
+=== valueOf(Ljava/lang/String;)La/ne0;
+  invoke-static v0, v1, Ljava/lang/Enum;->valueOf(Ljava/lang/Class; Ljava/lang/String;)Ljava/lang/Enum;
+
+=== values()[La/ne0;
+  invoke-virtual v0, [La/ne0;->clone()Ljava/lang/Object;
+
+########## La/ze0;
+  field i La/ym1;
+  field a La/ym1;
+  field b La/ql;
+  field c La/ql;
+  field d La/ql;
+  field e La/ql;
+  field f La/ql;
+  field g La/ql;
+  field h La/ym1;
+
+=== <clinit>()V
+  invoke-direct v1, v0, La/ym1;-><init>(La/lr0;)V
+
+=== <init>()V
+  invoke-direct v3, Ljava/lang/Object;-><init>()V
+  invoke-direct v1, v0, La/ym1;-><init>(La/lr0;)V
+  invoke-static La/nv1;->u()Landroid/app/Application;
+  const-string 'features/fas_blacklist.conf'
+  invoke-direct v0, v1, v2, La/ql;-><init>(Landroid/content/Context; Ljava/lang/String;)V
+  invoke-static La/nv1;->u()Landroid/app/Application;
+  const-string 'features/fas_whitelist.conf'
+  invoke-direct v0, v1, v2, La/ql;-><init>(Landroid/content/Context; Ljava/lang/String;)V
+  invoke-static La/nv1;->u()Landroid/app/Application;
+  const-string 'features/fas_fps_offset.conf'
+  invoke-direct v0, v1, v2, La/ql;-><init>(Landroid/content/Context; Ljava/lang/String;)V
+  invoke-static La/nv1;->u()Landroid/app/Application;
+  const-string 'features/fas_middle_offset.conf'
+  invoke-direct v0, v1, v2, La/ql;-><init>(Landroid/content/Context; Ljava/lang/String;)V
+  invoke-static La/nv1;->u()Landroid/app/Application;
+  const-string 'fas_offset.conf'
+  invoke-direct v0, v1, v2, La/ql;-><init>(Landroid/content/Context; Ljava/lang/String;)V
+  invoke-static La/nv1;->u()Landroid/app/Application;
+  const-string 'features/fas_fps_levels.conf'
+  invoke-direct v0, v1, v2, La/ql;-><init>(Landroid/content/Context; Ljava/lang/String;)V
+  invoke-direct v0, v1, v3, La/wf1;-><init>(I Ljava/lang/Object;)V
+  invoke-direct v1, v0, La/ym1;-><init>(La/lr0;)V
+
+=== d()[Ljava/lang/Integer;
+  invoke-static v1, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+  invoke-static v1, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+  invoke-static v1, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+  invoke-static v1, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+  invoke-static v1, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+  invoke-static v1, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+  invoke-static v1, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+  invoke-static v1, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+  invoke-static v1, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+  invoke-static v1, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+  invoke-static v1, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+  invoke-static v1, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+  invoke-static v1, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+  invoke-static v1, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+=== f()Z
+  const-string 'CLOUD_PROFILE_BRANCH'
+  const-string ''
+  invoke-static v0, v1, La/nv1;->F(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  const-string 'lp'
+  invoke-static v0, v1, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+
+=== h()Z
+  const-string 'CLOUD_PROFILE_BRANCH'
+  const-string ''
+  invoke-static v0, v1, La/nv1;->F(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  const-string 'lp'
+  invoke-static v0, v1, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-static La/ga1;->l()Ljava/lang/String;
+  const-string 'SOURCE_SCENE_ONLINE'
+  invoke-static v0, v3, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-static La/a41;->b()La/rw;
+  invoke-static v3, v0, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-static v3, v0, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-virtual v0, La/ym1;->a()Ljava/lang/Object;
+  invoke-virtual v0, Ljava/lang/String;->length()I
+
+=== a()Ljava/util/Set;
+  const-string 'path'
+  invoke-static v1, v2, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-direct v2, v1, Ljava/io/File;-><init>(Ljava/lang/String;)V
+  invoke-virtual v2, Ljava/io/File;->exists()Z
+  invoke-static v2, v3, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+  const-string 'path-basic-info'
+  invoke-static v3, v1, v2, La/f30;->M(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long;)Ljava/lang/String;
+  const-string 'dir'
+  invoke-static v1, v2, La/am1;->z2(Ljava/lang/String; Ljava/lang/String;)Z
+  const-string 'file'
+  invoke-static v1, v2, La/am1;->z2(Ljava/lang/String; Ljava/lang/String;)Z
+  invoke-static La/nv1;->u()Landroid/app/Application;
+  invoke-virtual v1, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+  invoke-virtual v1, v2, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+  const-string 'Scene.context.resources.…ray.config_fas_whitelist)'
+  invoke-static v1, v2, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string '1'
+  invoke-virtual v0, v4, v5, La/ql;->N(Ljava/lang/String; Ljava/lang/String;)V
+  invoke-virtual v0, Ljava/util/HashMap;->keySet()Ljava/util/Set;
+  const-string 'whiteListFile.exists().r…teListFile.keys\n        }'
+  invoke-static v0, v1, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+
+=== b(Ljava/lang/String;)Ljava/lang/Integer;
+  const-string 'app'
+  invoke-static v9, v0, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static La/nv1;->u()Landroid/app/Application;
+  const-string 'features/fas.conf'
+  invoke-static v0, v1, La/sg0;->d(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+  invoke-direct v1, Ljava/util/HashMap;-><init>()V
+  const-string 'path'
+  invoke-static v0, v2, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v0, La/lx0;->d(Ljava/lang/String;)Ljava/lang/String;
+  const-string '\n'
+  invoke-virtual v0, v2, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+  const-string '='
+  invoke-virtual v5, v6, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+  invoke-virtual v5, v6, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+  invoke-virtual v1, v6, v5, Ljava/util/HashMap;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;
+  const-string ''
+  invoke-virtual v1, v5, v6, Ljava/util/HashMap;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;
+  const-string 'target_fps_offset'
+  invoke-virtual v1, v0, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
+  invoke-virtual v1, v0, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+  const-string '0'
+  invoke-virtual v1, v9, v0, La/ql;->B(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  const-string 'getFPSOffset$lambda$2'
+  invoke-static v9, v0, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v9, La/yl1;->Z1(Ljava/lang/String;)Ljava/lang/Integer;
+
+=== c(Ljava/lang/String;)Ljava/util/ArrayList;
+  const-string 'app'
+  invoke-static v4, v0, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static La/ze0;->d()[Ljava/lang/Integer;
+  const-string ','
+  invoke-static v0, v1, La/sq;->g2([Ljava/lang/Object; Ljava/lang/String;)Ljava/lang/String;
+  invoke-virtual v2, v4, v0, La/ql;->B(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  const-string 'fasFPSLevels.getValue(ap…vels().joinToString(","))'
+  invoke-static v4, v0, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v4, v0, v1, v2, La/am1;->w2(Ljava/lang/CharSequence; [Ljava/lang/String; I I)Ljava/util/List;
+  invoke-direct v0, Ljava/util/ArrayList;-><init>()V
+  invoke-interface v4, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+  invoke-interface v4, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v4, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  invoke-static v1, La/yl1;->Z1(Ljava/lang/String;)Ljava/lang/Integer;
+  invoke-virtual v0, v1, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+=== e()Z
+  invoke-virtual v0, La/ym1;->a()Ljava/lang/Object;
+  invoke-virtual v0, Ljava/lang/Boolean;->booleanValue()Z
+
+=== g(Ljava/lang/String;)Z
+  invoke-static La/ze0;->f()Z
+  invoke-virtual v2, La/ze0;->a()Ljava/util/Set;
+  invoke-interface v0, v3, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+  const-string '0'
+  invoke-virtual v1, v3, v0, La/ql;->B(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  const-string '1'
+  invoke-virtual v3, v0, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+=== i(Ljava/lang/String; Z)V
+  invoke-static La/ze0;->f()Z
+  const-string '1'
+  invoke-virtual v0, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+  invoke-virtual v0, v3, v1, La/ql;->N(Ljava/lang/String; Ljava/lang/String;)V
+  invoke-virtual v4, v3, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+  invoke-virtual v0, La/ql;->M()V
+  invoke-virtual v0, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+  invoke-virtual v0, v3, v1, La/ql;->N(Ljava/lang/String; Ljava/lang/String;)V
+  invoke-virtual v4, v3, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+  invoke-virtual v0, La/ql;->M()V
+
+########## La/zj;
+  field c I
+  field d Ljava/lang/Object;
+  field e Ljava/lang/Object;
+
+=== <init>(Ljava/lang/Object; I Ljava/lang/Object;)V
+  invoke-direct v0, Ljava/lang/Object;-><init>()V
+
+=== onClick(Landroid/view/View;)V
+  const-string 'this$0'
+  invoke-static v2, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, Landroid/view/View;->getContext()Landroid/content/Context;
+  invoke-virtual v0, Landroid/view/View;->getContext()Landroid/content/Context;
+  invoke-direct v4, v0, v5, Landroid/content/Intent;-><init>(Landroid/content/Context; Ljava/lang/Class;)V
+  invoke-virtual v0, La/wh;->getPackageName()Ljava/lang/String;
+  const-string 'packageName'
+  invoke-virtual v4, v2, v0, Landroid/content/Intent;->putExtra(Ljava/lang/String; Ljava/lang/String;)Landroid/content/Intent;
+  invoke-virtual v3, v4, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+  const-string 'this$0'
+  invoke-static v2, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, Landroid/view/View;->getContext()Landroid/content/Context;
+  const-string 'context'
+  invoke-static v4, v5, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, Landroid/view/View;->getContext()Landroid/content/Context;
+  invoke-virtual v0, v5, Landroid/content/Context;->getString(I)Ljava/lang/String;
+  const-string 'context.getString(R.string.schedule_limiter)'
+  invoke-static v0, v5, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v3, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+  invoke-static v4, v3, v2, v0, La/fc0;->r(Landroid/content/Context; I Ljava/lang/String; Ljava/lang/String;)V
+  const-string '$dialog'
+  invoke-static v2, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, Lcom/omarea/common/ui/InputView;->getText()Ljava/lang/CharSequence;
+  invoke-virtual v0, Ljava/lang/Object;->toString()Ljava/lang/String;
+  invoke-static v0, La/am1;->D2(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+  invoke-virtual v0, Ljava/lang/Object;->toString()Ljava/lang/String;
+  const-string 'custom_fps_render'
+  invoke-static v3, v0, La/nv1;->P(Ljava/lang/String; Ljava/lang/String;)V
+  invoke-virtual v2, La/u80;->a()V
+  const-string '$dialog'
+  invoke-static v0, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'this$0'
+  invoke-static v2, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, La/u80;->a()V
+  invoke-direct v0, Landroid/content/Intent;-><init>()V
+  const-string 'android.intent.action.VIEW'
+  invoke-virtual v0, v3, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
+  invoke-virtual v2, v3, Landroid/content/Context;->getString(I)Ljava/lang/String;
+  invoke-static v3, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+  invoke-virtual v0, v3, Landroid/content/Intent;->setData(Landroid/net/Uri;)Landroid/content/Intent;
+  invoke-virtual v2, La/p5;->getContext()Landroid/content/Context;
+  invoke-virtual v3, v0, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+  invoke-virtual v2, Landroid/app/Activity;->finish()V
+  invoke-virtual v2, La/p5;->getContext()Landroid/content/Context;
+  invoke-virtual v2, v3, Landroid/content/Context;->getString(I)Ljava/lang/String;
+  invoke-static v0, v3, v10, Landroid/widget/Toast;->makeText(Landroid/content/Context; Ljava/lang/CharSequence; I)Landroid/widget/Toast;
+  invoke-virtual v0, Landroid/widget/Toast;->show()V
+  invoke-virtual v2, Landroid/app/Activity;->finish()V
+  const-string 'this$0'
+  invoke-static v2, v4, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string '$context'
+  invoke-static v3, v4, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'null cannot be cast to non-null type android.widget.CompoundButton'
+  invoke-static v0, v4, La/xk1;->y(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, Landroid/widget/CompoundButton;->isChecked()Z
+  invoke-interface v4, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+  const-string 'auto_lmk'
+  invoke-interface v4, v5, v0, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String; Z)Landroid/content/SharedPreferences$Editor;
+  invoke-interface v4, Landroid/content/SharedPreferences$Editor;->apply()V
+  const-string 'activity'
+  invoke-virtual v3, v0, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+  const-string 'null cannot be cast to non-null type android.app.ActivityManager'
+  invoke-static v0, v3, La/xk1;->y(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-direct v3, Landroid/app/ActivityManager$MemoryInfo;-><init>()V
+  invoke-virtual v0, v3, Landroid/app/ActivityManager;->getMemoryInfo(Landroid/app/ActivityManager$MemoryInfo;)V
+  invoke-direct v0, v9, La/up1;-><init>(I)V
+  invoke-virtual v0, v3, v4, La/up1;->a(J)V
+  invoke-virtual v2, v3, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-static v0, La/lx0;->d(Ljava/lang/String;)Ljava/lang/String;
+  invoke-virtual v2, v0, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+  invoke-virtual v2, v0, Landroid/content/Context;->getString(I)Ljava/lang/String;
+  invoke-static v3, v0, v10, Landroid/widget/Toast;->makeText(Landroid/content/Context; Ljava/lang/CharSequence; I)Landroid/widget/Toast;
+  invoke-virtual v0, Landroid/widget/Toast;->show()V
+  const-string 'swapConfig'
+  invoke-static v0, La/xk1;->C1(Ljava/lang/String;)V
+  const-string 'this$0'
+  invoke-static v0, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string '$context'
+  invoke-static v2, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, Lcom/omarea/vtools/activities/ActivityProcess;->u()Landroid/widget/CheckBox;
+  invoke-virtual v0, Landroid/widget/CompoundButton;->isChecked()Z
+  invoke-direct v0, v2, La/bk0;-><init>(Landroid/content/Context;)V
+  invoke-virtual v0, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+  invoke-direct v0, v2, La/bk0;-><init>(Landroid/content/Context;)V
+  invoke-virtual v0, La/bk0;->b()V
+  invoke-direct v0, v2, La/bk0;-><init>(Landroid/content/Context;)V
+  invoke-virtual v0, v9, La/bk0;->a(Z)V
+  const-string 'this$0'
+  invoke-static v0, v2, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string '$options'
+  invoke-static v5, v2, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, La/p5;->getThemeMode()La/so1;
+  invoke-direct v7, v0, v9, La/ae;-><init>(Lcom/omarea/vtools/activities/ActivityPowerBench; I)V
+  invoke-direct/range v3 ... v8, La/a90;-><init>(Z Ljava/util/List; Z La/x80; I)V
+  invoke-virtual v0, La/xm0;->getSupportFragmentManager()La/oo0;
+  const-string 'cpu-bench-cores'
+  invoke-virtual v2, v0, v3, La/k80;->W(La/oo0; Ljava/lang/String;)V
+  const-string 'this$0'
+  invoke-static v2, v7, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string '$cpus'
+  invoke-static v4, v7, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v9, v6, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-virtual v6, Lcom/omarea/common/ui/SeekBar;->getProgress()I
+  invoke-direct v9, v2, v13, v14, v4, La/rd;-><init>(Lcom/omarea/vtools/activities/ActivityPerfBench; J La/ed1;)V
+  invoke-direct v6, La/jw0;-><init>()V
+  invoke-virtual v9, v6, La/rd;->i(Ljava/lang/Object;)Ljava/lang/Object;
+  invoke-virtual v6, La/jw0;->toString()Ljava/lang/String;
+  const-string 'fun onViewCreated() {\n  …progress)\n        }\n    }'
+  invoke-static v12, v4, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v4, La/q30;->k(La/lw0;)V
+  invoke-virtual v0, v5, Landroid/view/View;->setVisibility(I)V
+  invoke-virtual v4, v0, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-virtual v0, v10, Landroid/view/View;->setVisibility(I)V
+  invoke-static v0, La/q30;->b(La/c00;)La/hz;
+  invoke-direct/range v11 ... v16, La/qd;-><init>(Ljava/lang/String; J Lcom/omarea/vtools/activities/ActivityPerfBench; La/kz;)V
+  invoke-static v0, v8, v4, v3, La/q30;->K0(La/l00; La/g00; La/as0; I)La/sl1;
+  const-string '$this_run'
+  invoke-static v0, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'this$0'
+  invoke-static v2, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, Landroid/widget/CompoundButton;->isChecked()Z
+  const-string 'xml'
+  invoke-virtual v3, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+  invoke-direct v3, v2, v5, Landroid/content/Intent;-><init>(Landroid/content/Context; Ljava/lang/Class;)V
+  const-string '.'
+  const-string ''
+  invoke-static v4, v5, v6, La/am1;->t2(Ljava/lang/String; Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  const-string 'extension'
+  invoke-virtual v3, v5, v4, Landroid/content/Intent;->putExtra(Ljava/lang/String; Ljava/lang/String;)Landroid/content/Intent;
+  const-string 'mode'
+  invoke-virtual v3, v4, v10, Landroid/content/Intent;->putExtra(Ljava/lang/String; I)Landroid/content/Intent;
+  invoke-virtual v2, v3, v4, Landroidx/activity/ComponentActivity;->startActivityForResult(Landroid/content/Intent; I)V
+  invoke-virtual v0, v10, Landroid/widget/Switch;->setChecked(Z)V
+  invoke-static La/mz;->z()La/fe1;
+  invoke-virtual v0, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+  invoke-virtual v0, La/ym1;->a()Ljava/lang/Object;
+  invoke-direct v2, v0, Ljava/io/File;-><init>(Ljava/lang/String;)V
+  invoke-virtual v2, Ljava/io/File;->exists()Z
+  invoke-virtual v2, Ljava/io/File;->delete()Z
+  invoke-virtual v0, Landroid/app/Activity;->finishAffinity()V
+  invoke-static v10, Ljava/lang/System;->exit(I)V
+  const-string 'System.exit returned normally, while it was supposed to halt JVM.'
+  invoke-direct v0, v2, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+  const-string '$context'
+  invoke-static v0, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'this$0'
+  invoke-static v2, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-direct v3, v0, v4, Landroid/content/Intent;-><init>(Landroid/content/Context; Ljava/lang/Class;)V
+  invoke-virtual v2, v3, v10, Landroidx/activity/ComponentActivity;->startActivityForResult(Landroid/content/Intent; I)V
+  const-string 'this$0'
+  invoke-static v2, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string '$module'
+  invoke-static v0, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v2, v3, Landroid/content/Context;->getString(I)Ljava/lang/String;
+  const-string 'getString(R.string.module_delete)'
+  invoke-static v3, v4, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v2, v4, Landroid/content/Context;->getString(I)Ljava/lang/String;
+  const-string 'getString(R.string.module_delete_desc)'
+  invoke-static v4, v5, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-direct v5, v0, v6, v2, La/zb;-><init>(Ljava/lang/Object; I Ljava/lang/Object;)V
+  invoke-static/range v2 ... v7, La/nv1;->a0(Landroid/content/Context; Ljava/lang/String; Ljava/lang/String; Ljava/lang/Runnable; La/nt; I)La/u80;
+  const-string '$module'
+  invoke-static v0, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string '$context'
+  invoke-static v2, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, Lcom/omarea/model/MagiskModuleUnofficial;->getDownloadUrl()Ljava/lang/String;
+  const-string 'http'
+  invoke-static v3, v4, La/am1;->z2(Ljava/lang/String; Ljava/lang/String;)Z
+  invoke-direct v3, Landroid/content/Intent;-><init>()V
+  const-string 'android.intent.action.VIEW'
+  invoke-virtual v3, v4, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
+  invoke-virtual v0, Lcom/omarea/model/MagiskModuleUnofficial;->getDownloadUrl()Ljava/lang/String;
+  invoke-static v0, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+  invoke-virtual v3, v0, Landroid/content/Intent;->setData(Landroid/net/Uri;)Landroid/content/Intent;
+  invoke-virtual v2, v3, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+  const-string 'Scene无法识别下载地址'
+  invoke-static v2, v0, v10, Landroid/widget/Toast;->makeText(Landroid/content/Context; Ljava/lang/CharSequence; I)Landroid/widget/Toast;
+  invoke-virtual v0, Landroid/widget/Toast;->show()V
+  const-string 'this$0'
+  invoke-static v0, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, La/p5;->getContext()Landroid/content/Context;
+  const-string 'clipboard'
+  invoke-virtual v0, v3, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+  const-string 'null cannot be cast to non-null type android.content.ClipboardManager'
+  invoke-static v0, v3, La/xk1;->y(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, v2, Landroid/content/ClipboardManager;->setText(Ljava/lang/CharSequence;)V
+  const-string 'OK'
+  invoke-static v0, v10, La/nv1;->Y(Ljava/lang/String; I)V
+  const-string 'this$0'
+  invoke-static v0, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string '$applyCpuInstructionsTitle'
+  invoke-static v2, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, Lcom/omarea/vtools/activities/ActivityFpsSession;->v()Lcom/omarea/ui/fps/CpuInstructionsView;
+  invoke-virtual v0, v4, Lcom/omarea/ui/fps/CpuInstructionsView;->setDisplayMode(La/y00;)V
+  invoke-interface v2, La/lr0;->b()Ljava/lang/Object;
+  const-string '$spf'
+  invoke-static v2, v4, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string '$prop'
+  invoke-static v3, v4, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-interface v2, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+  const-string 'null cannot be cast to non-null type android.widget.CompoundButton'
+  invoke-static v0, v4, La/xk1;->y(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, Landroid/widget/CompoundButton;->isChecked()Z
+  invoke-interface v2, v3, v0, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String; Z)Landroid/content/SharedPreferences$Editor;
+  invoke-interface v0, Landroid/content/SharedPreferences$Editor;->apply()V
+  invoke-static v0, v8, La/ge0;->a(La/ne0; Ljava/util/HashMap;)V
+  const-string 'this$0'
+  invoke-static v0, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string '$this_run'
+  invoke-static v2, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v3, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+  invoke-static La/ze0;->d()[Ljava/lang/Integer;
+  invoke-direct v6, Ljava/util/ArrayList;-><init>()V
+  invoke-virtual v8, Ljava/lang/Number;->intValue()I
+  invoke-virtual v11, La/pd1;->d()I
+  invoke-virtual v6, v8, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+  invoke-virtual v3, v4, La/ze0;->c(Ljava/lang/String;)Ljava/util/ArrayList;
+  invoke-virtual v0, La/p5;->getThemeMode()La/so1;
+  invoke-static v6, v4, La/sq;->Y1(Ljava/lang/Iterable; I)I
+  invoke-direct v13, v4, Ljava/util/ArrayList;-><init>(I)V
+  invoke-virtual v6, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+  invoke-interface v4, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v4, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  invoke-virtual v6, Ljava/lang/Number;->intValue()I
+  invoke-static v6, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+  invoke-static v6, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+  invoke-direct v7, v8, v9, La/mj1;-><init>(Ljava/lang/String; Ljava/lang/String;)V
+  invoke-static v6, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+  invoke-virtual v3, v6, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
+  invoke-virtual v13, v7, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+  invoke-direct v15, v0, v2, v10, La/q4;-><init>(La/p5; Ljava/lang/Object; I)V
+  invoke-direct/range v11 ... v16, La/a90;-><init>(Z Ljava/util/List; Z La/x80; I)V
+  invoke-static v5, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+  invoke-virtual v3, v4, Landroid/view/View;->findViewById(I)Landroid/view/View;
+  invoke-virtual v4, Ljava/lang/Integer;->intValue()I
+  invoke-virtual v3, Landroid/view/View;->getVisibility()I
+  invoke-virtual v3, v4, Landroid/view/View;->setVisibility(I)V
+  const-string '匹配帧率档位'
+  invoke-virtual v2, La/a90;->Z()V
+  const-string '指定FAS允许使用目标帧率档位。如果你不知道这代表什么，请保持默认不要修改！'
+  invoke-virtual v2, La/a90;->Y()V
+  invoke-virtual v0, La/xm0;->getSupportFragmentManager()La/oo0;
+  const-string 'FAS-TARGET-FPS-LEVELS'
+  invoke-virtual v2, v0, v3, La/k80;->W(La/oo0; Ljava/lang/String;)V
+  const-string 'this$0'
+  invoke-static v0, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string '$menuOption'
+  invoke-static v2, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, v2, Lcom/omarea/vtools/activities/ActivityActionPage;->s(Lcom/omarea/krscript/model/PageMenuOption;)V
+  const-string 'this$0'
+  invoke-static v0, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'this$1'
+  invoke-static v2, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, La/vc1;->d()I
+  invoke-virtual v2, v0, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+  const-string 'list[position]'
+  invoke-static v0, v2, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-interface v3, v0, La/wr0;->i(Ljava/lang/Object;)Ljava/lang/Object;
+  const-string 'list'
+  invoke-static v0, La/xk1;->C1(Ljava/lang/String;)V
+  const-string 'this$0'
+  invoke-static v0, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'this$1'
+  invoke-static v2, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, La/vc1;->d()I
+  invoke-interface v3, v0, Ljava/util/List;->get(I)Ljava/lang/Object;
+  const-string 'pu_group_games_collapsed'
+  invoke-static v3, v0, La/nv1;->O(Ljava/lang/String; Z)V
+  const-string 'pu_group_apps_collapsed'
+  invoke-static v3, v0, La/nv1;->O(Ljava/lang/String; Z)V
+  invoke-virtual v2, La/zi;->s()V
+  invoke-virtual v2, La/wb1;->f()V
+  const-string 'this$0'
+  invoke-static v0, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string '$path'
+  invoke-static v2, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-interface v0, v2, La/wr0;->i(Ljava/lang/Object;)Ljava/lang/Object;
+  const-string 'this$0'
+  invoke-static v0, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'this$1'
+  invoke-static v2, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v2, La/vc1;->d()I
+  invoke-virtual v0, La/al;->t()Z
+  invoke-virtual v0, v3, La/al;->s(I)La/ff1;
+  invoke-virtual v6, Ljava/lang/String;->length()I
+  invoke-static v6, La/nv1;->s(Ljava/lang/String;)La/ff1;
+  invoke-virtual v4, v5, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
+  invoke-virtual v0, v3, v4, La/al;->x(I Z)V
+  invoke-virtual v0, v4, Landroid/widget/CompoundButton;->setChecked(Z)V
+  invoke-virtual v2, Landroid/view/View;->getContext()Landroid/content/Context;
+  invoke-virtual v2, Landroid/view/View;->getContext()Landroid/content/Context;
+  invoke-virtual v2, v4, Landroid/content/Context;->getString(I)Ljava/lang/String;
+  invoke-static v0, v2, v10, Landroid/widget/Toast;->makeText(Landroid/content/Context; Ljava/lang/CharSequence; I)Landroid/widget/Toast;
+  invoke-virtual v0, Landroid/widget/Toast;->show()V
+  invoke-virtual v0, v3, La/al;->s(I)La/ff1;
+  invoke-virtual v2, Ljava/lang/String;->length()I
+  invoke-interface v2, v5, La/wr0;->i(Ljava/lang/Object;)Ljava/lang/Object;
+  invoke-virtual v0, v5, La/al;->u(La/ff1;)V
+  const-string '.sh'
+  invoke-static v3, v4, v10, La/am1;->e2(Ljava/lang/String; Ljava/lang/String; Z)Z
+  const-string ''
+  invoke-static v3, v4, v6, La/am1;->B2(Ljava/lang/String; C Ljava/lang/String;)Ljava/lang/String;
+  invoke-virtual v4, Ljava/lang/String;->length()I
+  invoke-static v4, v3, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  const-string 'holder.itemView'
+  invoke-static v2, v0, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-interface v3, v5, v2, La/as0;->g(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;
+  invoke-static v0, La/xk1;->x(Ljava/lang/Object;)V
+  invoke-interface v0, v5, La/wr0;->i(Ljava/lang/Object;)Ljava/lang/Object;
+  const-string 'this$0'
+  invoke-static v0, v5, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'this$1'
+  invoke-static v2, v5, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v2, La/vc1;->d()I
+  invoke-static v2, La/xk1;->x(Ljava/lang/Object;)V
+  invoke-virtual v2, Ljava/io/File;->getParentFile()Ljava/io/File;
+  invoke-static v2, La/xk1;->x(Ljava/lang/Object;)V
+  invoke-virtual v0, v2, La/wj;->q(Ljava/io/File;)V
+  invoke-virtual v0, v5, La/wj;->p(I)Ljava/io/File;
+  const-string 'null cannot be cast to non-null type java.io.File'
+  invoke-static v5, v11, La/xk1;->y(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v5, Ljava/io/File;->isDirectory()Z
+  invoke-virtual v5, Ljava/io/File;->exists()Z
+  invoke-virtual v0, Landroid/view/View;->getContext()Landroid/content/Context;
+  invoke-virtual v2, Landroid/view/View;->getContext()Landroid/content/Context;
+  invoke-virtual v2, v4, Landroid/content/Context;->getString(I)Ljava/lang/String;
+  invoke-static v0, v2, v10, Landroid/widget/Toast;->makeText(Landroid/content/Context; Ljava/lang/CharSequence; I)Landroid/widget/Toast;
+  invoke-virtual v0, Landroid/widget/Toast;->show()V
+  invoke-virtual v5, Ljava/io/File;->listFiles()[Ljava/io/File;
+  invoke-virtual v0, v5, La/wj;->q(Ljava/io/File;)V
+  invoke-virtual v0, Landroid/view/View;->getContext()Landroid/content/Context;
+  invoke-virtual v2, v3, Landroid/content/Context;->getString(I)Ljava/lang/String;
+  invoke-virtual v0, Landroid/view/View;->getId()I
+  invoke-virtual v0, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+  invoke-virtual v0, Landroid/view/View;->getContext()Landroid/content/Context;
+  invoke-static v2, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+  invoke-virtual v2, v5, Landroid/content/Context;->obtainStyledAttributes([I)Landroid/content/res/TypedArray;
+  invoke-virtual v5, v10, v7, Landroid/content/res/TypedArray;->getResourceId(I I)I
+  invoke-virtual v5, v9, v7, Landroid/content/res/TypedArray;->getResourceId(I I)I
+  invoke-virtual v5, Landroid/content/res/TypedArray;->recycle()V
+  invoke-virtual v3, v5, v0, v10, Landroid/view/LayoutInflater;->inflate(I Landroid/view/ViewGroup; Z)Landroid/view/View;
+  invoke-direct v5, v2, v0, v3, v3, La/yk1;-><init>(Landroid/content/Context; Landroid/view/ViewGroup; Lcom/google/android/material/snackbar/SnackbarContentLayout; Lcom/google/android/material/snackbar/SnackbarContentLayout;)V
+  invoke-virtual v0, v10, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+  invoke-virtual v0, Lcom/google/android/material/snackbar/SnackbarContentLayout;->getMessageView()Landroid/widget/TextView;
+  invoke-virtual v0, v4, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+  invoke-static La/bl1;->b()La/bl1;
+  invoke-static v3, v2, La/e0;->c(Landroid/view/accessibility/AccessibilityManager; I)I
+  invoke-virtual v0, v3, La/bl1;->c(La/xr;)Z
+  invoke-virtual v2, v3, Landroid/os/Handler;->removeCallbacksAndMessages(Ljava/lang/Object;)V
+  invoke-virtual v0, v2, La/bl1;->f(La/al1;)V
+  invoke-virtual v5, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+  invoke-direct v5, v2, v3, La/al1;-><init>(I La/xr;)V
+  invoke-virtual v0, v2, v6, La/bl1;->a(La/al1; I)Z
+  invoke-virtual v0, La/bl1;->g()V
+  const-string 'No suitable parent found from the given view. Please provide a valid view.'
+  invoke-direct v0, v2, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+  invoke-virtual v4, Landroid/view/View;->getContext()Landroid/content/Context;
+  const-string 'holder.itemView.context'
+  invoke-static v4, v6, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v6, Landroid/view/View;->getContext()Landroid/content/Context;
+  invoke-virtual v6, v7, Landroid/content/Context;->getString(I)Ljava/lang/String;
+  const-string 'holder.itemView.context.…lse R.string.file_select)'
+  invoke-static v6, v7, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v5, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+  const-string 'file.absolutePath'
+  invoke-static v7, v8, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-direct v8, v5, v2, v0, v10, La/pj;-><init>(Ljava/io/File; La/rj; La/wj; I)V
+  invoke-direct v0, v3, La/nt;-><init>(I)V
+  invoke-static v4, v6, v7, v8, v0, La/nv1;->j(Landroid/content/Context; Ljava/lang/String; Ljava/lang/String; Ljava/lang/Runnable; Ljava/lang/Runnable;)La/u80;
+  const-string '$setKeepOn'
+  invoke-static v2, v4, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string '$keepOn'
+  invoke-static v3, v4, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v4, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+  invoke-interface v2, v4, La/wr0;->i(Ljava/lang/Object;)Ljava/lang/Object;
+  invoke-virtual v0, v2, Landroid/view/View;->setKeepScreenOn(Z)V
+  const-string '$holder'
+  invoke-static v0, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'this$0'
+  invoke-static v2, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, La/vc1;->d()I
+  invoke-virtual v2, v0, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+  const-string 'list[pos]'
+  invoke-static v0, v2, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-interface v3, v0, La/wr0;->i(Ljava/lang/Object;)Ljava/lang/Object;
+  const-string 'this$0'
+  invoke-static v0, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string '$forceStopRunnable'
+  invoke-static v2, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-interface v2, Ljava/lang/Runnable;->run()V
+  invoke-virtual v0, v10, v10, La/k80;->T(Z Z)V
+  const-string 'this$0'
+  invoke-static v0, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'absListView'
+  invoke-static v2, v3, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v2, La/xk1;->f0(Landroid/view/View;)Landroid/widget/ListAdapter;
+  const-string 'null cannot be cast to non-null type com.omarea.common.ui.AdapterItemChooser2'
+  invoke-static v2, v3, La/xk1;->y(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v2, La/ck;->a()[Z
+  invoke-interface v4, v3, v2, La/e90;->a(Ljava/util/ArrayList; [Z)V
+  invoke-virtual v0, v10, v10, La/k80;->T(Z Z)V
+  const-string 'this$0'
+  invoke-static v0, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'absListView'
+  invoke-static v2, v3, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v2, La/xk1;->f0(Landroid/view/View;)Landroid/widget/ListAdapter;
+  const-string 'null cannot be cast to non-null type com.omarea.common.ui.AdapterItemChooser2'
+  invoke-static v2, v3, La/xk1;->y(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v2, La/ck;->a()[Z
+  invoke-interface v4, v3, v2, La/b90;->a(Ljava/util/ArrayList; [Z)V
+  invoke-virtual v0, La/u80;->a()V
+  const-string 'this$0'
+  invoke-static v0, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'absListView'
+  invoke-static v2, v3, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, v2, La/a90;->X(Landroid/view/View;)V
+  const-string 'this$0'
+  invoke-static v0, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'absListView'
+  invoke-static v2, v3, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v2, Landroid/widget/AdapterView;->getAdapter()Landroid/widget/Adapter;
+  const-string 'null cannot be cast to non-null type com.omarea.common.ui.AdapterAppChooser'
+  invoke-static v2, v3, La/xk1;->y(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v2, La/ai;->a()Ljava/util/ArrayList;
+  invoke-interface v3, v2, La/m50;->b(Ljava/util/ArrayList;)V
+  invoke-virtual v0, v10, v10, La/k80;->T(Z Z)V
+  const-string 'this$0'
+  invoke-static v0, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string '$item'
+  invoke-static v2, v3, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v3, La/xk1;->x(Ljava/lang/Object;)V
+  invoke-interface v3, v2, La/wr0;->i(Ljava/lang/Object;)Ljava/lang/Object;
+  invoke-virtual v3, Ljava/lang/Boolean;->booleanValue()Z
+  invoke-virtual v3, v2, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+  invoke-virtual v3, v2, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+  invoke-virtual v0, Landroid/widget/BaseAdapter;->notifyDataSetChanged()V
+
+########## La/pp0;
+  field x0 [La/ex0;
+  field W La/gu1;
+  field X La/gu1;
+  field Y La/gu1;
+  field Z La/gu1;
+  field a0 La/gu1;
+  field b0 La/gu1;
+  field c0 La/gu1;
+  field d0 La/gu1;
+  field e0 La/gu1;
+  field f0 La/gu1;
+  field g0 La/gu1;
+  field h0 La/gu1;
+  field i0 La/gu1;
+  field j0 La/gu1;
+  field k0 La/gu1;
+  field l0 La/gu1;
+  field m0 La/gu1;
+  field n0 La/gu1;
+  field o0 La/gu1;
+  field p0 La/gu1;
+  field q0 La/gu1;
+  field r0 La/gu1;
+  field s0 La/gu1;
+  field t0 Ljava/lang/String;
+  field u0 La/a41;
+  field v0 Landroid/content/SharedPreferences;
+  field w0 La/ma1;
+
+=== <clinit>()V
+  const-string 'config_author'
+  const-string 'getConfig_author()Landroid/widget/TextView;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  invoke-virtual v3, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+  const-string 'config_author_icon'
+  const-string 'getConfig_author_icon()Landroid/widget/ImageButton;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'custom_balance'
+  const-string 'getCustom_balance()Landroid/widget/TextView;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'custom_fast'
+  const-string 'getCustom_fast()Landroid/widget/TextView;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'custom_features'
+  const-string 'getCustom_features()Landroid/widget/ImageButton;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'custom_modes'
+  const-string 'getCustom_modes()Landroid/widget/LinearLayout;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'custom_performance'
+  const-string 'getCustom_performance()Landroid/widget/TextView;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'custom_powersave'
+  const-string 'getCustom_powersave()Landroid/widget/TextView;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'custom_state'
+  const-string 'getCustom_state()Landroid/widget/TextView;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'dynamic_control'
+  const-string 'getDynamic_control()Landroid/widget/Switch;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'dynamic_control_opts'
+  const-string 'getDynamic_control_opts()Landroid/widget/LinearLayout;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'extreme_performance'
+  const-string 'getExtreme_performance()Lcom/omarea/ui/BlurViewLinearLayout;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'extreme_performance_on'
+  const-string 'getExtreme_performance_on()Landroid/widget/Switch;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'first_mode_view'
+  const-string 'getFirst_mode_view()Landroid/widget/LinearLayout;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'first_mode'
+  const-string 'getFirst_mode()Lcom/omarea/common/ui/SelectView;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'nav_app_scene'
+  const-string 'getNav_app_scene()Lcom/omarea/ui/BlurViewLinearLayout;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'nav_freeze'
+  const-string 'getNav_freeze()Landroid/widget/TextView;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'nav_more'
+  const-string 'getNav_more()Lcom/omarea/ui/BlurViewLinearLayout;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'nav_scene_service_not_active'
+  const-string 'getNav_scene_service_not_active()Landroid/view/View;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'nav_skip_ad'
+  const-string 'getNav_skip_ad()Lcom/omarea/ui/BlurViewLinearLayout;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'nav_thermal'
+  const-string 'getNav_thermal()Landroid/widget/TextView;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'pedestal_mode'
+  const-string 'getPedestal_mode()Landroid/widget/Switch;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'pedestal_mode_view'
+  const-string 'getPedestal_mode_view()Landroid/widget/LinearLayout;'
+  invoke-direct v1, v2, v3, v4, La/va1;-><init>(Ljava/lang/Class; Ljava/lang/String; Ljava/lang/String;)V
+
+=== <init>()V
+  invoke-direct v3, La/tm0;-><init>()V
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  invoke-static v0, v3, La/xk1;->n(I La/tm0;)La/gu1;
+  const-string ''
+  invoke-direct v0, Ljava/lang/Object;-><init>()V
+  invoke-static La/nv1;->u()Landroid/app/Application;
+  const-string 'powercfg'
+  invoke-virtual v0, v1, v2, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String; I)Landroid/content/SharedPreferences;
+  invoke-direct v0, La/ma1;-><init>()V
+
+=== T(La/pp0; La/kz;)Ljava/lang/Object;
+  invoke-virtual v0, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+  invoke-static v1, La/f30;->D(La/kz;)Ljava/lang/Object;
+
+=== b0(La/pp0; Ljava/lang/String; I)V
+  const-string 'normal'
+  invoke-virtual v0, v1, v2, La/pp0;->a0(Ljava/lang/String; Z)V
+
+=== D(Landroid/view/View; Landroid/os/Bundle;)V
+  const-string 'view'
+  invoke-static v14, v15, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v13, La/pp0;->Y()Landroid/widget/Switch;
+  invoke-direct v15, v13, v0, La/vo0;-><init>(La/pp0; I)V
+  invoke-virtual v14, v15, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+  invoke-virtual v13, La/pp0;->Y()Landroid/widget/Switch;
+  invoke-direct v15, v13, v0, La/wo0;-><init>(La/pp0; I)V
+  invoke-virtual v14, v15, Landroid/widget/CompoundButton;->setOnCheckedChangeListener(Landroid/widget/CompoundButton$OnCheckedChangeListener;)V
+  invoke-virtual v1, v14, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-direct v1, v13, v2, La/vo0;-><init>(La/pp0; I)V
+  invoke-virtual v14, v1, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+  invoke-virtual v3, v1, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-static v3, La/xk1;->E0([Ljava/lang/Object;)Ljava/util/List;
+  invoke-virtual v1, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+  invoke-virtual v4, v5, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+  const-string 'resources.getStringArray…lt_powercfg_mode_options)'
+  invoke-static v4, v5, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-direct v5, v6, Ljava/util/ArrayList;-><init>(I)V
+  const-string 'label'
+  invoke-static v9, v12, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-interface v3, v8, Ljava/util/List;->get(I)Ljava/lang/Object;
+  invoke-direct v11, v9, v8, La/mj1;-><init>(Ljava/lang/String; Ljava/lang/String;)V
+  invoke-virtual v5, v11, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+  invoke-virtual v1, v5, Lcom/omarea/common/ui/SelectView;->setItems(Ljava/util/List;)V
+  const-string '*'
+  invoke-interface v5, v6, v4, Landroid/content/SharedPreferences;->getString(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  invoke-interface v3, v4, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+  invoke-static v3, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+  invoke-virtual v3, Ljava/lang/Boolean;->booleanValue()Z
+  invoke-virtual v1, v4, Lcom/omarea/common/ui/SelectView;->setValue(Ljava/lang/String;)V
+  invoke-direct v3, v4, v13, La/rj1;-><init>(I Ljava/lang/Object;)V
+  invoke-virtual v1, v3, Lcom/omarea/common/ui/SelectView;->setOnItemSelected(La/as0;)V
+  invoke-direct v1, v13, v3, La/vo0;-><init>(La/pp0; I)V
+  invoke-virtual v7, v6, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-virtual v6, v1, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+  invoke-virtual v7, v6, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-virtual v6, v1, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+  invoke-virtual v7, v6, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-direct v7, v13, v8, La/vo0;-><init>(La/pp0; I)V
+  invoke-virtual v6, v7, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+  invoke-virtual v7, v6, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-direct v7, v13, v9, La/vo0;-><init>(La/pp0; I)V
+  invoke-virtual v6, v7, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+  invoke-virtual v7, v6, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-direct v7, v13, v9, La/vo0;-><init>(La/pp0; I)V
+  invoke-virtual v6, v7, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+  invoke-static La/f30;->u()Ljava/lang/String;
+  const-string 'root'
+  invoke-static v6, v7, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-virtual v7, v6, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-virtual v6, v0, Landroid/view/View;->setVisibility(I)V
+  invoke-virtual v0, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+  invoke-static La/a41;->d()Z
+  invoke-static La/a41;->b()La/rw;
+  const-string 'normal'
+  invoke-virtual v13, v0, v3, La/pp0;->a0(Ljava/lang/String; Z)V
+  const-string 'MANUFACTURER'
+  invoke-static v0, v6, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static Ljava/util/Locale;->getDefault()Ljava/util/Locale;
+  const-string 'getDefault()'
+  invoke-static v6, v7, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, v6, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+  const-string 'this as java.lang.String).toLowerCase(locale)'
+  invoke-static v0, v6, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'xiaomi'
+  invoke-static v0, v6, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  const-string 'poco'
+  invoke-static v0, v6, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  const-string 'oppo'
+  invoke-static v0, v6, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  const-string 'realme'
+  invoke-static v0, v6, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  const-string 'oneplus'
+  invoke-static v0, v6, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-static La/xk1;->L0()Z
+  invoke-virtual v13, La/pp0;->Z()Landroid/widget/TextView;
+  invoke-direct v1, v13, v14, La/vo0;-><init>(La/pp0; I)V
+  invoke-virtual v0, v1, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+  const-string 'iqoo'
+  invoke-static v0, v14, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  const-string 'vivo'
+  invoke-static v0, v14, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-static La/xk1;->L0()Z
+  invoke-virtual v13, La/pp0;->Z()Landroid/widget/TextView;
+  invoke-direct v0, v13, v1, La/vo0;-><init>(La/pp0; I)V
+  invoke-virtual v14, v0, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+  const-string 'meizu'
+  invoke-static v0, v14, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-static La/xk1;->L0()Z
+  invoke-virtual v13, La/pp0;->Z()Landroid/widget/TextView;
+  invoke-direct v0, v13, v3, La/vo0;-><init>(La/pp0; I)V
+  invoke-virtual v14, v0, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+  invoke-virtual v13, La/pp0;->Z()Landroid/widget/TextView;
+  invoke-virtual v14, v2, Landroid/view/View;->setVisibility(I)V
+  invoke-virtual v13, La/pp0;->Z()Landroid/widget/TextView;
+  invoke-direct v0, v13, v1, La/vo0;-><init>(La/pp0; I)V
+  invoke-virtual v14, v0, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+  invoke-virtual v13, La/pp0;->Z()Landroid/widget/TextView;
+  invoke-virtual v14, v2, Landroid/view/View;->setVisibility(I)V
+  invoke-virtual v0, v14, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-direct v0, v13, v1, La/vo0;-><init>(La/pp0; I)V
+  invoke-virtual v14, v0, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+  invoke-virtual v0, v14, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-direct v0, v8, La/b71;-><init>(I)V
+  invoke-virtual v14, v0, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+  invoke-static v14, La/q30;->c0(La/ly0;)Landroidx/lifecycle/LifecycleCoroutineScopeImpl;
+  invoke-direct v0, v13, v5, La/jp0;-><init>(La/pp0; La/kz;)V
+  invoke-static v14, v5, v0, v2, La/q30;->K0(La/l00; La/g00; La/as0; I)La/sl1;
+  invoke-virtual v3, v0, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-direct v3, v13, v2, La/vo0;-><init>(La/pp0; I)V
+  invoke-virtual v0, v3, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+  invoke-virtual v1, v0, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-direct v1, v13, v3, La/vo0;-><init>(La/pp0; I)V
+  invoke-virtual v0, v1, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+  invoke-virtual v3, v1, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-direct v3, v13, v4, La/vo0;-><init>(La/pp0; I)V
+  invoke-virtual v1, v3, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+  invoke-virtual v1, v15, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-direct v1, v13, v0, La/vo0;-><init>(La/pp0; I)V
+  invoke-virtual v15, v1, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+  invoke-virtual v13, La/pp0;->V()Landroid/widget/ImageButton;
+  invoke-direct v0, v13, v14, La/vo0;-><init>(La/pp0; I)V
+  invoke-virtual v15, v0, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+  const-string "Can't access the Fragment View's LifecycleOwner when getView() is null i.e., before onCreateView() or after onDestroyView()"
+  invoke-direct v14, v15, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+=== U(Ljava/lang/Runnable;)V
+  invoke-static La/ga1;->r()Z
+  invoke-virtual v7, La/tm0;->L()La/xm0;
+  invoke-virtual v7, v0, La/tm0;->m(I)Ljava/lang/String;
+  const-string 'getString(R.string.make_choice)'
+  invoke-static v2, v0, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v7, v0, La/tm0;->m(I)Ljava/lang/String;
+  const-string 'getString(R.string.schedule_remove_outside)'
+  invoke-static v3, v0, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-direct v4, v7, v0, v8, La/zb;-><init>(Ljava/lang/Object; I Ljava/lang/Object;)V
+  invoke-static/range v1 ... v6, La/nv1;->a0(Landroid/content/Context; Ljava/lang/String; Ljava/lang/String; Ljava/lang/Runnable; La/nt; I)La/u80;
+  invoke-interface v8, Ljava/lang/Runnable;->run()V
+
+=== V()Landroid/widget/ImageButton;
+  invoke-virtual v1, v0, La/gu1;->a(La/ex0;)Landroid/view/View;
+
+=== W()Landroid/widget/LinearLayout;
+  invoke-virtual v1, v0, La/gu1;->a(La/ex0;)Landroid/view/View;
+
+=== X()Landroid/widget/TextView;
+  invoke-virtual v1, v0, La/gu1;->a(La/ex0;)Landroid/view/View;
+
+=== Y()Landroid/widget/Switch;
+  invoke-virtual v1, v0, La/gu1;->a(La/ex0;)Landroid/view/View;
+
+=== Z()Landroid/widget/TextView;
+  invoke-virtual v1, v0, La/gu1;->a(La/ex0;)Landroid/view/View;
+
+=== a0(Ljava/lang/String; Z)V
+  invoke-virtual v9, La/tm0;->M()Landroid/content/Context;
+  invoke-virtual v0, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+  const-string 'this.requireContext().applicationContext'
+  invoke-static v0, v2, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-direct v1, v0, La/ph1;-><init>(Landroid/content/Context;)V
+  const-string 'CLOUD_PROFILE_BRANCH'
+  const-string 'normal'
+  invoke-static v0, v2, La/nv1;->F(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  invoke-static v0, v10, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-static v0, La/q30;->b(La/c00;)La/hz;
+  invoke-direct/range v0 ... v6, La/ip0;-><init>(La/ph1; Ljava/lang/String; Z Z La/pp0; La/kz;)V
+  invoke-static v7, v11, v8, v10, La/q30;->K0(La/l00; La/g00; La/as0; I)La/sl1;
+
+=== c0(Ljava/lang/String;)V
+  invoke-virtual v3, La/tm0;->f()Landroid/content/Context;
+  invoke-direct v0, v1, v2, Landroid/content/Intent;-><init>(Landroid/content/Context; Ljava/lang/Class;)V
+  const-string 'cpuModeName'
+  invoke-virtual v0, v1, v4, Landroid/content/Intent;->putExtra(Ljava/lang/String; Ljava/lang/String;)Landroid/content/Intent;
+  invoke-virtual v3, v0, La/tm0;->S(Landroid/content/Intent;)V
+
+=== d0(Ljava/lang/String;)V
+  const-string 'android.intent.action.VIEW'
+  invoke-static v3, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+  invoke-direct v0, v1, v3, Landroid/content/Intent;-><init>(Ljava/lang/String; Landroid/net/Uri;)V
+  invoke-virtual v0, v3, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+  invoke-virtual v2, v0, La/tm0;->S(Landroid/content/Intent;)V
+
+=== e0()V
+  invoke-static La/ga1;->r()Z
+  invoke-static La/ga1;->p()Z
+  invoke-static La/ga1;->l()Ljava/lang/String;
+  invoke-virtual v0, Ljava/lang/String;->hashCode()I
+  const-string 'SOURCE_SCENE_CUSTOM'
+  const-string 'SOURCE_SCENE_ONLINE'
+  const-string 'SOURCE_OUTSIDE'
+  const-string ' '
+  invoke-virtual v0, v7, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  invoke-virtual v2, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+  invoke-static La/a41;->b()La/rw;
+  invoke-virtual v13, La/pp0;->X()Landroid/widget/TextView;
+  invoke-virtual v1, v3, Landroid/view/View;->setVisibility(I)V
+  invoke-virtual v13, La/pp0;->X()Landroid/widget/TextView;
+  const-string '🌏 Version: '
+  invoke-direct v0, v12, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+  invoke-virtual v0, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, v9, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, v10, v11, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+  invoke-virtual v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-virtual v1, v0, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+  invoke-virtual v13, La/pp0;->X()Landroid/widget/TextView;
+  invoke-virtual v0, v8, Landroid/view/View;->setVisibility(I)V
+  invoke-virtual v13, La/pp0;->V()Landroid/widget/ImageButton;
+  invoke-virtual v0, v3, Landroid/view/View;->setVisibility(I)V
+  invoke-virtual v13, La/pp0;->W()Landroid/widget/LinearLayout;
+  invoke-virtual v0, v8, Landroid/view/View;->setVisibility(I)V
+  invoke-virtual v0, v6, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  invoke-virtual v13, La/pp0;->X()Landroid/widget/TextView;
+  invoke-virtual v0, v3, Landroid/view/View;->setVisibility(I)V
+  invoke-virtual v13, La/pp0;->V()Landroid/widget/ImageButton;
+  invoke-virtual v0, v3, Landroid/view/View;->setVisibility(I)V
+  invoke-virtual v2, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+  invoke-static La/a41;->b()La/rw;
+  const-string '🌍 Version: '
+  invoke-virtual v13, La/pp0;->X()Landroid/widget/TextView;
+  invoke-direct v0, v1, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+  invoke-virtual v0, v10, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, v9, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, v11, v12, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+  invoke-virtual v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-virtual v4, v0, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+  invoke-virtual v13, La/pp0;->X()Landroid/widget/TextView;
+  invoke-static La/nv1;->E()Landroid/content/SharedPreferences;
+  const-string 'CLOUD_PROFILE_VERSION'
+  invoke-interface v4, v9, v10, v11, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String; J)J
+  invoke-direct v4, v1, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+  invoke-virtual v4, v9, v10, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+  invoke-virtual v4, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-virtual v0, v1, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+  invoke-virtual v13, La/pp0;->W()Landroid/widget/LinearLayout;
+  invoke-virtual v0, v8, Landroid/view/View;->setVisibility(I)V
+  invoke-virtual v0, v5, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  invoke-virtual v13, La/pp0;->X()Landroid/widget/TextView;
+  invoke-virtual v0, v8, Landroid/view/View;->setVisibility(I)V
+  invoke-virtual v13, La/pp0;->V()Landroid/widget/ImageButton;
+  invoke-virtual v0, v8, Landroid/view/View;->setVisibility(I)V
+  invoke-virtual v13, La/pp0;->W()Landroid/widget/LinearLayout;
+  invoke-virtual v0, v8, Landroid/view/View;->setVisibility(I)V
+  invoke-virtual v13, La/pp0;->V()Landroid/widget/ImageButton;
+  invoke-virtual v0, v3, Landroid/view/View;->setVisibility(I)V
+  invoke-virtual v13, La/pp0;->X()Landroid/widget/TextView;
+  invoke-virtual v0, v8, Landroid/view/View;->setVisibility(I)V
+  invoke-virtual v13, La/pp0;->W()Landroid/widget/LinearLayout;
+  invoke-virtual v0, v3, Landroid/view/View;->setVisibility(I)V
+  invoke-virtual v4, v1, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-static La/ga1;->l()Ljava/lang/String;
+  invoke-static v4, v7, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-static La/a41;->b()La/rw;
+  invoke-virtual v11, Ljava/lang/String;->length()I
+  invoke-virtual v11, Ljava/lang/String;->length()I
+  invoke-static La/nv1;->u()Landroid/app/Application;
+  invoke-virtual v4, Ljava/lang/String;->hashCode()I
+  const-string 'SOURCE_NONE'
+  invoke-virtual v4, v5, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  const-string 'FAS_RS'
+  invoke-virtual v4, v5, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  invoke-virtual v4, v7, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  invoke-virtual v4, v6, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  invoke-virtual v4, v5, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  invoke-virtual v9, v12, Landroid/content/Context;->getString(I)Ljava/lang/String;
+  const-string 'Scene.context.getString(…ce_unknown\n            })'
+  invoke-static v5, v7, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v4, v6, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  const-string 'CLOUD_PROFILE_BRANCH'
+  invoke-static v4, v4, La/nv1;->F(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  invoke-virtual v4, Ljava/lang/String;->hashCode()I
+  const-string 'lp'
+  invoke-virtual v4, v6, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  invoke-static La/nv1;->u()Landroid/app/Application;
+  invoke-virtual v4, v5, Landroid/content/Context;->getString(I)Ljava/lang/String;
+  const-string 'Scene.context.getString(R.string.schedule_fas)'
+  invoke-static v5, v4, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'ep'
+  invoke-virtual v4, v6, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  invoke-static La/nv1;->u()Landroid/app/Application;
+  invoke-virtual v4, v5, Landroid/content/Context;->getString(I)Ljava/lang/String;
+  const-string 'Scene.context.getString(R.string.schedule_ep)'
+  invoke-static v5, v4, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'normal'
+  invoke-virtual v4, v6, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  invoke-static La/nv1;->u()Landroid/app/Application;
+  invoke-virtual v4, v5, Landroid/content/Context;->getString(I)Ljava/lang/String;
+  const-string 'Scene.context.getString(R.string.schedule_hp)'
+  invoke-static v5, v4, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v1, v11, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+  invoke-virtual v13, La/tm0;->M()Landroid/content/Context;
+  const-string 'accessibility'
+  invoke-virtual v1, v4, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+  const-string 'null cannot be cast to non-null type android.view.accessibility.AccessibilityManager'
+  invoke-static v1, v4, La/xk1;->y(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v1, v4, Landroid/view/accessibility/AccessibilityManager;->getEnabledAccessibilityServiceList(I)Ljava/util/List;
+  invoke-interface v1, Ljava/util/List;->iterator()Ljava/util/Iterator;
+  invoke-interface v1, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v1, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  invoke-virtual v4, Landroid/accessibilityservice/AccessibilityServiceInfo;->getId()Ljava/lang/String;
+  const-string 'serviceInfo.id'
+  invoke-static v4, v6, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'AccessibilitySceneMode'
+  invoke-static v4, v6, v3, La/am1;->e2(Ljava/lang/String; Ljava/lang/String; Z)Z
+  const-string 'dynamic_control'
+  invoke-static v4, v3, La/xk1;->e0(Ljava/lang/String; Z)Z
+  invoke-virtual v13, La/pp0;->Y()Landroid/widget/Switch;
+  const-string 'daemon_auto'
+  invoke-static v7, v3, La/xk1;->e0(Ljava/lang/String; Z)Z
+  invoke-virtual v6, v9, Landroid/widget/Switch;->setChecked(Z)V
+  invoke-virtual v9, v6, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-static v7, v3, La/xk1;->e0(Ljava/lang/String; Z)Z
+  invoke-virtual v6, v7, Landroid/view/View;->setVisibility(I)V
+  invoke-virtual v7, v6, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-virtual v6, v1, Landroid/view/View;->setVisibility(I)V
+  invoke-static v1, La/q30;->c0(La/ly0;)Landroidx/lifecycle/LifecycleCoroutineScopeImpl;
+  invoke-direct v7, v4, v13, v10, La/op0;-><init>(Z La/pp0; La/kz;)V
+  invoke-static v1, v6, v7, v4, La/q30;->K0(La/l00; La/g00; La/as0; I)La/sl1;
+  invoke-virtual v2, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+  invoke-static La/a41;->b()La/rw;
+  const-string 'pedestal_mode'
+  invoke-static v2, v3, La/xk1;->e0(Ljava/lang/String; Z)Z
+  invoke-static La/nv1;->E()Landroid/content/SharedPreferences;
+  invoke-interface v4, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+  invoke-interface v4, v2, v3, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String; Z)Landroid/content/SharedPreferences$Editor;
+  invoke-interface v4, Landroid/content/SharedPreferences$Editor;->apply()V
+  invoke-virtual v6, v4, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-static La/nv1;->E()Landroid/content/SharedPreferences;
+  invoke-interface v6, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+  invoke-interface v6, v2, v3, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String; Z)Landroid/content/SharedPreferences$Editor;
+  invoke-interface v6, Landroid/content/SharedPreferences$Editor;->apply()V
+  invoke-virtual v4, v8, Landroid/view/View;->setVisibility(I)V
+  invoke-virtual v7, v6, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-direct v8, v13, v5, La/wo0;-><init>(La/pp0; I)V
+  invoke-virtual v6, v8, Landroid/widget/CompoundButton;->setOnCheckedChangeListener(Landroid/widget/CompoundButton$OnCheckedChangeListener;)V
+  invoke-virtual v7, v0, La/gu1;->a(La/ex0;)Landroid/view/View;
+  invoke-static v2, v3, La/xk1;->e0(Ljava/lang/String; Z)Z
+  invoke-virtual v0, v3, Landroid/widget/Switch;->setChecked(Z)V
+  const-string "Can't access the Fragment View's LifecycleOwner when getView() is null i.e., before onCreateView() or after onDestroyView()"
+  invoke-direct v0, v1, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+=== t(Landroid/view/LayoutInflater; Landroid/view/ViewGroup;)Landroid/view/View;
+  const-string 'inflater'
+  invoke-static v3, v0, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v3, v0, v4, v1, Landroid/view/LayoutInflater;->inflate(I Landroid/view/ViewGroup; Z)Landroid/view/View;
+
+=== z()V
+  invoke-virtual v9, La/pp0;->e0()V
+  invoke-static v2, La/xk1;->R(Ljava/lang/Throwable;)La/se1;
+  invoke-virtual v9, La/pp0;->Y()Landroid/widget/Switch;
+  invoke-virtual v2, Landroid/widget/CompoundButton;->isChecked()Z
+  invoke-virtual v1, Ljava/lang/String;->length()I
+  invoke-static v1, v2, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-static v1, v3, La/ge0;->a(La/ne0; Ljava/util/HashMap;)V
+  invoke-static La/ga1;->l()Ljava/lang/String;
+  const-string 'SOURCE_SCENE_ONLINE'
+  invoke-static v1, v2, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-static La/mz;->B()Ljava/lang/String;
+  invoke-virtual v2, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+  invoke-static La/a41;->d()Z
+  const-string 'platform'
+  invoke-virtual v1, Ljava/lang/String;->length()I
+  invoke-static v4, v1, La/nv1;->F(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  invoke-static v2, v1, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-virtual v9, La/tm0;->M()Landroid/content/Context;
+  invoke-virtual v1, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+  const-string 'requireContext().applicationContext'
+  invoke-static v1, v2, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-direct v0, v1, La/ph1;-><init>(Landroid/content/Context;)V
+  invoke-static v1, La/q30;->b(La/c00;)La/hz;
+  invoke-direct v2, v0, v9, v3, La/mp0;-><init>(La/ph1; La/pp0; La/kz;)V
+  invoke-static v1, v3, v2, v0, La/q30;->K0(La/l00; La/g00; La/as0; I)La/sl1;
+  invoke-direct v2, La/ma1;-><init>()V
+  invoke-virtual v2, La/ma1;->a()V
+  const-string '/fas-params'
+  const-string '/features'
+  const-string '/objects'
+  const-string '/charge'
+  invoke-static v3, La/xk1;->h([Ljava/lang/Object;)Ljava/util/ArrayList;
+  invoke-interface v3, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+  invoke-interface v3, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v3, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  invoke-static v7, La/sg0;->c(Landroid/content/Context;)Ljava/lang/String;
+  invoke-static v7, v5, La/wk1;->e(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  invoke-direct v6, v5, Ljava/io/File;-><init>(Ljava/lang/String;)V
+  invoke-virtual v6, Ljava/io/File;->exists()Z
+  invoke-virtual v6, Ljava/io/File;->listFiles()[Ljava/io/File;
+  invoke-virtual v8, Ljava/io/File;->delete()Z
+  invoke-static La/nv1;->E()Landroid/content/SharedPreferences;
+  invoke-interface v2, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+  const-string 'CLOUD_PROFILE_VERSION'
+  invoke-interface v2, v3, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+  const-string 'scene_profile_source'
+  invoke-interface v2, v3, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+  const-string 'CLOUD_PROFILE_BRANCH'
+  invoke-interface v2, v3, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+  invoke-interface v2, v4, v1, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String; Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+  invoke-interface v1, Landroid/content/SharedPreferences$Editor;->apply()V
+  const-string 'normal'
+  invoke-virtual v9, v1, v0, La/pp0;->a0(Ljava/lang/String; Z)V
+  invoke-virtual v9, La/pp0;->e0()V
+  invoke-static v0, La/xk1;->R(Ljava/lang/Throwable;)La/se1;
+  invoke-direct v0, La/ma1;-><init>()V
+  invoke-static v0, La/ma1;->b(La/ma1;)V
+
+########## La/bi0;
+  field g Ljava/lang/Object;
+  field h La/ed1;
+  field i J
+  field j I
+  field k La/gi0;
+  field l Landroid/content/Context;
+  field m La/ed1;
+  field n Landroid/view/View;
+
+=== <init>(Landroid/content/Context; Landroid/view/View; La/gi0; La/kz; La/ed1;)V
+  invoke-direct v0, v1, v4, La/om1;-><init>(I La/kz;)V
+
+=== a(Ljava/lang/Object; La/kz;)La/kz;
+  invoke-direct/range v0 ... v5, La/bi0;-><init>(Landroid/content/Context; Landroid/view/View; La/gi0; La/kz; La/ed1;)V
+
+=== e(Ljava/lang/Object;)Ljava/lang/Object;
+  const-string ''
+  const-string "call to 'resume' before 'invoke' with coroutine"
+  invoke-direct v0, v1, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+  invoke-static/range v29, La/xk1;->B1(Ljava/lang/Object;)V
+  invoke-static/range v29, La/xk1;->B1(Ljava/lang/Object;)V
+  invoke-static/range v29, La/xk1;->B1(Ljava/lang/Object;)V
+  invoke-static/range v29, La/xk1;->B1(Ljava/lang/Object;)V
+  invoke-static/range v29, La/xk1;->B1(Ljava/lang/Object;)V
+  invoke-static/range v29, La/xk1;->B1(Ljava/lang/Object;)V
+  invoke-static/range v29, La/xk1;->B1(Ljava/lang/Object;)V
+  invoke-static/range v29, La/xk1;->B1(Ljava/lang/Object;)V
+  invoke-direct v0, Ljava/lang/Object;-><init>()V
+  invoke-virtual v1, Ljava/lang/String;->length()I
+  const-string 'focused-activity'
+  const-string ''
+  invoke-static/range v1 ... v6, La/f30;->L(La/f30; Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/kz; I)Ljava/lang/Object;
+  const-string '/'
+  invoke-static v1, v3, v15, v12, La/am1;->w2(Ljava/lang/CharSequence; [Ljava/lang/String; I I)Ljava/util/List;
+  invoke-static v1, La/ww;->w2(Ljava/util/List;)Ljava/lang/Object;
+  invoke-interface v0, Ljava/lang/CharSequence;->length()I
+  const-string 'android'
+  invoke-direct v0, v1, v15, v12, La/q01;-><init>(Landroid/content/Context; Z I)V
+  invoke-virtual v0, v1, La/q01;->b2(Ljava/lang/String;)V
+  const-string 'context'
+  invoke-static v0, v1, La/xk1;->A(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'accessibility'
+  invoke-virtual v0, v1, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+  const-string 'null cannot be cast to non-null type android.view.accessibility.AccessibilityManager'
+  invoke-static v0, v1, La/xk1;->y(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, v1, Landroid/view/accessibility/AccessibilityManager;->getEnabledAccessibilityServiceList(I)Ljava/util/List;
+  invoke-interface v0, Ljava/util/List;->iterator()Ljava/util/Iterator;
+  invoke-interface v0, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v0, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  invoke-virtual v1, Landroid/accessibilityservice/AccessibilityServiceInfo;->getId()Ljava/lang/String;
+  const-string 'serviceInfo.id'
+  invoke-static v1, v3, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'AccessibilitySceneMode'
+  invoke-static v1, v3, v15, La/am1;->e2(Ljava/lang/String; Ljava/lang/String; Z)Z
+  invoke-direct v1, v3, La/bk;-><init>(Landroid/content/Context;)V
+  invoke-virtual v1, v3, La/bk;->c(Ljava/lang/String;)Ljava/lang/Boolean;
+  invoke-static v1, v3, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  const-string '/dev/fas_rs/mode'
+  invoke-static v3, La/mz;->p(Ljava/lang/String;)Z
+  invoke-static La/nv1;->E()Landroid/content/SharedPreferences;
+  const-string 'daemon_auto'
+  invoke-interface v0, v5, v15, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String; Z)Z
+  invoke-static La/nv1;->E()Landroid/content/SharedPreferences;
+  const-string 'dynamic_control'
+  invoke-interface v0, v5, v15, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String; Z)Z
+  invoke-static v3, La/lx0;->d(Ljava/lang/String;)Ljava/lang/String;
+  invoke-static La/ga1;->k()Ljava/lang/String;
+  invoke-static Ljava/lang/System;->currentTimeMillis()J
+  invoke-virtual v0, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+  invoke-virtual v0, v3, v15, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String; I)Landroid/content/pm/PackageInfo;
+  invoke-virtual v0, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+  invoke-virtual v14, v13, v15, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String; I)Landroid/content/pm/PackageInfo;
+  invoke-virtual v0, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+  invoke-virtual v13, v0, Landroid/content/pm/PackageItemInfo;->loadLabel(Landroid/content/pm/PackageManager;)Ljava/lang/CharSequence;
+  invoke-static v0, La/xk1;->R(Ljava/lang/Throwable;)La/se1;
+  invoke-virtual v0, Ljava/lang/Object;->toString()Ljava/lang/String;
+  invoke-static La/mz;->B()Ljava/lang/String;
+  invoke-static La/mz;->w()Ljava/lang/String;
+  invoke-virtual v0, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+  invoke-static v8, La/rt;->o(Ljava/lang/String;)Ljava/lang/String;
+  const-string 'cpuUtils.getScheme("")'
+  invoke-static v0, v13, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'MODEL'
+  invoke-static v13, v14, La/xk1;->z(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static La/mz;->y()Ljava/lang/String;
+  const-string '#'
+  invoke-virtual v1, Ljava/lang/String;->length()I
+  const-string 'FAS_RS#'
+  invoke-virtual v4, v1, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+  invoke-static La/ga1;->l()Ljava/lang/String;
+  const-string 'SOURCE_OUTSIDE'
+  invoke-static v4, v5, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-static La/a41;->b()La/rw;
+  const-string '吟惋兮'
+  invoke-static v5, v8, La/xk1;->g(Ljava/lang/Object; Ljava/lang/Object;)Z
+  const-string 'UGT#'
+  invoke-virtual v4, v1, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+  invoke-static v4, v14, v1, La/wk1;->f(Ljava/lang/String; Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  invoke-virtual v1, Ljava/lang/String;->length()I
+  invoke-static La/ga1;->l()Ljava/lang/String;
+  invoke-static v4, v14, v1, La/wk1;->f(Ljava/lang/String; Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  invoke-static La/f30;->u()Ljava/lang/String;
+  invoke-virtual/range v16 ... v27, La/h81;->a(Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; I Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String;)J
+  invoke-virtual v0, La/ym1;->a()Ljava/lang/Object;
+  invoke-interface v0, Ljava/util/Collection;->isEmpty()Z
+  invoke-virtual v0, La/ym1;->a()Ljava/lang/Object;
+  invoke-static v0, v4, La/sq;->Y1(Ljava/lang/Iterable; I)I
+  invoke-direct v3, v4, Ljava/util/ArrayList;-><init>(I)V
+  invoke-interface v0, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+  invoke-interface v0, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v0, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  const-string "'"
+  invoke-direct v5, v6, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+  invoke-virtual v5, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v5, v6, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v5, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-virtual v3, v4, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+  invoke-virtual v3, v0, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+  const-string '/perf_monitor/'
+  invoke-direct v6, v8, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+  invoke-virtual v6, v4, v5, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+  invoke-virtual v6, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-static v3, v4, La/sg0;->d(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+  invoke-virtual v1, v4, v0, v3, v7, La/f30;->I(I [Ljava/lang/String; Ljava/lang/String; La/kz;)Ljava/lang/Object;
+  invoke-direct/range v16 ... v21, La/zh0;-><init>(Landroid/content/Context; Landroid/view/View; La/gi0; La/kz; La/ed1;)V
+  invoke-static v0, v1, v7, La/q30;->L1(La/g00; La/as0; La/kz;)Ljava/lang/Object;
+  invoke-direct v4, v15, La/ga1;-><init>(I)V
+  invoke-virtual v4, v2, v7, La/ga1;->g(Ljava/lang/String; La/kz;)Ljava/lang/Object;
+  invoke-virtual v2, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+  invoke-static v3, La/q30;->b(La/c00;)La/hz;
+  invoke-direct v4, v2, v5, La/xh0;-><init>(La/gi0; La/kz;)V
+  invoke-static v3, v5, v4, v2, La/q30;->K0(La/l00; La/g00; La/as0; I)La/sl1;
+  invoke-virtual v2, v7, La/ip1;->c(La/kz;)Ljava/lang/Object;
+  invoke-static v2, v3, v7, La/q30;->I(J La/kz;)Ljava/lang/Object;
+  invoke-direct v1, v2, v3, La/ai0;-><init>(La/gi0; La/kz;)V
+  invoke-static v0, v1, v7, La/q30;->L1(La/g00; La/as0; La/kz;)Ljava/lang/Object;
+
+=== g(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;
+  invoke-virtual v0, v1, v2, La/bi0;->a(Ljava/lang/Object; La/kz;)La/kz;
+  invoke-virtual v1, v2, La/bi0;->e(Ljava/lang/Object;)Ljava/lang/Object;
+
+########## La/oh1;
+  field g La/ph1;
+  field h La/rw;
+
+=== <init>(La/ph1; La/rw; La/kz;)V
+  invoke-direct v0, v1, v3, La/om1;-><init>(I La/kz;)V
+
+=== a(Ljava/lang/Object; La/kz;)La/kz;
+  invoke-direct v3, v0, v1, v4, La/oh1;-><init>(La/ph1; La/rw; La/kz;)V
+
+=== e(Ljava/lang/Object;)Ljava/lang/Object;
+  invoke-static v8, La/xk1;->B1(Ljava/lang/Object;)V
+  invoke-virtual v8, Ljava/lang/String;->length()I
+  const-string 'daemon_build_time'
+  const-string 'daemon_version_name'
+  const-string 'UTF-8'
+  invoke-static v0, v6, Ljava/net/URLEncoder;->encode(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  invoke-direct v6, Ljava/lang/StringBuilder;-><init>()V
+  invoke-virtual v6, v3, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v6, v0, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v6, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-static v1, v0, La/nu0;->b(La/ph1; Ljava/lang/String;)[B
+  const-string 'scene-daemon-bak'
+  invoke-static v2, v1, v0, La/sg0;->i(Landroid/content/Context; Ljava/lang/String; [B)Z
+  invoke-static La/nv1;->w()La/i30;
+  invoke-static v5, v1, La/nv1;->P(Ljava/lang/String; Ljava/lang/String;)V
+  invoke-static v4, v8, La/nv1;->P(Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'scene-daemon'
+  invoke-static v2, v8, v0, La/sg0;->i(Landroid/content/Context; Ljava/lang/String; [B)Z
+  invoke-static v5, v8, La/nv1;->P(Ljava/lang/String; Ljava/lang/String;)V
+  invoke-static v4, v8, La/nv1;->P(Ljava/lang/String; Ljava/lang/String;)V
+
+=== g(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;
+  invoke-virtual v0, v1, v2, La/oh1;->a(Ljava/lang/Object; La/kz;)La/kz;
+  invoke-virtual v1, v2, La/oh1;->e(Ljava/lang/Object;)Ljava/lang/Object;

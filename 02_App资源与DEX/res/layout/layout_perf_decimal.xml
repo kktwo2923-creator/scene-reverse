@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingVertical="@dimen/activity_vertical_margin">
+    <TextView
+        android:id="@+id/ItemTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="6dp"
+        style="@style/textTitle"/>
+    <EditText
+        android:id="@+id/ItemEditText"
+        android:background="@drawable/in_card_item_inactive"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:maxLength="16"
+        android:layout_below="@+id/ItemTitle"
+        android:inputType="numberDecimal"
+        android:imeOptions="actionDone"
+        style="@style/SceneInput"/>
+    <TextView
+        android:id="@+id/ItemDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_below="@+id/ItemEditText"
+        android:textIsSelectable="true"
+        style="@style/textSmall"/>
+</RelativeLayout>

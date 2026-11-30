@@ -1,0 +1,565 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="920261108"
+    android:versionName="N1 2026.10 Beta14"
+    android:installLocation="internalOnly"
+    android:compileSdkVersion="36"
+    android:compileSdkVersionCodename="16"
+    package="com.omarea.vtools"
+    platformBuildVersionCode="36"
+    platformBuildVersionName="16">
+    <uses-sdk
+        android:minSdkVersion="26"
+        android:targetSdkVersion="36"/>
+    <uses-permission android:name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.RECEIVE_USER_PRESENT"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permiactivty_module_detailssion.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
+    <uses-permission android:name="android.permission.REQUEST_COMPANION_RUN_IN_BACKGROUND"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"/>
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.CHANGE_CONFIGURATION"/>
+    <uses-permission android:name="android.permission.BIND_ACCESSIBILITY_SERVICE"/>
+    <uses-permission android:name="android.permission.GET_APP_OPS_STATS"/>
+    <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS"/>
+    <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT"/>
+    <uses-permission android:name="com.android.launcher.permission.UNINSTALL_SHORTCUT"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS"/>
+    <permission
+        android:name="com.omarea.vtools.permission.EDITOR_FILE_SERVICE"
+        android:protectionLevel="signature"/>
+    <permission
+        android:name="com.omarea.vtools.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:protectionLevel="signature"/>
+    <uses-permission android:name="com.omarea.vtools.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application
+        android:theme="@style/AppTheme"
+        android:label="Scene"
+        android:icon="@mipmap/ic_launcher"
+        android:name="com.omarea.Scene"
+        android:persistent="false"
+        android:grantUriPermissions="true"
+        android:allowBackup="true"
+        android:hardwareAccelerated="true"
+        android:supportsRtl="true"
+        android:extractNativeLibs="false"
+        android:usesCleartextTraffic="true"
+        android:defaultToDeviceProtectedStorage="false"
+        android:directBootAware="false"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:requestLegacyExternalStorage="true"
+        android:enableOnBackInvokedCallback="true">
+        <receiver
+            android:name="com.omarea.vtools.SceneAppWidgetProvider"
+            android:permission="android.permission.BIND_REMOTEVIEWS"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/appwidget_info"/>
+        </receiver>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:exported="false"
+            android:authorities="com.omarea.vtools.fileprovider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths"/>
+        </provider>
+        <provider
+            android:name="com.omarea.vtools.SceneUnfreezeProvider"
+            android:enabled="true"
+            android:exported="false"
+            android:authorities="com.omarea.vtools.SceneUnfreezeProvider"/>
+        <provider
+            android:name="com.omarea.vtools.SceneFreezeProvider"
+            android:enabled="true"
+            android:exported="true"
+            android:authorities="com.omarea.vtools.SceneFreezeProvider"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityPowerModeTile"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityAppXposedDetails"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <service
+            android:name="com.omarea.vtools.services.QuickPanelService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Host the quick control panel overlay opened from the notification"/>
+        </service>
+        <service
+            android:name="com.omarea.vtools.services.KeepAliveService"
+            android:exported="true"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Keep Scene process alive for background features"/>
+        </service>
+        <receiver
+            android:name="com.omarea.scene_mode.ReceiverSceneMode"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.omarea.scene_mode.ReceiverSceneMode"/>
+            </intent-filter>
+        </receiver>
+        <meta-data
+            android:name="xposedmodule"
+            android:value="true"/>
+        <meta-data
+            android:name="xposeddescription"
+            android:value="Scene auto unfreeze for launcher"/>
+        <meta-data
+            android:name="xposedscope"
+            android:resource="@array/config_xposed_scope"/>
+        <meta-data
+            android:name="xposedminversion"
+            android:value="54"/>
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts"/>
+        <meta-data
+            android:name="android.max_aspect"
+            android:value="2.8"/>
+        <meta-data
+            android:name="free_version"
+            android:value="false"/>
+        <activity
+            android:label="@string/app_name"
+            android:name="com.omarea.vtools.activities.ActivityStartSplash"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:configChanges="orientation|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="@string/app_name_short"
+            android:name="com.omarea.vtools.activities.ActivityMain"
+            android:exported="true"
+            android:excludeFromRecents="false"
+            android:launchMode="singleTop"
+            android:configChanges="fontScale|density|screenSize"
+            android:autoRemoveFromRecents="false">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE_PREFERENCES"/>
+                <category android:name="de.robv.android.xposed.category.MODULE_SETTINGS"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="@string/menu_other"
+            android:name="com.omarea.vtools.activities.ActivityOtherSettings"
+            android:launchMode="singleTop"
+            android:configChanges="orientation|keyboardHidden"/>
+        <activity
+            android:label="@string/menu_uninstalled"
+            android:name="com.omarea.vtools.activities.ActivityAppRetrieve"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:configChanges="orientation|keyboardHidden"/>
+        <activity
+            android:label="@string/title_activity_online"
+            android:name="com.omarea.vtools.activities.ActivityAddinOnline"
+            android:finishOnTaskLaunch="false"
+            android:excludeFromRecents="true"
+            android:launchMode="standard"
+            android:configChanges="uiMode|orientation|keyboardHidden"/>
+        <activity
+            android:label="@string/menu_app_scene"
+            android:name="com.omarea.vtools.activities.ActivityAppDetails"
+            android:exported="true"
+            android:configChanges="orientation|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="@string/title_activity_file_selector"
+            android:name="com.omarea.vtools.activities.ActivityFileSelector"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:launchMode="standard"
+            android:configChanges="orientation|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/AppThemeTransparent"
+            android:label="@string/title_activity_shortcut"
+            android:name="com.omarea.vtools.activities.ActivityQuickStart"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:configChanges="orientation|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="@string/title_activity_freeze"
+            android:icon="@drawable/freeze_logo"
+            android:name="com.omarea.vtools.activities.ActivityFreezeApps"
+            android:enabled="false"
+            android:exported="true"
+            android:multiprocess="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"
+            android:configChanges="orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustResize"
+            android:noHistory="true"
+            android:roundIcon="@drawable/freeze_logo">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity-alias
+            android:name="com.omarea.vtools.activities.ActivityFreezeApps2"
+            android:enabled="true"
+            android:excludeFromRecents="false"
+            android:launchMode="singleTop"
+            android:targetActivity="com.omarea.vtools.activities.ActivityFreezeApps"
+            android:noHistory="false"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityActionPage"
+            android:exported="true"
+            android:configChanges="fontScale|colorMode|layoutDirection|density|smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden|keyboard|touchscreen">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.omarea.vtools.activities.ActionPageOnline"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:configChanges="fontScale|colorMode|layoutDirection|density|smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden|keyboard|touchscreen">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityAddin"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityApplications"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityAppContents"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityAppActivity"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityAppActivities"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityAppComponents"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivitySwap"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityImg"
+            android:configChanges="fontScale|colorMode|layoutDirection|density|smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden|keyboard|touchscreen"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityChargeControl"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityChargeStat"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityPowerStat"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityProcess"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityModules"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityModuleUpload"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityModuleDetail"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityMagisk"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityCpuControl"
+            android:exported="true"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityPerfOptions"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityAppConfig2"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityAppXposedConfig"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityCommandList"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityCustomCommand"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityAutoClick"
+            android:exported="true"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityMiuiThermal"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityOplusORMS"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityMiuiCloudProfile"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityEditor"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityPerfBench"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityPowerBench"
+            android:screenOrientation="userLandscape"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityFpsSessions"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityThreadsStat"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityFpsSession"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityFpsSessionCR"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityScreenTest"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityFiles"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityFilesTreemap"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:theme="@style/AppThemeTransparent"
+            android:label="@string/installer_title"
+            android:name="com.omarea.vtools.activities.ActivityInstaller"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:configChanges="screenSize|orientation">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="content"/>
+                <data android:scheme="file"/>
+                <data android:mimeType="application/vnd.android.package-archive"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="file"/>
+                <data android:host="*"/>
+                <data android:mimeType="*/*"/>
+                <data android:pathPattern=".*\\.apk"/>
+                <data android:pathPattern=".*\\.apk\\.1"/>
+                <data android:pathPattern=".*\\.apks"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityFastShare"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:name="com.omarea.vtools.activities.ActivityMonitorDesigner"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"/>
+        <receiver
+            android:name="com.omarea.vtools.ReceiverBoot"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.omarea.scene_mode.ReceiverShortcut"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="@string/"/>
+                <category android:name="android.intent.category.HOME"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:label="@string/accessibility_service_name"
+            android:name="com.omarea.vtools.AccessibilitySceneMode"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
+            android:exported="true"
+            android:configChanges="fontScale|density|smallestScreenSize|screenSize|screenLayout|orientation">
+            <intent-filter>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.accessibilityservice.AccessibilityService"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/phone_accessibility"/>
+        </service>
+        <service
+            android:label="@string/notification_filter"
+            android:name="com.omarea.scene_mode.NotificationListenerService"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService"/>
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.omarea.vtools.services.BootService"
+            android:permission=""
+            android:enabled="true"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Run boot tasks (apply CPU/swap/charge config) after BOOT_COMPLETED"/>
+        </service>
+        <service
+            android:name="com.omarea.vtools.services.CompileService"
+            android:permission=""
+            android:enabled="true"/>
+        <service
+            android:name="com.omarea.vtools.services.EditorFileService"
+            android:permission="com.omarea.vtools.permission.EDITOR_FILE_SERVICE"
+            android:exported="true"/>
+        <service
+            android:label="@string/app_name"
+            android:icon="@drawable/p4"
+            android:name="com.omarea.scene_mode.SceneTileService"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE"/>
+            </intent-filter>
+        </service>
+        <service
+            android:label="@string/schedule_bypass_power"
+            android:icon="@drawable/ic_menu_charge"
+            android:name="com.omarea.scene_mode.BypassTileService"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE"/>
+            </intent-filter>
+        </service>
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:exported="false"
+            android:authorities="com.omarea.vtools.androidx-startup">
+            <meta-data
+                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                android:value="androidx.startup"/>
+        </provider>
+        <receiver
+            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+            android:permission="android.permission.DUMP"
+            android:enabled="true"
+            android:exported="true"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

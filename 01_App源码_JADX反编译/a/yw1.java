@@ -1,0 +1,89 @@
+package a;
+
+import android.graphics.Rect;
+import android.util.Log;
+import android.view.WindowInsets;
+import java.lang.reflect.Constructor;
+import java.lang.reflect.Field;
+
+/* loaded from: classes.dex */
+public final class yw1 extends cx1 {
+    public static Field e = null;
+    public static boolean f = false;
+    public static Constructor g = null;
+    public static boolean h = false;
+    public WindowInsets c;
+    public lv0 d;
+
+    public yw1() {
+        this.c = i();
+    }
+
+    public yw1(lx1 lx1Var) {
+        super(lx1Var);
+        this.c = lx1Var.g();
+    }
+
+    private static WindowInsets i() {
+        if (!f) {
+            try {
+                e = WindowInsets.class.getDeclaredField("CONSUMED");
+            } catch (ReflectiveOperationException e2) {
+                Log.i("WindowInsetsCompat", "Could not retrieve WindowInsets.CONSUMED field", e2);
+            }
+            f = true;
+        }
+        Field field = e;
+        if (field != null) {
+            try {
+                WindowInsets windowInsets = (WindowInsets) field.get(null);
+                if (windowInsets != null) {
+                    return new WindowInsets(windowInsets);
+                }
+            } catch (ReflectiveOperationException e3) {
+                Log.i("WindowInsetsCompat", "Could not get value from WindowInsets.CONSUMED field", e3);
+            }
+        }
+        if (!h) {
+            try {
+                g = WindowInsets.class.getConstructor(Rect.class);
+            } catch (ReflectiveOperationException e4) {
+                Log.i("WindowInsetsCompat", "Could not retrieve WindowInsets(Rect) constructor", e4);
+            }
+            h = true;
+        }
+        Constructor constructor = g;
+        if (constructor != null) {
+            try {
+                return (WindowInsets) constructor.newInstance(new Rect());
+            } catch (ReflectiveOperationException e5) {
+                Log.i("WindowInsetsCompat", "Could not invoke WindowInsets(Rect) constructor", e5);
+            }
+        }
+        return null;
+    }
+
+    @Override // a.cx1
+    public lx1 b() {
+        a();
+        lx1 h2 = lx1.h(null, this.c);
+        lv0[] lv0VarArr = this.b;
+        ix1 ix1Var = h2.f364a;
+        ix1Var.o(lv0VarArr);
+        ix1Var.q(this.d);
+        return h2;
+    }
+
+    @Override // a.cx1
+    public void e(lv0 lv0Var) {
+        this.d = lv0Var;
+    }
+
+    @Override // a.cx1
+    public void g(lv0 lv0Var) {
+        WindowInsets windowInsets = this.c;
+        if (windowInsets != null) {
+            this.c = windowInsets.replaceSystemWindowInsets(lv0Var.f361a, lv0Var.b, lv0Var.c, lv0Var.d);
+        }
+    }
+}

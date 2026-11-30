@@ -1,0 +1,3627 @@
+
+########## La/av0;
+
+=== <init>()V
+  invoke-direct v0, Ljava/lang/Object;-><init>()V
+
+=== <init>(La/u82;)V
+  invoke-direct v0, La/av0;-><init>()V
+
+=== a()Z
+  invoke-static La/cv0;->b()Ljava/lang/Boolean;
+  sget-object v0, La/o50;->a La/o50;
+  invoke-virtual v0, La/o50;->A0()Ljava/lang/String;
+  const-string 'root'
+  invoke-static v0, v1, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v0, La/i70;->a La/i70;
+  const-string '/data/powercfg.sh'
+  invoke-virtual v0, v1, La/i70;->e(Ljava/lang/String;)Z
+  invoke-static v0, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+  invoke-static v0, La/cv0;->c(Ljava/lang/Boolean;)V
+  invoke-static La/cv0;->b()Ljava/lang/Boolean;
+  sget-object v1, Ljava/lang/Boolean;->TRUE Ljava/lang/Boolean;
+  invoke-static v0, v1, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-direct v0, La/cv0;-><init>()V
+  invoke-virtual v0, La/cv0;->h()V
+  invoke-static La/cv0;->b()Ljava/lang/Boolean;
+  sget-object v1, Ljava/lang/Boolean;->TRUE Ljava/lang/Boolean;
+  invoke-static v0, v1, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+
+########## La/cr0;
+  field a La/rl0;
+  field a La/s32;
+  field a Ljava/util/ArrayList;
+  field a Z
+  field b La/s32;
+
+=== <init>(Z)V
+  invoke-direct v0, Ljava/lang/Object;-><init>()V
+  iput-boolean v1, v0, La/cr0;->a Z
+  invoke-direct v1, La/rl0;-><init>()V
+  invoke-virtual v1, La/rl0;->f()Ljava/util/ArrayList;
+  iput-object v1, v0, La/cr0;->a Ljava/util/ArrayList;
+  invoke-direct v1, La/rl0;-><init>()V
+  iput-object v1, v0, La/cr0;->a La/rl0;
+  invoke-direct v1, v0, La/br0;-><init>(La/cr0;)V
+  invoke-static v1, La/t32;->a(La/o72;)La/s32;
+  iput-object v1, v0, La/cr0;->a La/s32;
+  invoke-direct v1, v0, La/ar0;-><init>(La/cr0;)V
+  invoke-static v1, La/t32;->a(La/o72;)La/s32;
+  iput-object v1, v0, La/cr0;->b La/s32;
+
+=== b(La/cr0;)La/rl0;
+  iget-object v0, v0, La/cr0;->a La/rl0;
+
+=== a()Ljava/lang/String;
+  invoke-direct v0, La/o30;-><init>()V
+  invoke-direct v1, La/o30;-><init>()V
+  sget-object v2, La/f42;->a La/f42;
+  const-string 'alias'
+  invoke-virtual v0, v2, v1, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-direct v1, La/o30;-><init>()V
+  sget-object v2, La/f42;->a La/f42;
+  const-string 'presets'
+  invoke-virtual v0, v2, v1, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-direct v1, La/o30;-><init>()V
+  sget-object v2, La/xu0;->a La/tu0;
+  invoke-virtual v2, La/tu0;->p()Ljava/lang/String;
+  invoke-direct v3, La/o30;-><init>()V
+  sget-object v4, La/xu0;->a La/tu0;
+  invoke-virtual v4, La/tu0;->p()Ljava/lang/String;
+  invoke-virtual v6, v4, La/cr0;->j(Ljava/lang/String;)La/l30;
+  const-string 'call'
+  invoke-virtual v3, v5, v4, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v4, La/f42;->a La/f42;
+  invoke-virtual v1, v2, v3, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v2, La/xu0;->a La/tu0;
+  invoke-virtual v2, La/tu0;->c()Ljava/lang/String;
+  invoke-direct v3, La/o30;-><init>()V
+  sget-object v4, La/xu0;->a La/tu0;
+  invoke-virtual v4, La/tu0;->c()Ljava/lang/String;
+  invoke-virtual v6, v4, La/cr0;->j(Ljava/lang/String;)La/l30;
+  invoke-virtual v3, v5, v4, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v4, La/f42;->a La/f42;
+  invoke-virtual v1, v2, v3, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v2, La/xu0;->a La/tu0;
+  invoke-virtual v2, La/tu0;->o()Ljava/lang/String;
+  invoke-direct v3, La/o30;-><init>()V
+  sget-object v4, La/xu0;->a La/tu0;
+  invoke-virtual v4, La/tu0;->o()Ljava/lang/String;
+  invoke-virtual v6, v4, La/cr0;->j(Ljava/lang/String;)La/l30;
+  invoke-virtual v3, v5, v4, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v4, La/f42;->a La/f42;
+  invoke-virtual v1, v2, v3, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v2, La/xu0;->a La/tu0;
+  invoke-virtual v2, La/tu0;->i()Ljava/lang/String;
+  invoke-direct v3, La/o30;-><init>()V
+  sget-object v4, La/xu0;->a La/tu0;
+  invoke-virtual v4, La/tu0;->i()Ljava/lang/String;
+  invoke-virtual v6, v4, La/cr0;->j(Ljava/lang/String;)La/l30;
+  invoke-virtual v3, v5, v4, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v4, La/f42;->a La/f42;
+  invoke-virtual v1, v2, v3, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v2, La/xu0;->a La/tu0;
+  invoke-virtual v2, La/tu0;->n()Ljava/lang/String;
+  invoke-direct v3, La/o30;-><init>()V
+  invoke-direct v4, La/l30;-><init>()V
+  invoke-virtual v3, v5, v4, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v4, La/f42;->a La/f42;
+  invoke-virtual v1, v2, v3, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v2, La/f42;->a La/f42;
+  const-string 'schemes'
+  invoke-virtual v0, v2, v1, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-virtual v6, La/cr0;->g()La/l30;
+  const-string 'apps'
+  invoke-virtual v0, v2, v1, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-virtual v6, La/cr0;->g()La/l30;
+  const-string 'games'
+  invoke-virtual v0, v2, v1, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-virtual v0, v1, La/o30;->A(I)Ljava/lang/String;
+  const-string 'json'
+  invoke-static v0, v1, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+
+=== c(Lcom/omarea/model/CpuStatus;)V
+  const-string 'profile'
+  invoke-static v2, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  sget-object v0, La/o50;->a La/o50;
+  invoke-virtual v1, v2, La/cr0;->f(Lcom/omarea/model/CpuStatus;)La/l30;
+  invoke-virtual v0, v2, La/o50;->P0(La/l30;)Ljava/lang/String;
+
+=== d(Lcom/omarea/model/CpuStatus; Lcom/omarea/model/CpuStatus; Lcom/omarea/model/CpuStatus; Lcom/omarea/model/CpuStatus;)La/o30;
+  invoke-direct v9, La/o30;-><init>()V
+  invoke-direct v0, La/o30;-><init>()V
+  sget-object v1, La/f42;->a La/f42;
+  const-string 'alias'
+  invoke-virtual v9, v1, v0, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-direct v0, La/o30;-><init>()V
+  sget-object v1, La/f42;->a La/f42;
+  const-string 'presets'
+  invoke-virtual v9, v1, v0, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-direct v0, La/o30;-><init>()V
+  sget-object v1, La/xu0;->a La/tu0;
+  invoke-virtual v1, La/tu0;->p()Ljava/lang/String;
+  invoke-direct v2, La/o30;-><init>()V
+  invoke-virtual/range v21 ... v22, La/cr0;->f(Lcom/omarea/model/CpuStatus;)La/l30;
+  const-string 'call'
+  invoke-virtual v2, v4, v3, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v3, La/f42;->a La/f42;
+  invoke-virtual v0, v1, v2, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v1, La/xu0;->a La/tu0;
+  invoke-virtual v1, La/tu0;->c()Ljava/lang/String;
+  invoke-direct v2, La/o30;-><init>()V
+  invoke-virtual v8, v10, La/cr0;->f(Lcom/omarea/model/CpuStatus;)La/l30;
+  invoke-virtual v2, v4, v3, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v3, La/f42;->a La/f42;
+  invoke-virtual v0, v1, v2, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v1, La/xu0;->a La/tu0;
+  invoke-virtual v1, La/tu0;->o()Ljava/lang/String;
+  invoke-direct v2, La/o30;-><init>()V
+  invoke-virtual v8, v11, La/cr0;->f(Lcom/omarea/model/CpuStatus;)La/l30;
+  invoke-virtual v2, v4, v3, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v3, La/f42;->a La/f42;
+  invoke-virtual v0, v1, v2, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v1, La/xu0;->a La/tu0;
+  invoke-virtual v1, La/tu0;->i()Ljava/lang/String;
+  invoke-direct v2, La/o30;-><init>()V
+  invoke-virtual v8, v12, La/cr0;->f(Lcom/omarea/model/CpuStatus;)La/l30;
+  invoke-virtual v2, v4, v3, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v3, La/f42;->a La/f42;
+  invoke-virtual v0, v1, v2, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v1, La/xu0;->a La/tu0;
+  invoke-virtual v1, La/tu0;->n()Ljava/lang/String;
+  invoke-direct v2, La/o30;-><init>()V
+  invoke-direct v3, La/l30;-><init>()V
+  invoke-virtual v2, v4, v3, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v3, La/f42;->a La/f42;
+  invoke-virtual v0, v1, v2, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v1, La/f42;->a La/f42;
+  const-string 'schemes'
+  invoke-virtual v9, v1, v0, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-virtual/range v21, La/cr0;->g()La/l30;
+  const-string 'apps'
+  invoke-virtual v9, v1, v0, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  iget-boolean v0, v8, La/cr0;->a Z
+  const-string 'games'
+  invoke-direct v14, La/e92;-><init>()V
+  iput v15, v14, La/e92;->a I
+  invoke-direct v7, La/e92;-><init>()V
+  iput v6, v7, La/e92;->a I
+  sget-object v0, La/qm0;->a La/pm0;
+  invoke-virtual v0, La/pm0;->a()Ljava/lang/String;
+  const-string 'pineapple'
+  invoke-static v0, v1, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  const-string 'tuna'
+  invoke-static v0, v1, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  iget-object v0, v8, La/cr0;->a Ljava/util/ArrayList;
+  invoke-virtual v0, Ljava/util/ArrayList;->size()I
+  iput v6, v14, La/e92;->a I
+  iput v5, v7, La/e92;->a I
+  iput v4, v14, La/e92;->a I
+  invoke-direct v3, La/l30;-><init>()V
+  invoke-direct v2, La/o30;-><init>()V
+  const-string 'friendly'
+  const-string 'All'
+  invoke-virtual v2, v0, v1, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-direct v0, La/l30;-><init>()V
+  const-string '*'
+  invoke-virtual v0, v1, La/l30;->k(Ljava/lang/Object;)La/l30;
+  sget-object v1, La/f42;->a La/f42;
+  const-string 'packages'
+  invoke-virtual v2, v1, v0, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-direct/range v0 ... v7, La/tq0;-><init>(La/e92; La/e92; La/cr0; Lcom/omarea/model/CpuStatus; Lcom/omarea/model/CpuStatus; Lcom/omarea/model/CpuStatus; Lcom/omarea/model/CpuStatus;)V
+  invoke-direct v15, v8, La/t30;-><init>(La/z72;)V
+  invoke-direct/range v0 ... v7, La/vq0;-><init>(La/e92; La/e92; La/cr0; Lcom/omarea/model/CpuStatus; Lcom/omarea/model/CpuStatus; Lcom/omarea/model/CpuStatus; Lcom/omarea/model/CpuStatus;)V
+  invoke-direct v8, v15, La/t30;-><init>(La/z72;)V
+  invoke-direct/range v0 ... v7, La/xq0;-><init>(La/e92; La/e92; La/cr0; Lcom/omarea/model/CpuStatus; Lcom/omarea/model/CpuStatus; Lcom/omarea/model/CpuStatus; Lcom/omarea/model/CpuStatus;)V
+  invoke-direct v8, v15, La/t30;-><init>(La/z72;)V
+  invoke-direct/range v0 ... v7, La/zq0;-><init>(La/e92; La/e92; La/cr0; Lcom/omarea/model/CpuStatus; Lcom/omarea/model/CpuStatus; Lcom/omarea/model/CpuStatus; Lcom/omarea/model/CpuStatus;)V
+  invoke-direct v8, v15, La/t30;-><init>(La/z72;)V
+  invoke-direct v11, v10, La/u30;-><init>([Ljava/lang/Object;)V
+  const-string 'modes'
+  invoke-virtual v12, v0, v11, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v0, La/f42;->a La/f42;
+  invoke-virtual v9, v12, La/l30;->k(Ljava/lang/Object;)La/l30;
+  sget-object v0, La/f42;->a La/f42;
+  invoke-virtual v1, v13, v9, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-virtual/range v21, La/cr0;->g()La/l30;
+  invoke-virtual v1, v13, v0, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+
+=== e([Ljava/lang/Object;)La/l30;
+  invoke-direct v0, La/l30;-><init>()V
+  invoke-virtual v3, Ljava/lang/Object;->toString()Ljava/lang/String;
+  invoke-virtual v0, v3, La/l30;->k(Ljava/lang/Object;)La/l30;
+
+=== f(Lcom/omarea/model/CpuStatus;)La/l30;
+  invoke-direct v0, La/l30;-><init>()V
+  invoke-virtual v13, La/cr0;->i()Z
+  const-string '@mtk_reset'
+  invoke-virtual v13, v1, La/cr0;->e([Ljava/lang/Object;)La/l30;
+  invoke-virtual v0, v1, La/l30;->k(Ljava/lang/Object;)La/l30;
+  invoke-virtual v13, La/cr0;->h()Z
+  const-string '@msm_reset'
+  invoke-virtual v13, v1, La/cr0;->e([Ljava/lang/Object;)La/l30;
+  invoke-virtual v0, v1, La/l30;->k(Ljava/lang/Object;)La/l30;
+  const-string '@cpuset'
+  iget-object v4, v14, Lcom/omarea/model/CpuStatus;->cpusetBg Ljava/lang/String;
+  const-string 'cpuStatus.cpusetBg'
+  invoke-static v4, v5, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  iget-object v4, v14, Lcom/omarea/model/CpuStatus;->cpusetSysBg Ljava/lang/String;
+  const-string 'cpuStatus.cpusetSysBg'
+  invoke-static v4, v5, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  iget-object v4, v14, Lcom/omarea/model/CpuStatus;->cpusetFg Ljava/lang/String;
+  const-string 'cpuStatus.cpusetFg'
+  invoke-static v4, v6, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  iget-object v4, v14, Lcom/omarea/model/CpuStatus;->cpusetTop Ljava/lang/String;
+  const-string 'cpuStatus.cpusetTop'
+  invoke-static v4, v7, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v13, v1, La/cr0;->e([Ljava/lang/Object;)La/l30;
+  invoke-virtual v0, v1, La/l30;->k(Ljava/lang/Object;)La/l30;
+  const-string '@gpu_freq'
+  iget-object v4, v14, Lcom/omarea/model/CpuStatus;->gpuMinFreq Ljava/lang/String;
+  const-string 'cpuStatus.gpuMinFreq'
+  invoke-static v4, v8, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  iget-object v4, v14, Lcom/omarea/model/CpuStatus;->gpuMaxFreq Ljava/lang/String;
+  const-string 'cpuStatus.gpuMaxFreq'
+  invoke-static v4, v8, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v13, v1, La/cr0;->e([Ljava/lang/Object;)La/l30;
+  invoke-virtual v0, v1, La/l30;->k(Ljava/lang/Object;)La/l30;
+  invoke-direct v1, La/l30;-><init>()V
+  const-string '@cpu_online'
+  invoke-virtual v1, v4, La/l30;->k(Ljava/lang/Object;)La/l30;
+  iget-object v4, v14, Lcom/omarea/model/CpuStatus;->coreOnline Ljava/util/ArrayList;
+  invoke-virtual v4, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+  invoke-interface v4, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v4, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  const-string 'online'
+  invoke-static v8, v9, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v8, Ljava/lang/Boolean;->booleanValue()Z
+  const-string '1'
+  const-string '0'
+  invoke-virtual v1, v8, La/l30;->k(Ljava/lang/Object;)La/l30;
+  sget-object v4, La/f42;->a La/f42;
+  invoke-virtual v0, v1, La/l30;->k(Ljava/lang/Object;)La/l30;
+  iget-object v14, v14, Lcom/omarea/model/CpuStatus;->clusters Ljava/util/ArrayList;
+  const-string 'cpuStatus.clusters'
+  invoke-static v14, v1, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-interface v14, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+  invoke-interface v14, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v14, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  invoke-direct v9, Ljava/lang/StringBuilder;-><init>()V
+  const-string 'cpu'
+  invoke-virtual v9, v10, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  iget-object v10, v13, La/cr0;->a Ljava/util/ArrayList;
+  invoke-virtual v10, v1, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+  const-string 'clusters[index]'
+  invoke-static v1, v10, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v1, La/n42;->n([Ljava/lang/Object;)Ljava/lang/Object;
+  invoke-virtual v9, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v9, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  iget-object v9, v4, Lcom/omarea/model/CpuClusterStatus;->governor Ljava/lang/String;
+  invoke-direct v11, Ljava/lang/StringBuilder;-><init>()V
+  const-string '/sys/devices/system/cpu/'
+  invoke-virtual v11, v12, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v11, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  const-string '/cpufreq/scaling_governor'
+  invoke-virtual v11, v12, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v11, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  const-string 'governor'
+  invoke-static v9, v11, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v13, v10, La/cr0;->e([Ljava/lang/Object;)La/l30;
+  invoke-virtual v0, v9, La/l30;->k(Ljava/lang/Object;)La/l30;
+  const-string '@cpu_freq'
+  iget-object v1, v4, Lcom/omarea/model/CpuClusterStatus;->min_freq Ljava/lang/String;
+  const-string 'cluster.min_freq'
+  invoke-static v1, v10, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  iget-object v1, v4, Lcom/omarea/model/CpuClusterStatus;->max_freq Ljava/lang/String;
+  const-string 'cluster.max_freq'
+  invoke-static v1, v10, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v13, v9, La/cr0;->e([Ljava/lang/Object;)La/l30;
+  invoke-virtual v0, v1, La/l30;->k(Ljava/lang/Object;)La/l30;
+  iget-object v1, v4, Lcom/omarea/model/CpuClusterStatus;->governor_params Ljava/util/HashMap;
+  const-string 'cluster.governor_params'
+  invoke-static v1, v4, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-interface v1, Ljava/util/Map;->entrySet()Ljava/util/Set;
+  invoke-interface v1, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+  invoke-interface v1, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v1, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  invoke-interface v4, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+  const-string 'param.key'
+  invoke-static v10, v11, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-interface v4, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+  const-string 'param.value'
+  invoke-static v4, v10, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v13, v9, La/cr0;->e([Ljava/lang/Object;)La/l30;
+  invoke-virtual v0, v4, La/l30;->k(Ljava/lang/Object;)La/l30;
+  invoke-static La/r42;->l()V
+
+=== g()La/l30;
+  invoke-direct v0, La/l30;-><init>()V
+  invoke-direct v1, La/o30;-><init>()V
+  const-string 'friendly'
+  const-string 'All'
+  invoke-virtual v1, v2, v3, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-direct v2, La/l30;-><init>()V
+  const-string '*'
+  invoke-virtual v2, v3, La/l30;->k(Ljava/lang/Object;)La/l30;
+  sget-object v3, La/f42;->a La/f42;
+  const-string 'packages'
+  invoke-virtual v1, v3, v2, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v2, La/f42;->a La/f42;
+  invoke-virtual v0, v1, La/l30;->k(Ljava/lang/Object;)La/l30;
+
+=== h()Z
+  iget-object v0, v1, La/cr0;->b La/s32;
+  invoke-interface v0, La/s32;->getValue()Ljava/lang/Object;
+  invoke-virtual v0, Ljava/lang/Boolean;->booleanValue()Z
+
+=== i()Z
+  iget-object v0, v1, La/cr0;->a La/s32;
+  invoke-interface v0, La/s32;->getValue()Ljava/lang/Object;
+  invoke-virtual v0, Ljava/lang/Boolean;->booleanValue()Z
+
+=== j(Ljava/lang/String;)La/l30;
+  invoke-direct v0, La/l30;-><init>()V
+  invoke-direct v1, La/l30;-><init>()V
+  const-string '@shell'
+  invoke-virtual v1, v2, La/l30;->k(Ljava/lang/Object;)La/l30;
+  invoke-direct v2, Ljava/lang/StringBuilder;-><init>()V
+  const-string "sh /data/powercfg.sh '"
+  invoke-virtual v2, v3, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v2, v5, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  const-string "' > /dev/null 2>&1"
+  invoke-virtual v2, v5, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v2, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-virtual v1, v5, La/l30;->k(Ljava/lang/Object;)La/l30;
+  sget-object v5, La/f42;->a La/f42;
+  invoke-virtual v0, v1, La/l30;->k(Ljava/lang/Object;)La/l30;
+
+########## La/cv0;
+  field a La/av0;
+  field a Ljava/lang/Boolean;
+  field a Landroid/app/Application;
+
+=== <clinit>()V
+  invoke-direct v0, v1, La/av0;-><init>(La/u82;)V
+  sput-object v0, La/cv0;->a La/av0;
+
+=== <init>()V
+  invoke-direct v1, Ljava/lang/Object;-><init>()V
+  sget-object v0, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-virtual v0, Lcom/omarea/Scene$c;->c()Landroid/app/Application;
+  iput-object v0, v1, La/cv0;->a Landroid/app/Application;
+
+=== a(La/cv0;)Landroid/app/Application;
+  iget-object v0, v0, La/cv0;->a Landroid/app/Application;
+
+=== b()Ljava/lang/Boolean;
+  sget-object v0, La/cv0;->a Ljava/lang/Boolean;
+
+=== c(Ljava/lang/Boolean;)V
+  sput-object v0, La/cv0;->a Ljava/lang/Boolean;
+
+=== j(La/cv0; Z I Ljava/lang/Object;)V
+  invoke-virtual v0, v1, La/cv0;->i(Z)V
+
+=== d()V
+  const-string '/fas-params'
+  const-string '/features'
+  const-string '/objects'
+  const-string '/charge'
+  invoke-static v0, La/r42;->c([Ljava/lang/Object;)Ljava/util/ArrayList;
+  invoke-interface v0, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+  invoke-interface v0, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v0, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  invoke-direct v3, Ljava/lang/StringBuilder;-><init>()V
+  sget-object v4, La/m60;->a La/m60;
+  iget-object v5, v6, La/cv0;->a Landroid/app/Application;
+  invoke-virtual v4, v5, La/m60;->c(Landroid/content/Context;)Ljava/lang/String;
+  invoke-virtual v3, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v3, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v3, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-direct v2, v1, Ljava/io/File;-><init>(Ljava/lang/String;)V
+  invoke-virtual v2, Ljava/io/File;->exists()Z
+  invoke-virtual v2, Ljava/io/File;->listFiles()[Ljava/io/File;
+  invoke-virtual v4, Ljava/io/File;->delete()Z
+
+=== e()V
+  sget-object v1, La/m60;->a La/m60;
+  iget-object v2, v10, La/cv0;->a Landroid/app/Application;
+  invoke-virtual v1, v2, La/m60;->c(Landroid/content/Context;)Ljava/lang/String;
+  invoke-direct v0, v1, Ljava/io/File;-><init>(Ljava/lang/String;)V
+  invoke-virtual v0, Ljava/io/File;->listFiles()[Ljava/io/File;
+  const-string 'it'
+  invoke-static v4, v5, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v4, Ljava/io/File;->getName()Ljava/lang/String;
+  const-string 'name'
+  invoke-static v5, v6, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string '.json'
+  invoke-static v5, v6, v2, v7, v8, La/tb2;->n(Ljava/lang/String; Ljava/lang/String; Z I Ljava/lang/Object;)Z
+  const-string '_'
+  const-string 'manifest'
+  invoke-static v5, v6, v2, v7, v8, La/tb2;->w(Ljava/lang/String; Ljava/lang/String; Z I Ljava/lang/Object;)Z
+  const-string 'profile_init'
+  invoke-static v5, v6, v2, v7, v8, La/tb2;->w(Ljava/lang/String; Ljava/lang/String; Z I Ljava/lang/Object;)Z
+  const-string 'profile'
+  invoke-static v5, v6, v2, v7, v8, La/tb2;->w(Ljava/lang/String; Ljava/lang/String; Z I Ljava/lang/Object;)Z
+  invoke-static v5, v9, v2, v7, v8, La/tb2;->w(Ljava/lang/String; Ljava/lang/String; Z I Ljava/lang/Object;)Z
+  const-string '.sh'
+  invoke-static v5, v6, v2, v7, v8, La/tb2;->n(Ljava/lang/String; Ljava/lang/String; Z I Ljava/lang/Object;)Z
+  const-string 'powercfg'
+  invoke-static v5, v6, v2, v7, v8, La/tb2;->w(Ljava/lang/String; Ljava/lang/String; Z I Ljava/lang/Object;)Z
+  invoke-static v5, v9, v2, v7, v8, La/tb2;->w(Ljava/lang/String; Ljava/lang/String; Z I Ljava/lang/Object;)Z
+  const-string '.CONF'
+  invoke-static v5, v6, v2, v7, v8, La/tb2;->n(Ljava/lang/String; Ljava/lang/String; Z I Ljava/lang/Object;)Z
+  const-string 'DDR_'
+  invoke-static v5, v6, v2, v7, v8, La/tb2;->w(Ljava/lang/String; Ljava/lang/String; Z I Ljava/lang/Object;)Z
+  const-string 'FAS_'
+  invoke-static v5, v6, v2, v7, v8, La/tb2;->w(Ljava/lang/String; Ljava/lang/String; Z I Ljava/lang/Object;)Z
+  const-string 'L3_'
+  invoke-static v5, v6, v2, v7, v8, La/tb2;->w(Ljava/lang/String; Ljava/lang/String; Z I Ljava/lang/Object;)Z
+  const-string 'FPS_'
+  invoke-static v5, v6, v2, v7, v8, La/tb2;->w(Ljava/lang/String; Ljava/lang/String; Z I Ljava/lang/Object;)Z
+  invoke-virtual v4, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+  invoke-direct v5, v4, Ljava/io/File;-><init>(Ljava/lang/String;)V
+  invoke-virtual v5, Ljava/io/File;->delete()Z
+  sget-object v0, La/xu0;->a La/tu0;
+  invoke-virtual v0, La/tu0;->a()V
+  sget-object v0, La/o50;->a La/o50;
+  const-string 'version-update'
+  invoke-virtual v0, v1, La/o50;->R0(Ljava/lang/String;)Ljava/lang/String;
+
+=== f()Z
+  sget-object v1, La/m60;->a La/m60;
+  iget-object v2, v4, La/cv0;->a Landroid/app/Application;
+  const-string 'profile.json'
+  invoke-virtual v1, v2, v3, La/m60;->d(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+  invoke-direct v0, v1, Ljava/io/File;-><init>(Ljava/lang/String;)V
+  invoke-virtual v0, Ljava/io/File;->exists()Z
+
+=== g(La/o30; Z)V
+  const-string 'json'
+  invoke-static v5, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v4, La/cv0;->e()V
+  sget-object v0, La/m60;->a La/m60;
+  invoke-virtual v5, v1, La/o30;->A(I)Ljava/lang/String;
+  const-string 'json.toString(2)'
+  invoke-static v5, v1, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  sget-object v1, La/ua2;->a Ljava/nio/charset/Charset;
+  invoke-virtual v5, v1, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+  const-string '(this as java.lang.String).getBytes(charset)'
+  invoke-static v5, v1, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  iget-object v2, v4, La/cv0;->a Landroid/app/Application;
+  const-string 'profile.json'
+  invoke-virtual v0, v5, v3, v2, La/m60;->l([B Ljava/lang/String; Landroid/content/Context;)Z
+  sget-object v5, La/m60;->a La/m60;
+  const-string 'custom_fas.json'
+  const-string 'custom.json'
+  iget-object v0, v4, La/cv0;->a Landroid/app/Application;
+  const-string 'manifest.json'
+  invoke-virtual v5, v6, v2, v0, La/m60;->k(Ljava/lang/String; Ljava/lang/String; Landroid/content/Context;)Ljava/lang/String;
+  sget-object v5, La/m60;->a La/m60;
+  sget-object v6, La/ua2;->a Ljava/nio/charset/Charset;
+  const-string 'exit 0'
+  invoke-virtual v0, v6, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+  invoke-static v6, v1, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  iget-object v0, v4, La/cv0;->a Landroid/app/Application;
+  const-string 'powercfg.sh'
+  invoke-virtual v5, v6, v1, v0, La/m60;->l([B Ljava/lang/String; Landroid/content/Context;)Z
+  invoke-static v4, v5, v6, v0, La/cv0;->j(La/cv0; Z I Ljava/lang/Object;)V
+  const-string 'null cannot be cast to non-null type java.lang.String'
+  invoke-direct v5, v6, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+=== h()V
+  invoke-virtual v7, La/cv0;->e()V
+  invoke-direct v0, v1, La/cr0;-><init>(Z)V
+  invoke-virtual v0, La/cr0;->a()Ljava/lang/String;
+  sget-object v2, La/m60;->a La/m60;
+  sget-object v3, La/ua2;->a Ljava/nio/charset/Charset;
+  const-string 'null cannot be cast to non-null type java.lang.String'
+  invoke-virtual v0, v3, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+  const-string '(this as java.lang.String).getBytes(charset)'
+  invoke-static v0, v3, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  iget-object v5, v7, La/cv0;->a Landroid/app/Application;
+  const-string 'profile.json'
+  invoke-virtual v2, v0, v6, v5, La/m60;->l([B Ljava/lang/String; Landroid/content/Context;)Z
+  sget-object v0, La/i70;->a La/i70;
+  const-string '/data/powercfg.json'
+  invoke-virtual v0, v2, La/i70;->d(Ljava/lang/String;)Z
+  const-string 'manifest.json'
+  sget-object v0, La/m60;->a La/m60;
+  sget-object v6, La/i70;->a La/i70;
+  invoke-virtual v6, v2, La/i70;->i(Ljava/lang/String;)Ljava/lang/String;
+  sget-object v6, La/ua2;->a Ljava/nio/charset/Charset;
+  invoke-virtual v2, v6, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+  invoke-static v2, v3, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  iget-object v4, v7, La/cv0;->a Landroid/app/Application;
+  invoke-virtual v0, v2, v5, v4, La/m60;->l([B Ljava/lang/String; Landroid/content/Context;)Z
+  invoke-direct v0, v4, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+  sget-object v0, La/m60;->a La/m60;
+  iget-object v2, v7, La/cv0;->a Landroid/app/Application;
+  const-string 'outside.json'
+  invoke-virtual v0, v4, v5, v2, La/m60;->k(Ljava/lang/String; Ljava/lang/String; Landroid/content/Context;)Ljava/lang/String;
+  sget-object v0, La/m60;->a La/m60;
+  sget-object v2, La/ua2;->a Ljava/nio/charset/Charset;
+  const-string 'sh /data/powercfg.sh "$@"'
+  invoke-virtual v4, v2, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+  invoke-static v2, v3, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  iget-object v3, v7, La/cv0;->a Landroid/app/Application;
+  const-string 'powercfg.sh'
+  invoke-virtual v0, v2, v4, v3, La/m60;->l([B Ljava/lang/String; Landroid/content/Context;)Z
+  invoke-static v7, v1, v0, v2, La/cv0;->j(La/cv0; Z I Ljava/lang/Object;)V
+  invoke-direct v0, v4, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+=== i(Z)V
+  const-string 'threads.json'
+  sget-object v1, La/m60;->a La/m60;
+  iget-object v2, v7, La/cv0;->a Landroid/app/Application;
+  invoke-virtual v1, v2, v0, La/m60;->d(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+  invoke-direct v8, v1, Ljava/io/File;-><init>(Ljava/lang/String;)V
+  invoke-virtual v8, Ljava/io/File;->exists()Z
+  invoke-static La/ie2;->b()La/gd2;
+  invoke-static v8, La/pd2;->a(La/e62;)La/od2;
+  invoke-direct v4, v7, v0, v8, La/bv0;-><init>(La/cv0; Ljava/lang/String; La/u52;)V
+  invoke-static/range v1 ... v6, La/gc2;->d(La/od2; La/e62; La/rd2; La/d82; I Ljava/lang/Object;)La/if2;
+
+=== k()V
+  invoke-direct v0, La/xu0;-><init>()V
+  invoke-virtual v0, La/xu0;->p()La/dr0;
+  invoke-virtual v0, La/dr0;->g()Ljava/lang/String;
+  invoke-interface v1, Ljava/lang/CharSequence;->length()I
+  invoke-virtual v0, La/dr0;->g()Ljava/lang/String;
+  const-string ','
+  invoke-static/range v4 ... v9, La/wb2;->c0(Ljava/lang/CharSequence; [Ljava/lang/String; Z I I Ljava/lang/Object;)Ljava/util/List;
+  invoke-static v0, v4, La/s42;->m(Ljava/lang/Iterable; I)I
+  invoke-direct v1, v4, Ljava/util/ArrayList;-><init>(I)V
+  invoke-interface v0, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+  invoke-interface v0, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v0, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  invoke-static v4, La/wb2;->q0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+  invoke-virtual v4, Ljava/lang/Object;->toString()Ljava/lang/String;
+  invoke-interface v1, v4, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
+  const-string 'null cannot be cast to non-null type kotlin.CharSequence'
+  invoke-direct v0, v1, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+  invoke-direct v0, Ljava/util/ArrayList;-><init>()V
+  invoke-interface v1, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+  invoke-interface v1, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v1, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  invoke-interface v5, Ljava/lang/CharSequence;->length()I
+  invoke-interface v0, v4, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
+  invoke-interface v0, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+  invoke-interface v0, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v0, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  sget-object v2, La/i70;->a La/i70;
+  invoke-direct v3, Ljava/lang/StringBuilder;-><init>()V
+  const-string '/data/adb/modules/'
+  invoke-virtual v3, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v3, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v3, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-virtual v2, v3, La/i70;->c(Ljava/lang/String;)Z
+  sget-object v2, La/i70;->a La/i70;
+  invoke-direct v3, Ljava/lang/StringBuilder;-><init>()V
+  invoke-virtual v3, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v3, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  const-string '/disable'
+  invoke-virtual v3, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v3, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  const-string ' '
+  invoke-virtual v2, v1, v3, La/i70;->l(Ljava/lang/String; Ljava/lang/String;)Z
+  sget-object v0, La/i70;->a La/i70;
+  const-string '/data/powercfg.sh'
+  invoke-virtual v0, v1, La/i70;->b(Ljava/lang/String;)V
+  sget-object v0, La/i70;->a La/i70;
+  const-string '/data/powercfg.json'
+  invoke-virtual v0, v1, La/i70;->b(Ljava/lang/String;)V
+  sget-object v0, La/i70;->a La/i70;
+  const-string '/data/powercfg-base.sh'
+  invoke-virtual v0, v1, La/i70;->b(Ljava/lang/String;)V
+
+########## La/lt0;
+  field a Landroid/content/Context;
+
+=== <init>(Landroid/content/Context;)V
+  const-string 'ctx'
+  invoke-static v2, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-direct v1, Ljava/lang/Object;-><init>()V
+  iput-object v2, v1, La/lt0;->a Landroid/content/Context;
+
+=== a(La/lt0;)La/u30;
+  invoke-virtual v0, La/lt0;->d()La/u30;
+
+=== b(La/lt0; I)Ljava/lang/String;
+  invoke-virtual v0, v1, La/lt0;->e(I)Ljava/lang/String;
+
+=== c()La/u30;
+  sget-object v0, La/qm0;->a La/pm0;
+  invoke-virtual v0, La/pm0;->a()Ljava/lang/String;
+  const-string 'waipio'
+  const-string 'lahaina'
+  const-string 'cliffs'
+  const-string 'mt6893'
+  const-string 'mt6895'
+  const-string 'mt6897'
+  const-string 'mt6899'
+  const-string 'mt6983'
+  const-string 'mt6985'
+  const-string 'zuma'
+  const-string 'kera'
+  invoke-static v0, v3, La/n42;->k([Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v0, La/o50;->a La/o50;
+  invoke-virtual v0, La/o50;->e0()Ljava/lang/String;
+  const-string 'FASLite'
+  invoke-static v0, v1, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  const-string 'never'
+  const-string 'always'
+  sget-object v0, Landroid/os/Build;->MANUFACTURER Ljava/lang/String;
+  invoke-virtual v0, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+  const-string '(this as java.lang.String).toLowerCase()'
+  invoke-static v0, v7, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'xiaomi'
+  invoke-static v0, v7, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  const-string 'poco'
+  invoke-static v0, v7, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  const-string 'null cannot be cast to non-null type java.lang.String'
+  invoke-direct v0, v1, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+  invoke-direct v0, v6, v2, La/fs0;-><init>(La/lt0; Ljava/lang/String;)V
+  invoke-direct v0, v6, v2, v3, La/ms0;-><init>(La/lt0; Ljava/lang/String; Ljava/lang/String;)V
+  invoke-direct/range v0 ... v5, La/et0;-><init>(La/lt0; Ljava/lang/String; Ljava/lang/String; Z Z)V
+  invoke-direct v1, v6, La/ht0;-><init>(La/lt0;)V
+  invoke-direct v1, v6, La/kt0;-><init>(La/lt0;)V
+  invoke-direct v8, v9, La/u30;-><init>([La/z72;)V
+
+=== d()La/u30;
+  invoke-direct v0, La/rl0;-><init>()V
+  invoke-virtual v0, La/rl0;->e()[Ljava/lang/String;
+  sget-object v1, La/qm0;->a La/pm0;
+  invoke-virtual v1, La/pm0;->b()Ljava/lang/String;
+  const-string 'mt6991'
+  invoke-static v1, v2, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  const-string 'sugov_ext'
+  const-string 'performance'
+  const-string 'conservative'
+  const-string 'uag'
+  const-string 'walt'
+  const-string 'sugov_ext'
+  const-string 'schedutil'
+  const-string 'performance'
+  const-string 'conservative'
+  invoke-direct v2, Ljava/util/ArrayList;-><init>()V
+  const-string 'availableGovernors'
+  invoke-static v0, v7, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v0, v6, La/n42;->k([Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-interface v2, v6, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
+  invoke-static v2, La/b52;->a0(Ljava/util/Collection;)Ljava/util/List;
+  const-string 'auto'
+  invoke-interface v0, v4, v1, Ljava/util/List;->add(I Ljava/lang/Object;)V
+  invoke-interface v0, v2, Ljava/util/Collection;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+  invoke-static v0, v2, Ljava/util/Arrays;->copyOf([Ljava/lang/Object; I)[Ljava/lang/Object;
+  invoke-direct v1, v0, La/u30;-><init>([Ljava/lang/Object;)V
+  const-string 'null cannot be cast to non-null type kotlin.Array<T>'
+  invoke-direct v0, v1, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+=== e(I)Ljava/lang/String;
+  iget-object v0, v1, La/lt0;->a Landroid/content/Context;
+  invoke-virtual v0, v2, Landroid/content/Context;->getString(I)Ljava/lang/String;
+  const-string 'ctx.getString(id)'
+  invoke-static v2, v0, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+
+########## La/tu0;
+
+=== <init>()V
+  invoke-direct v0, Ljava/lang/Object;-><init>()V
+
+=== <init>(La/u82;)V
+  invoke-direct v0, La/tu0;-><init>()V
+
+=== a()V
+  invoke-static v0, La/xu0;->l(Ljava/lang/String;)V
+  invoke-static v0, La/xu0;->k(La/dr0;)V
+
+=== b()Ljava/lang/String;
+  invoke-static La/xu0;->a()Ljava/lang/String;
+
+=== c()Ljava/lang/String;
+  invoke-static La/xu0;->b()Ljava/lang/String;
+
+=== d()Ljava/lang/String;
+  invoke-virtual v6, La/tu0;->q()La/ex0;
+  invoke-virtual v0, La/ex0;->a()Ljava/lang/String;
+  invoke-direct v0, La/xu0;-><init>()V
+  invoke-virtual v0, La/xu0;->p()La/dr0;
+  invoke-virtual v0, La/dr0;->k()Ljava/lang/String;
+  invoke-interface v0, Ljava/lang/CharSequence;->length()I
+  invoke-virtual v6, La/tu0;->q()La/ex0;
+  const-string '/'
+  invoke-static v0, v5, v2, v4, v1, La/tb2;->w(Ljava/lang/String; Ljava/lang/String; Z I Ljava/lang/Object;)Z
+  sget-object v1, La/h70;->a La/h70;
+  invoke-virtual v1, v0, La/h70;->c(Ljava/lang/String;)Ljava/lang/String;
+  sget-object v1, La/bn0;->a La/bn0;
+  invoke-virtual v1, v0, La/bn0;->a(Ljava/lang/String;)Ljava/lang/String;
+  invoke-virtual v3, v0, La/ex0;->c(Ljava/lang/String;)V
+  invoke-virtual v6, La/tu0;->q()La/ex0;
+  invoke-virtual v0, La/ex0;->e()La/ex0;
+  invoke-virtual v6, La/tu0;->q()La/ex0;
+  invoke-virtual v0, La/ex0;->a()Ljava/lang/String;
+  const-string ''
+
+=== e()Ljava/lang/String;
+  sget-object v0, La/cv0;->a La/av0;
+  invoke-virtual v0, La/av0;->a()Z
+  const-string 'SOURCE_OUTSIDE'
+  sget-object v0, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  sget-object v1, La/hz0;->a La/hz0;
+  invoke-virtual v1, La/hz0;->b0()Ljava/lang/String;
+  const-string 'UNKNOWN'
+  invoke-virtual v0, v1, v2, Lcom/omarea/Scene$c;->h(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  const-string 'SOURCE_SCENE_CUSTOM'
+  invoke-static v0, v1, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-direct v1, La/cv0;-><init>()V
+  invoke-virtual v1, La/cv0;->f()Z
+  const-string 'SOURCE_NONE'
+  invoke-static v0, La/y82;->b(Ljava/lang/Object;)V
+
+=== f()Ljava/lang/String;
+  invoke-virtual v7, La/tu0;->e()Ljava/lang/String;
+  const-string 'SOURCE_OUTSIDE'
+  invoke-static v0, v1, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-direct v1, La/xu0;-><init>()V
+  invoke-virtual v1, La/xu0;->p()La/dr0;
+  invoke-virtual v1, La/dr0;->h()Ljava/lang/String;
+  invoke-interface v3, Ljava/lang/CharSequence;->length()I
+  invoke-virtual v1, La/dr0;->a()Ljava/lang/String;
+  invoke-interface v2, Ljava/lang/CharSequence;->length()I
+  invoke-virtual v7, v0, La/tu0;->r(Ljava/lang/String;)Ljava/lang/String;
+
+=== g()Ljava/lang/String;
+  invoke-static La/xu0;->c()Ljava/lang/String;
+
+=== h(Ljava/lang/String;)Landroid/graphics/drawable/Drawable;
+  const-string 'mode'
+  invoke-static v2, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  sget-object v0, La/xu0;->a La/tu0;
+  invoke-virtual v0, La/tu0;->p()Ljava/lang/String;
+  invoke-static v2, v0, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v2, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-virtual v2, Lcom/omarea/Scene$c;->c()Landroid/app/Application;
+  invoke-virtual v2, v0, Landroid/app/Application;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+  sget-object v0, La/xu0;->a La/tu0;
+  invoke-virtual v0, La/tu0;->c()Ljava/lang/String;
+  invoke-static v2, v0, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v2, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-virtual v2, Lcom/omarea/Scene$c;->c()Landroid/app/Application;
+  sget-object v0, La/xu0;->a La/tu0;
+  invoke-virtual v0, La/tu0;->o()Ljava/lang/String;
+  invoke-static v2, v0, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v2, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-virtual v2, Lcom/omarea/Scene$c;->c()Landroid/app/Application;
+  sget-object v0, La/xu0;->a La/tu0;
+  invoke-virtual v0, La/tu0;->i()Ljava/lang/String;
+  invoke-static v2, v0, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v2, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-virtual v2, Lcom/omarea/Scene$c;->c()Landroid/app/Application;
+  sget-object v0, La/xu0;->a La/tu0;
+  invoke-virtual v0, La/tu0;->n()Ljava/lang/String;
+  invoke-static v2, v0, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v2, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-virtual v2, Lcom/omarea/Scene$c;->c()Landroid/app/Application;
+
+=== i()Ljava/lang/String;
+  invoke-static La/xu0;->d()Ljava/lang/String;
+
+=== j()Ljava/lang/String;
+  invoke-static La/xu0;->e()Ljava/lang/String;
+
+=== k(Ljava/lang/String;)Ljava/lang/String;
+  const-string 'mode'
+  invoke-static v2, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v1, La/tu0;->p()Ljava/lang/String;
+  invoke-static v2, v0, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v2, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-virtual v2, Lcom/omarea/Scene$c;->c()Landroid/app/Application;
+  invoke-virtual v2, v0, Landroid/app/Application;->getString(I)Ljava/lang/String;
+  const-string 'Scene.context.getString(R.string.powersave)'
+  invoke-static v2, v0, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v1, La/tu0;->o()Ljava/lang/String;
+  invoke-static v2, v0, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v2, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-virtual v2, Lcom/omarea/Scene$c;->c()Landroid/app/Application;
+  invoke-virtual v2, v0, Landroid/app/Application;->getString(I)Ljava/lang/String;
+  const-string 'Scene.context.getString(R.string.performance)'
+  invoke-virtual v1, La/tu0;->i()Ljava/lang/String;
+  invoke-static v2, v0, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v2, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-virtual v2, Lcom/omarea/Scene$c;->c()Landroid/app/Application;
+  invoke-virtual v2, v0, Landroid/app/Application;->getString(I)Ljava/lang/String;
+  const-string 'Scene.context.getString(R.string.fast)'
+  invoke-virtual v1, La/tu0;->c()Ljava/lang/String;
+  invoke-static v2, v0, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v2, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-virtual v2, Lcom/omarea/Scene$c;->c()Landroid/app/Application;
+  invoke-virtual v2, v0, Landroid/app/Application;->getString(I)Ljava/lang/String;
+  const-string 'Scene.context.getString(R.string.balance)'
+  invoke-virtual v1, La/tu0;->n()Ljava/lang/String;
+  invoke-static v2, v0, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v2, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-virtual v2, Lcom/omarea/Scene$c;->c()Landroid/app/Application;
+  invoke-virtual v2, v0, Landroid/app/Application;->getString(I)Ljava/lang/String;
+  const-string 'Scene.context.getString(R.string.pedestal)'
+  invoke-virtual v1, La/tu0;->j()Ljava/lang/String;
+  invoke-static v2, v0, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v2, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-virtual v2, Lcom/omarea/Scene$c;->c()Landroid/app/Application;
+  invoke-virtual v2, v0, Landroid/app/Application;->getString(I)Ljava/lang/String;
+  const-string 'Scene.context.getString(R.string.kepp_state)'
+  invoke-virtual v1, La/tu0;->b()Ljava/lang/String;
+  invoke-static v2, v0, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v2, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-virtual v2, Lcom/omarea/Scene$c;->c()Landroid/app/Application;
+  invoke-virtual v2, v0, Landroid/app/Application;->getString(I)Ljava/lang/String;
+  const-string 'Scene.context.getString(R.string.uperf_auto)'
+  const-string ''
+  invoke-static v2, v0, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v2, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-virtual v2, Lcom/omarea/Scene$c;->c()Landroid/app/Application;
+  invoke-virtual v2, v0, Landroid/app/Application;->getString(I)Ljava/lang/String;
+  const-string 'Scene.context.getString(R.string.global_default)'
+  sget-object v2, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-virtual v2, Lcom/omarea/Scene$c;->c()Landroid/app/Application;
+  invoke-virtual v2, v0, Landroid/app/Application;->getString(I)Ljava/lang/String;
+  const-string 'Scene.context.getString(R.string.unknown_mode)'
+
+=== l()Ljava/lang/String;
+  invoke-static La/xu0;->i()Ljava/util/ArrayList;
+  invoke-static v0, La/b52;->C(Ljava/util/List;)Ljava/lang/Object;
+  invoke-virtual v0, La/uu0;->c()Ljava/lang/String;
+
+=== m()Ljava/lang/String;
+  invoke-static La/xu0;->i()Ljava/util/ArrayList;
+  invoke-static v0, La/b52;->C(Ljava/util/List;)Ljava/lang/Object;
+  invoke-virtual v0, La/uu0;->a()Ljava/lang/String;
+
+=== n()Ljava/lang/String;
+  invoke-static La/xu0;->f()Ljava/lang/String;
+
+=== o()Ljava/lang/String;
+  invoke-static La/xu0;->g()Ljava/lang/String;
+
+=== p()Ljava/lang/String;
+  invoke-static La/xu0;->h()Ljava/lang/String;
+
+=== q()La/ex0;
+  invoke-static La/xu0;->j()La/ex0;
+
+=== r(Ljava/lang/String;)Ljava/lang/String;
+  sget-object v0, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-virtual v0, Lcom/omarea/Scene$c;->c()Landroid/app/Application;
+  invoke-virtual v5, Ljava/lang/String;->hashCode()I
+  const-string 'SOURCE_SCENE_ONLINE'
+  const-string 'SOURCE_NONE'
+  invoke-virtual v5, v1, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  const-string 'FAS_RS'
+  invoke-virtual v5, v1, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  const-string 'SOURCE_OUTSIDE'
+  invoke-virtual v5, v1, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  invoke-virtual v5, v3, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  const-string 'SOURCE_SCENE_CUSTOM'
+  invoke-virtual v5, v1, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  invoke-virtual v0, v2, Landroid/app/Application;->getString(I)Ljava/lang/String;
+  const-string 'Scene.context.getString(…ce_unknown\n            })'
+  invoke-static v0, v1, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v5, v3, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v5, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  sget-object v1, La/hz0;->a La/hz0;
+  invoke-virtual v1, La/hz0;->w()Ljava/lang/String;
+  sget-object v2, La/hz0;->a La/hz0;
+  invoke-virtual v2, La/hz0;->w()Ljava/lang/String;
+  invoke-virtual v5, v1, v2, Lcom/omarea/Scene$c;->h(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  invoke-virtual v5, Ljava/lang/String;->hashCode()I
+  const-string 'lp'
+  invoke-virtual v5, v1, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  sget-object v5, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-virtual v5, Lcom/omarea/Scene$c;->c()Landroid/app/Application;
+  invoke-virtual v5, v0, Landroid/app/Application;->getString(I)Ljava/lang/String;
+  const-string 'Scene.context.getString(R.string.schedule_fas)'
+  const-string 'ep'
+  invoke-virtual v5, v1, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  sget-object v5, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-virtual v5, Lcom/omarea/Scene$c;->c()Landroid/app/Application;
+  invoke-virtual v5, v0, Landroid/app/Application;->getString(I)Ljava/lang/String;
+  const-string 'Scene.context.getString(R.string.schedule_ep)'
+  const-string 'normal'
+  invoke-virtual v5, v1, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  sget-object v5, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-virtual v5, Lcom/omarea/Scene$c;->c()Landroid/app/Application;
+  invoke-virtual v5, v0, Landroid/app/Application;->getString(I)Ljava/lang/String;
+  const-string 'Scene.context.getString(R.string.schedule_hp)'
+  invoke-static v0, v5, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+
+########## La/ul0;
+  field a Z
+  field a La/uj0;
+  field a Landroid/content/Context;
+
+=== <clinit>()V
+
+=== <init>(Landroid/content/Context;)V
+  const-string 'context'
+  invoke-static v2, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-direct v1, Ljava/lang/Object;-><init>()V
+  iput-object v2, v1, La/ul0;->a Landroid/content/Context;
+  invoke-direct v0, v2, La/uj0;-><init>(Landroid/content/Context;)V
+  iput-object v0, v1, La/ul0;->a La/uj0;
+
+=== a()Ljava/lang/String;
+  sget-boolean v0, La/ul0;->a Z
+  const-string 'up.sh'
+  sget v0, Landroid/os/Build$VERSION;->SDK_INT I
+  invoke-virtual v4, La/ul0;->c()V
+  invoke-virtual v4, La/ul0;->d()Z
+  sget-object v0, La/m60;->a La/m60;
+  iget-object v2, v4, La/ul0;->a Landroid/content/Context;
+  const-string 'categories.json'
+  invoke-virtual v0, v3, v3, v2, La/m60;->k(Ljava/lang/String; Ljava/lang/String; Landroid/content/Context;)Ljava/lang/String;
+  invoke-direct v0, La/zr0;-><init>()V
+  iget-object v2, v4, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v0, v2, La/zr0;->l(Landroid/content/Context;)V
+  invoke-virtual v4, La/ul0;->b()Z
+  invoke-virtual v4, La/ul0;->e()Z
+  sput-boolean v0, La/ul0;->a Z
+  sget-object v0, La/m60;->a La/m60;
+  iget-object v2, v4, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v0, v2, v1, La/m60;->d(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+
+=== b()Z
+  const-string ''
+  const-string 'scene-daemon'
+  sget v4, Landroid/os/Build$VERSION;->SDK_INT I
+  invoke-direct v4, Ljava/lang/StringBuilder;-><init>()V
+  const-string 'binder-sdk'
+  invoke-virtual v4, v5, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  sget v5, Landroid/os/Build$VERSION;->SDK_INT I
+  invoke-virtual v4, v5, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+  const-string '.so'
+  invoke-virtual v4, v5, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v4, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  sget-object v5, La/z32;->a La/x32;
+  iget-object v5, v10, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v5, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
+  invoke-direct v6, Ljava/lang/StringBuilder;-><init>()V
+  const-string 'toolkit/'
+  invoke-virtual v6, v7, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  sget v7, Landroid/os/Build$VERSION;->SDK_INT I
+  const-string 'binder12.so'
+  const-string 'binder15.so'
+  const-string 'binder14.so'
+  const-string 'binder13.so'
+  invoke-virtual v6, v8, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v6, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-virtual v5, v6, Landroid/content/res/AssetManager;->open(Ljava/lang/String;)Ljava/io/InputStream;
+  const-string 'context.assets.open("too…o"\n                    })'
+  invoke-static v5, v6, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v5, La/c72;->c(Ljava/io/InputStream;)[B
+  invoke-static v5, La/z32;->a(Ljava/lang/Object;)Ljava/lang/Object;
+  sget-object v6, La/z32;->a La/x32;
+  invoke-static v5, La/a42;->a(Ljava/lang/Throwable;)Ljava/lang/Object;
+  invoke-static v5, La/z32;->a(Ljava/lang/Object;)Ljava/lang/Object;
+  invoke-static v5, La/z32;->c(Ljava/lang/Object;)Z
+  sget-object v7, La/m60;->a La/m60;
+  iget-object v8, v10, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v7, v8, v4, La/m60;->d(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+  invoke-direct v6, v7, Ljava/io/File;-><init>(Ljava/lang/String;)V
+  invoke-virtual v6, Ljava/io/File;->exists()Z
+  invoke-direct v7, La/ed0;-><init>()V
+  invoke-virtual v7, v6, La/ed0;->b(Ljava/io/File;)Ljava/lang/String;
+  invoke-direct v7, La/ed0;-><init>()V
+  invoke-virtual v7, v5, La/ed0;->c([B)Ljava/lang/String;
+  invoke-static v6, v7, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v6, La/m60;->a La/m60;
+  iget-object v7, v10, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v6, v5, v4, v7, La/m60;->l([B Ljava/lang/String; Landroid/content/Context;)Z
+  sget-object v4, La/m60;->a La/m60;
+  iget-object v6, v10, La/ul0;->a Landroid/content/Context;
+  const-string 'binder.so'
+  invoke-virtual v4, v6, v5, v7, La/m60;->o(Landroid/content/Context; [B Ljava/lang/String;)Ljava/lang/String;
+  sget-object v4, La/m60;->a La/m60;
+  iget-object v5, v10, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v4, v5, v1, La/m60;->d(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+  sget-object v5, La/r60;->a La/r60;
+  iget-object v6, v10, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v5, v6, v7, La/r60;->a(Landroid/content/Context; I)[B
+  invoke-direct v6, v4, Ljava/io/File;-><init>(Ljava/lang/String;)V
+  invoke-virtual v6, Ljava/io/File;->exists()Z
+  sget-object v8, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  sget-object v9, La/hz0;->a La/hz0;
+  invoke-virtual v9, La/hz0;->B()Ljava/lang/String;
+  invoke-virtual v8, v9, v0, Lcom/omarea/Scene$c;->h(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  sget-object v9, La/e30;->a La/d30;
+  invoke-virtual v9, La/d30;->a()La/r50;
+  invoke-virtual v9, La/r50;->c()Ljava/lang/String;
+  invoke-static v8, v9, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v8, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  sget-object v9, La/hz0;->a La/hz0;
+  invoke-virtual v9, La/hz0;->y()Ljava/lang/String;
+  invoke-virtual v8, v9, v0, Lcom/omarea/Scene$c;->h(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  invoke-interface v0, Ljava/lang/CharSequence;->length()I
+  sget-object v8, La/e30;->a La/d30;
+  invoke-virtual v8, La/d30;->a()La/r50;
+  invoke-virtual v8, La/r50;->a()Ljava/lang/String;
+  invoke-virtual v0, v8, Ljava/lang/String;->compareTo(Ljava/lang/String;)I
+  invoke-direct v0, La/ed0;-><init>()V
+  invoke-virtual v0, v6, La/ed0;->b(Ljava/io/File;)Ljava/lang/String;
+  invoke-virtual v0, v5, La/ed0;->c([B)Ljava/lang/String;
+  invoke-static v6, v0, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v0, La/m60;->a La/m60;
+  const-string 'scene-daemon-bak'
+  iget-object v8, v10, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v0, v5, v6, v8, La/m60;->l([B Ljava/lang/String; Landroid/content/Context;)Z
+  sget-object v0, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  sget-object v6, La/hz0;->a La/hz0;
+  invoke-virtual v6, La/hz0;->B()Ljava/lang/String;
+  sget-object v8, La/e30;->a La/d30;
+  invoke-virtual v8, La/d30;->a()La/r50;
+  invoke-virtual v8, La/r50;->c()Ljava/lang/String;
+  invoke-virtual v0, v6, v8, Lcom/omarea/Scene$c;->m(Ljava/lang/String; Ljava/lang/String;)V
+  sget-object v0, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  sget-object v6, La/hz0;->a La/hz0;
+  invoke-virtual v6, La/hz0;->y()Ljava/lang/String;
+  sget-object v8, La/e30;->a La/d30;
+  invoke-virtual v8, La/d30;->a()La/r50;
+  invoke-virtual v8, La/r50;->a()Ljava/lang/String;
+  invoke-virtual v0, v6, v8, Lcom/omarea/Scene$c;->m(Ljava/lang/String; Ljava/lang/String;)V
+  sget-object v0, La/m60;->a La/m60;
+  iget-object v6, v10, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v0, v5, v1, v6, La/m60;->l([B Ljava/lang/String; Landroid/content/Context;)Z
+  sget-object v0, La/r60;->a La/r60;
+  iget-object v1, v10, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v0, v1, v5, La/r60;->a(Landroid/content/Context; I)[B
+  sget-object v1, La/m60;->a La/m60;
+  const-string 'bpf_arm64_bpfel.o'
+  iget-object v6, v10, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v1, v0, v5, v6, La/m60;->l([B Ljava/lang/String; Landroid/content/Context;)Z
+  sget-object v0, La/r60;->a La/r60;
+  iget-object v1, v10, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v0, v1, v5, La/r60;->a(Landroid/content/Context; I)[B
+  sget-object v1, La/m60;->a La/m60;
+  const-string 'kprobe_sys_execve.o'
+  iget-object v6, v10, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v1, v0, v5, v6, La/m60;->l([B Ljava/lang/String; Landroid/content/Context;)Z
+  invoke-virtual v10, v4, La/ul0;->f(Ljava/lang/String;)V
+
+=== c()V
+  sget-object v0, La/r60;->a La/r60;
+  iget-object v1, v6, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v0, v1, v2, La/r60;->a(Landroid/content/Context; I)[B
+  sget-object v1, La/m60;->a La/m60;
+  iget-object v2, v6, La/ul0;->a Landroid/content/Context;
+  const-string 'daemon'
+  invoke-virtual v1, v2, v0, v3, La/m60;->o(Landroid/content/Context; [B Ljava/lang/String;)Ljava/lang/String;
+  sget-object v0, La/r60;->a La/r60;
+  iget-object v1, v6, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v0, v1, v2, La/r60;->b(Landroid/content/Context; I)Ljava/lang/String;
+  sget-object v1, La/m60;->a La/m60;
+  iget-object v2, v6, La/ul0;->a Landroid/content/Context;
+  sget-object v3, La/ua2;->a Ljava/nio/charset/Charset;
+  const-string 'null cannot be cast to non-null type java.lang.String'
+  invoke-virtual v0, v3, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+  const-string '(this as java.lang.String).getBytes(charset)'
+  invoke-static v0, v3, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'up.sh'
+  invoke-virtual v1, v2, v0, v5, La/m60;->o(Landroid/content/Context; [B Ljava/lang/String;)Ljava/lang/String;
+  sget-object v0, La/m60;->a La/m60;
+  iget-object v1, v6, La/ul0;->a Landroid/content/Context;
+  const-string 'toolkit/busybox'
+  invoke-virtual v0, v1, v5, v2, La/m60;->n(Landroid/content/Context; Ljava/lang/String; Z)Ljava/lang/String;
+  sget-object v0, La/r60;->a La/r60;
+  iget-object v1, v6, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v0, v1, v2, La/r60;->b(Landroid/content/Context; I)Ljava/lang/String;
+  sget-object v1, La/m60;->a La/m60;
+  iget-object v2, v6, La/ul0;->a Landroid/content/Context;
+  sget-object v5, La/ua2;->a Ljava/nio/charset/Charset;
+  invoke-virtual v0, v5, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+  invoke-static v0, v3, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'rish.sh'
+  invoke-virtual v1, v2, v0, v3, La/m60;->o(Landroid/content/Context; [B Ljava/lang/String;)Ljava/lang/String;
+  sget-object v0, La/r60;->a La/r60;
+  iget-object v1, v6, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v0, v1, v2, La/r60;->a(Landroid/content/Context; I)[B
+  sget-object v1, La/m60;->a La/m60;
+  iget-object v2, v6, La/ul0;->a Landroid/content/Context;
+  const-string 'rish_shizuku.dex'
+  invoke-virtual v1, v2, v0, v3, La/m60;->o(Landroid/content/Context; [B Ljava/lang/String;)Ljava/lang/String;
+  invoke-direct v0, v4, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+  invoke-direct v0, v4, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+=== d()Z
+  const-string 'rish_shizuku.dex'
+  const-string 'rish.sh'
+  sget-object v2, La/r60;->a La/r60;
+  iget-object v3, v5, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v2, v3, v4, La/r60;->b(Landroid/content/Context; I)Ljava/lang/String;
+  sget-object v3, La/m60;->a La/m60;
+  sget-object v4, La/ua2;->a Ljava/nio/charset/Charset;
+  invoke-virtual v2, v4, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+  const-string '(this as java.lang.String).getBytes(charset)'
+  invoke-static v2, v4, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  iget-object v4, v5, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v3, v2, v1, v4, La/m60;->l([B Ljava/lang/String; Landroid/content/Context;)Z
+  sget-object v2, La/m60;->a La/m60;
+  iget-object v3, v5, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v2, v3, v1, La/m60;->d(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+  invoke-virtual v5, v1, La/ul0;->f(Ljava/lang/String;)V
+  sget-object v1, La/r60;->a La/r60;
+  iget-object v2, v5, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v1, v2, v3, La/r60;->a(Landroid/content/Context; I)[B
+  sget-object v2, La/m60;->a La/m60;
+  iget-object v3, v5, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v2, v1, v0, v3, La/m60;->l([B Ljava/lang/String; Landroid/content/Context;)Z
+  sget-object v1, La/m60;->a La/m60;
+  iget-object v2, v5, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v1, v2, v0, La/m60;->d(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+  invoke-virtual v5, v0, La/ul0;->f(Ljava/lang/String;)V
+  const-string 'null cannot be cast to non-null type java.lang.String'
+  invoke-direct v0, v1, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+=== e()Z
+  const-string 'up.sh'
+  sget-object v1, La/r60;->a La/r60;
+  iget-object v2, v4, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v1, v2, v3, La/r60;->b(Landroid/content/Context; I)Ljava/lang/String;
+  sget-object v2, La/m60;->a La/m60;
+  sget-object v3, La/ua2;->a Ljava/nio/charset/Charset;
+  invoke-virtual v1, v3, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+  const-string '(this as java.lang.String).getBytes(charset)'
+  invoke-static v1, v3, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  iget-object v3, v4, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v2, v1, v0, v3, La/m60;->l([B Ljava/lang/String; Landroid/content/Context;)Z
+  sget-object v1, La/m60;->a La/m60;
+  iget-object v2, v4, La/ul0;->a Landroid/content/Context;
+  invoke-virtual v1, v2, v0, La/m60;->d(Landroid/content/Context; Ljava/lang/String;)Ljava/lang/String;
+  invoke-virtual v4, v0, La/ul0;->f(Ljava/lang/String;)V
+  const-string 'null cannot be cast to non-null type java.lang.String'
+  invoke-direct v0, v1, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+=== f(Ljava/lang/String;)V
+  iget-object v0, v1, La/ul0;->a La/uj0;
+  invoke-virtual v0, v2, La/uj0;->a(Ljava/lang/String;)V
+
+########## La/ko0;
+  field a Z
+  field a Landroid/content/Context;
+  field a Ljava/lang/String;
+  field c I
+  field d I
+
+=== <clinit>()V
+
+=== <init>(Landroid/content/Context;)V
+  const-string 'context'
+  invoke-static v3, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-direct v2, v0, v1, v0, La/b60;-><init>(Ljava/net/Proxy; I La/u82;)V
+  iput-object v3, v2, La/ko0;->a Landroid/content/Context;
+  iput v3, v2, La/ko0;->c I
+  iput v3, v2, La/ko0;->d I
+  const-string 'http://download.omarea.com/toolkit/'
+  iput-object v3, v2, La/ko0;->a Ljava/lang/String;
+
+=== w(La/ko0; Ljava/lang/String; Ljava/lang/String;)V
+  invoke-virtual v0, v1, v2, La/ko0;->C(Ljava/lang/String; Ljava/lang/String;)V
+
+=== x(La/ko0;)Ljava/lang/String;
+  invoke-virtual v0, La/ko0;->D()Ljava/lang/String;
+
+=== y(La/ko0;)Ljava/lang/String;
+  invoke-virtual v0, La/ko0;->F()Ljava/lang/String;
+
+=== z(La/ko0;)Ljava/lang/String;
+  invoke-virtual v0, La/ko0;->G()Ljava/lang/String;
+
+=== A(Ljava/lang/String;)La/dr0;
+  const-string 'files'
+  const-string 'type'
+  invoke-static v10, v1, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-direct v1, La/dr0;-><init>()V
+  invoke-direct v2, Ljava/util/LinkedHashMap;-><init>()V
+  iget-object v3, v9, La/ko0;->a Landroid/content/Context;
+  invoke-virtual v3, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+  iget-object v4, v9, La/ko0;->a Landroid/content/Context;
+  invoke-virtual v4, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+  invoke-virtual v3, v4, v5, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String; I)Landroid/content/pm/PackageInfo;
+  sget-object v4, La/o50;->a La/o50;
+  invoke-virtual v4, La/o50;->m0()Ljava/lang/String;
+  invoke-direct v6, Ljava/lang/StringBuilder;-><init>()V
+  sget-object v7, La/qo0;->a La/lo0;
+  invoke-virtual v7, La/lo0;->a()Ljava/lang/String;
+  invoke-virtual v6, v7, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  const-string '/cloud-scheduler2'
+  invoke-virtual v6, v7, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v6, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-direct v8, v9, v10, v4, v3, La/go0;-><init>(La/ko0; Ljava/lang/String; Ljava/lang/String; Landroid/content/pm/PackageInfo;)V
+  invoke-direct v7, v8, La/t30;-><init>(La/z72;)V
+  invoke-virtual v9, v6, v7, La/b60;->m(Ljava/lang/String; La/o30;)Ljava/lang/String;
+  invoke-virtual v9, v10, La/b60;->l(Ljava/lang/String;)Ljava/lang/String;
+  invoke-direct v3, v10, La/o30;-><init>(Ljava/lang/String;)V
+  invoke-virtual v1, v6, v7, La/dr0;->r(J)V
+  invoke-virtual v3, v0, La/o30;->j(Ljava/lang/String;)Z
+  invoke-virtual v3, v0, La/o30;->b(Ljava/lang/String;)Ljava/lang/Object;
+  sget-object v4, La/o30;->a Ljava/lang/Object;
+  invoke-static v10, v4, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-virtual v3, v0, La/o30;->g(Ljava/lang/String;)La/o30;
+  invoke-direct v0, La/ck0;-><init>()V
+  invoke-virtual v10, La/o30;->k()Ljava/util/Iterator;
+  const-string 'files.keys()'
+  invoke-static v3, v4, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-interface v3, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v3, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  invoke-virtual v10, v4, La/o30;->i(Ljava/lang/String;)Ljava/lang/String;
+  const-string 'files.getString(key)'
+  invoke-static v6, v7, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, v6, La/ck0;->a(Ljava/lang/String;)Ljava/lang/String;
+  const-string 'key'
+  invoke-static v4, v7, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-interface v2, v4, v6, Ljava/util/Map;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;
+  const-string 'manifest.json'
+  const-string 'powercfg.sh'
+  invoke-virtual v2, v0, Ljava/util/LinkedHashMap;->containsKey(Ljava/lang/Object;)Z
+  invoke-virtual v2, v10, Ljava/util/LinkedHashMap;->containsKey(Ljava/lang/Object;)Z
+  invoke-direct v0, La/cv0;-><init>()V
+  invoke-virtual v0, La/cv0;->e()V
+  invoke-interface v2, Ljava/util/Map;->entrySet()Ljava/util/Set;
+  invoke-interface v0, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+  invoke-interface v0, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v0, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  invoke-interface v2, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+  invoke-static v3, v10, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-interface v2, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+  invoke-direct v3, v4, La/o30;-><init>(Ljava/lang/String;)V
+  invoke-virtual v1, v3, La/dr0;->q(La/o30;)V
+  sget-object v3, La/xu0;->a La/tu0;
+  invoke-virtual v3, La/tu0;->a()V
+  sget-object v3, La/o50;->a La/o50;
+  const-string 'version-update'
+  invoke-virtual v3, v4, La/o50;->R0(Ljava/lang/String;)Ljava/lang/String;
+  sget-object v3, La/m60;->a La/m60;
+  invoke-interface v2, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+  sget-object v6, La/ua2;->a Ljava/nio/charset/Charset;
+  invoke-virtual v4, v6, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+  const-string '(this as java.lang.String).getBytes(charset)'
+  invoke-static v4, v6, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-interface v2, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+  iget-object v7, v9, La/ko0;->a Landroid/content/Context;
+  invoke-virtual v3, v4, v6, v7, La/m60;->l([B Ljava/lang/String; Landroid/content/Context;)Z
+  sget-object v3, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-direct v4, Ljava/lang/StringBuilder;-><init>()V
+  const-string 'Unable to save the profile: '
+  invoke-virtual v4, v6, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-interface v2, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+  invoke-virtual v4, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v4, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-static v3, v2, v5, v4, v6, Lcom/omarea/Scene$c;->p(Lcom/omarea/Scene$c; Ljava/lang/String; I I Ljava/lang/Object;)V
+  const-string 'null cannot be cast to non-null type java.lang.String'
+  invoke-direct v10, v0, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+=== B(Ljava/lang/String;)J
+  const-string 'type'
+  invoke-static v8, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  iget-object v0, v7, La/ko0;->a Landroid/content/Context;
+  invoke-virtual v0, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+  iget-object v1, v7, La/ko0;->a Landroid/content/Context;
+  invoke-virtual v1, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+  invoke-virtual v0, v1, v2, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String; I)Landroid/content/pm/PackageInfo;
+  sget-object v1, La/o50;->a La/o50;
+  invoke-virtual v1, La/o50;->m0()Ljava/lang/String;
+  invoke-direct v3, Ljava/lang/StringBuilder;-><init>()V
+  sget-object v4, La/qo0;->a La/lo0;
+  invoke-virtual v4, La/lo0;->a()Ljava/lang/String;
+  invoke-virtual v3, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  const-string '/cloud-scheduler-v2'
+  invoke-virtual v3, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v3, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-direct v5, v7, v8, v1, v0, La/io0;-><init>(La/ko0; Ljava/lang/String; Ljava/lang/String; Landroid/content/pm/PackageInfo;)V
+  invoke-direct v4, v5, La/t30;-><init>(La/z72;)V
+  invoke-virtual v7, v3, v4, La/b60;->m(Ljava/lang/String; La/o30;)Ljava/lang/String;
+  invoke-virtual v7, v8, La/b60;->l(Ljava/lang/String;)Ljava/lang/String;
+  invoke-direct v0, v8, La/o30;-><init>(Ljava/lang/String;)V
+  invoke-direct v8, La/dr0;-><init>()V
+  invoke-virtual v8, v0, La/dr0;->q(La/o30;)V
+  invoke-virtual v8, La/dr0;->d()Ljava/lang/String;
+  invoke-interface v0, Ljava/lang/CharSequence;->length()I
+  invoke-static La/ie2;->b()La/gd2;
+  invoke-static v0, La/pd2;->a(La/e62;)La/od2;
+  invoke-direct v4, v7, v8, v0, La/ho0;-><init>(La/ko0; La/dr0; La/u52;)V
+  invoke-static/range v1 ... v6, La/gc2;->d(La/od2; La/e62; La/rd2; La/d82; I Ljava/lang/Object;)La/if2;
+  invoke-virtual v8, La/dr0;->p()J
+
+=== C(Ljava/lang/String; Ljava/lang/String;)V
+  invoke-interface v5, Ljava/lang/CharSequence;->length()I
+  invoke-direct v0, Ljava/lang/StringBuilder;-><init>()V
+  iget-object v1, v3, La/ko0;->a Ljava/lang/String;
+  invoke-virtual v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  const-string 'UTF-8'
+  invoke-static v4, v1, Ljava/net/URLEncoder;->encode(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  invoke-virtual v0, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-virtual v3, v4, La/b60;->g(Ljava/lang/String;)[B
+  sget-object v0, La/m60;->a La/m60;
+  const-string 'scene-daemon-bak'
+  iget-object v2, v3, La/ko0;->a Landroid/content/Context;
+  invoke-virtual v0, v4, v1, v2, La/m60;->l([B Ljava/lang/String; Landroid/content/Context;)Z
+  sget-object v0, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  sget-object v1, La/hz0;->a La/hz0;
+  invoke-virtual v1, La/hz0;->B()Ljava/lang/String;
+  sget-object v2, La/e30;->a La/d30;
+  invoke-virtual v2, La/d30;->a()La/r50;
+  invoke-virtual v2, La/r50;->c()Ljava/lang/String;
+  invoke-virtual v0, v1, v2, Lcom/omarea/Scene$c;->m(Ljava/lang/String; Ljava/lang/String;)V
+  sget-object v0, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  sget-object v1, La/hz0;->a La/hz0;
+  invoke-virtual v1, La/hz0;->y()Ljava/lang/String;
+  invoke-virtual v0, v1, v5, Lcom/omarea/Scene$c;->m(Ljava/lang/String; Ljava/lang/String;)V
+  sget-object v5, La/m60;->a La/m60;
+  const-string 'scene-daemon'
+  iget-object v1, v3, La/ko0;->a Landroid/content/Context;
+  invoke-virtual v5, v4, v0, v1, La/m60;->l([B Ljava/lang/String; Landroid/content/Context;)Z
+  sget-object v4, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  sget-object v5, La/hz0;->a La/hz0;
+  invoke-virtual v5, La/hz0;->B()Ljava/lang/String;
+  invoke-virtual v4, v5, v0, Lcom/omarea/Scene$c;->m(Ljava/lang/String; Ljava/lang/String;)V
+  sget-object v4, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  sget-object v5, La/hz0;->a La/hz0;
+  invoke-virtual v5, La/hz0;->y()Ljava/lang/String;
+  invoke-virtual v4, v5, v0, Lcom/omarea/Scene$c;->m(Ljava/lang/String; Ljava/lang/String;)V
+
+=== D()Ljava/lang/String;
+  const-string 'scene9/9.0'
+
+=== E()Ljava/util/Locale;
+  sget v0, Landroid/os/Build$VERSION;->SDK_INT I
+  const-string 'Scene.context.resources'
+  sget-object v0, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-virtual v0, Lcom/omarea/Scene$c;->c()Landroid/app/Application;
+  invoke-virtual v0, Landroid/app/Application;->getResources()Landroid/content/res/Resources;
+  invoke-static v0, v1, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
+  const-string 'Scene.context.resources.configuration'
+  invoke-static v0, v1, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, Landroid/content/res/Configuration;->getLocales()Landroid/os/LocaleList;
+  invoke-virtual v0, v1, Landroid/os/LocaleList;->get(I)Ljava/util/Locale;
+  sget-object v0, Lcom/omarea/Scene;->a Lcom/omarea/Scene$c;
+  invoke-virtual v0, Lcom/omarea/Scene$c;->c()Landroid/app/Application;
+  invoke-virtual v0, Landroid/app/Application;->getResources()Landroid/content/res/Resources;
+  invoke-static v0, v1, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
+  iget-object v0, v0, Landroid/content/res/Configuration;->locale Ljava/util/Locale;
+
+=== F()Ljava/lang/String;
+  sget-object v0, La/qm0;->a La/pm0;
+  invoke-virtual v0, La/pm0;->b()Ljava/lang/String;
+  invoke-virtual v0, La/pm0;->a()Ljava/lang/String;
+  sget-object v2, Ljava/util/Locale;->ENGLISH Ljava/util/Locale;
+  const-string 'Locale.ENGLISH'
+  invoke-static v2, v3, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, v2, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
+  const-string '(this as java.lang.String).toLowerCase(locale)'
+  invoke-static v0, v2, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'waipio'
+  const-string 'waipiop'
+  const-string 'cape'
+  const-string 'capep'
+  const-string 'ukee'
+  invoke-static v2, v0, La/n42;->k([Ljava/lang/Object; Ljava/lang/Object;)Z
+  const-string 'null cannot be cast to non-null type java.lang.String'
+  invoke-direct v0, v1, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+=== G()Ljava/lang/String;
+  invoke-direct v0, La/rl0;-><init>()V
+  const-string ''
+  invoke-virtual v0, v1, La/rl0;->v(Ljava/lang/String;)Ljava/lang/String;
+  invoke-virtual v0, La/rl0;->B()Z
+  invoke-virtual v0, La/rl0;->a()Z
+  const-string 'dimensity-'
+  invoke-direct v0, Ljava/lang/StringBuilder;-><init>()V
+  invoke-virtual v0, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  const-string '-ppm'
+  invoke-direct v0, Ljava/lang/StringBuilder;-><init>()V
+  invoke-direct v0, La/rl0;-><init>()V
+  invoke-virtual v0, La/rl0;->A()Z
+  invoke-direct v0, Ljava/lang/StringBuilder;-><init>()V
+  const-string 'snapdragon-'
+  invoke-direct v0, Ljava/lang/StringBuilder;-><init>()V
+  const-string 'unknown-'
+  invoke-virtual v0, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+=== H()Ljava/lang/String;
+  iget-object v0, v3, La/ko0;->a Landroid/content/Context;
+  invoke-virtual v0, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+  iget-object v1, v3, La/ko0;->a Landroid/content/Context;
+  invoke-virtual v1, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+  invoke-virtual v0, v1, v2, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String; I)Landroid/content/pm/PackageInfo;
+  invoke-direct v2, v3, v0, La/jo0;-><init>(La/ko0; Landroid/content/pm/PackageInfo;)V
+  invoke-direct v1, v2, La/t30;-><init>(La/z72;)V
+  invoke-direct v0, Ljava/lang/StringBuilder;-><init>()V
+  sget-object v2, La/qo0;->a La/lo0;
+  invoke-virtual v2, La/lo0;->a()Ljava/lang/String;
+  invoke-virtual v0, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  const-string '/cloud-scheduler-threads'
+  invoke-virtual v0, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-virtual v3, v0, v1, La/b60;->m(Ljava/lang/String; La/o30;)Ljava/lang/String;
+  invoke-direct v1, v0, La/l30;-><init>(Ljava/lang/String;)V
+
+=== I()V
+  sget-boolean v0, La/ko0;->a Z
+  invoke-direct v0, La/rl0;-><init>()V
+  sget-object v1, La/qm0;->a La/pm0;
+  invoke-virtual v1, La/pm0;->a()Ljava/lang/String;
+  sget-object v2, La/qm0;->a La/pm0;
+  invoke-virtual v2, La/pm0;->b()Ljava/lang/String;
+  invoke-interface v1, Ljava/lang/CharSequence;->length()I
+  invoke-interface v2, Ljava/lang/CharSequence;->length()I
+  invoke-direct v3, La/o30;-><init>()V
+  const-string 'machine'
+  invoke-virtual v3, v6, v1, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  const-string 'platform'
+  invoke-virtual v3, v1, v2, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v1, Landroid/os/Build;->MANUFACTURER Ljava/lang/String;
+  const-string 'manufacturer'
+  invoke-virtual v3, v2, v1, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-virtual v14, La/ko0;->E()Ljava/util/Locale;
+  invoke-virtual v1, Ljava/util/Locale;->getLanguage()Ljava/lang/String;
+  const-string 'locale'
+  invoke-virtual v3, v2, v1, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-virtual v0, La/rl0;->f()Ljava/util/ArrayList;
+  const-string 'governor'
+  const-string 'governors'
+  const-string 'frequencies'
+  invoke-interface v1, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+  invoke-interface v1, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v1, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  invoke-direct v10, La/o30;-><init>()V
+  invoke-virtual v0, v4, La/rl0;->s(I)Ljava/lang/String;
+  invoke-virtual v10, v2, v11, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-virtual v0, La/rl0;->e()[Ljava/lang/String;
+  invoke-direct v11, v12, La/l30;-><init>(Ljava/lang/Object;)V
+  invoke-virtual v10, v6, v11, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-direct v11, v8, La/l30;-><init>(Ljava/lang/Object;)V
+  const-string 'related_cpus'
+  invoke-virtual v10, v8, v11, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-virtual v0, v4, La/rl0;->d(I)[Ljava/lang/String;
+  invoke-direct v8, v11, La/l30;-><init>(Ljava/lang/Object;)V
+  invoke-virtual v10, v7, v8, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-direct v8, La/o30;-><init>()V
+  invoke-virtual v0, v4, La/rl0;->r(I)Ljava/util/HashMap;
+  const-string 'cpuUtils.getGovernorParamsByCore(index)'
+  invoke-static v11, v12, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-interface v11, Ljava/util/Map;->entrySet()Ljava/util/Set;
+  invoke-interface v11, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+  invoke-interface v11, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v11, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  invoke-interface v12, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+  invoke-interface v12, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+  invoke-virtual v8, v13, v12, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v11, La/f42;->a La/f42;
+  const-string 'governor_params'
+  invoke-virtual v10, v11, v8, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-direct v8, Ljava/lang/StringBuilder;-><init>()V
+  const-string 'cluster'
+  invoke-virtual v8, v11, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v8, v4, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+  invoke-virtual v8, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-virtual v3, v4, v10, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-static La/r42;->l()V
+  invoke-direct v0, La/yl0;-><init>()V
+  invoke-virtual v0, La/yl0;->k()Z
+  invoke-direct v1, La/o30;-><init>()V
+  invoke-virtual v0, La/yl0;->d()[Ljava/lang/String;
+  invoke-direct v4, v8, La/l30;-><init>(Ljava/lang/Object;)V
+  invoke-virtual v1, v7, v4, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-virtual v0, La/yl0;->f()[Ljava/lang/String;
+  invoke-direct v4, v7, La/l30;-><init>(Ljava/lang/Object;)V
+  invoke-virtual v1, v6, v4, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-virtual v0, La/yl0;->e()Ljava/lang/String;
+  invoke-virtual v1, v2, v4, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-virtual v0, La/yl0;->c()[Ljava/lang/String;
+  invoke-direct v2, v0, La/l30;-><init>(Ljava/lang/Object;)V
+  const-string 'freq_table_mhz'
+  invoke-virtual v1, v0, v2, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  const-string 'adreno-gpu'
+  invoke-virtual v3, v0, v1, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v0, La/i70;->a La/i70;
+  const-string '/proc/gpufreq/gpufreq_opp_dump'
+  invoke-virtual v0, v1, La/i70;->d(Ljava/lang/String;)Z
+  sget-object v0, La/i70;->a La/i70;
+  invoke-virtual v0, v1, La/i70;->i(Ljava/lang/String;)Ljava/lang/String;
+  const-string 'mali-gpu'
+  invoke-virtual v3, v1, v0, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v0, La/i70;->a La/i70;
+  const-string '/proc/gpufreqv2/stack_signed_opp_table'
+  invoke-virtual v0, v1, La/i70;->d(Ljava/lang/String;)Z
+  sget-object v0, La/i70;->a La/i70;
+  invoke-virtual v0, v1, La/i70;->i(Ljava/lang/String;)Ljava/lang/String;
+  const-string 'mali-gpu-v2'
+  sget-object v0, La/h70;->a La/h70;
+  const-string '/proc/cpuinfo'
+  invoke-virtual v0, v1, La/h70;->c(Ljava/lang/String;)Ljava/lang/String;
+  const-string 'cpuInfo'
+  invoke-virtual v3, v1, v0, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-direct v0, Ljava/lang/StringBuilder;-><init>()V
+  sget-object v1, La/qo0;->a La/lo0;
+  invoke-virtual v1, La/lo0;->a()Ljava/lang/String;
+  invoke-virtual v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  const-string '/hardware-properties'
+  invoke-virtual v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-virtual v14, v0, v3, La/b60;->m(Ljava/lang/String; La/o30;)Ljava/lang/String;
+  invoke-static v0, La/wb2;->q0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+  invoke-virtual v0, Ljava/lang/Object;->toString()Ljava/lang/String;
+  sput-boolean v5, La/ko0;->a Z
+  const-string 'null cannot be cast to non-null type kotlin.CharSequence'
+  invoke-direct v0, v1, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+=== i()I
+  iget v0, v1, La/ko0;->c I
+
+=== j()I
+  iget v0, v1, La/ko0;->d I
+
+########## La/o50;
+  field a J
+  field a La/f60;
+  field a La/o50;
+  field a La/p50;
+  field a La/v50;
+  field a La/w30;
+  field a Landroid/os/Looper;
+  field a Ljava/lang/Object;
+  field a Ljava/lang/String;
+  field a Ljava/util/ArrayList;
+  field a Ljava/util/concurrent/ConcurrentHashMap;
+  field a Z
+  field b Ljava/lang/String;
+  field b Z
+  field c I
+  field c Ljava/lang/String;
+  field c Z
+  field d I
+  field d Ljava/lang/String;
+  field d Z
+  field e I
+  field e Ljava/lang/String;
+  field e Z
+  field f I
+  field f Ljava/lang/String;
+  field g Ljava/lang/String;
+
+=== <clinit>()V
+  invoke-direct v0, La/o50;-><init>()V
+  sput-object v0, La/o50;->a La/o50;
+  sget-object v0, La/w30;->a La/w30;
+  sput-object v0, La/o50;->a La/w30;
+  const-string ''
+  sput-object v0, La/o50;->a Ljava/lang/String;
+  const-string '8765'
+  sput-object v1, La/o50;->b Ljava/lang/String;
+  const-string '0.0.0'
+  sput-object v1, La/o50;->c Ljava/lang/String;
+  sput v1, La/o50;->c I
+  sput-object v0, La/o50;->d Ljava/lang/String;
+  const-string 'omarea.com'
+  sput-object v1, La/o50;->e Ljava/lang/String;
+  sget-object v2, La/ua2;->a Ljava/nio/charset/Charset;
+  invoke-virtual v1, v2, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+  const-string '(this as java.lang.String).getBytes(charset)'
+  invoke-static v1, v2, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-direct v1, Ljava/lang/Object;-><init>()V
+  sput-object v1, La/o50;->a Ljava/lang/Object;
+  sget-object v1, La/r40;->a La/r40;
+  invoke-static v1, La/t32;->a(La/o72;)La/s32;
+  invoke-direct v1, La/f60;-><init>()V
+  sput-object v1, La/o50;->a La/f60;
+  sput-boolean v1, La/o50;->b Z
+  const-string 'basic'
+  sput-object v1, La/o50;->f Ljava/lang/String;
+  sput v1, La/o50;->d I
+  sput v1, La/o50;->e I
+  invoke-direct v1, La/p50;-><init>()V
+  sput-object v1, La/o50;->a La/p50;
+  invoke-direct v1, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
+  sput-object v1, La/o50;->a Ljava/util/concurrent/ConcurrentHashMap;
+  invoke-static Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+  sput-object v1, La/o50;->a Landroid/os/Looper;
+  invoke-direct v1, Ljava/util/ArrayList;-><init>()V
+  sput-object v1, La/o50;->a Ljava/util/ArrayList;
+  sput-object v0, La/o50;->g Ljava/lang/String;
+  const-string 'null cannot be cast to non-null type java.lang.String'
+  invoke-direct v0, v1, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+=== <init>()V
+  sget-object v0, Ljava/net/Proxy;->NO_PROXY Ljava/net/Proxy;
+  invoke-direct v1, v0, La/b60;-><init>(Ljava/net/Proxy;)V
+
+=== A(La/o50;)Ljava/lang/Object;
+  sget-object v0, La/o50;->a Ljava/lang/Object;
+
+=== B(La/o50;)Ljava/nio/channels/SocketChannel;
+  invoke-virtual v0, La/o50;->s0()Ljava/nio/channels/SocketChannel;
+
+=== C(La/o50;)La/v50;
+  sget-object v0, La/o50;->a La/v50;
+
+=== D(La/o50;)Ljava/lang/String;
+  sget-object v0, La/o50;->f Ljava/lang/String;
+
+=== D1(La/o50; J I Ljava/lang/Object;)Z
+  invoke-virtual v0, v1, v2, La/o50;->C1(J)Z
+
+=== E(La/o50; Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  invoke-virtual v0, v1, v2, La/o50;->C0(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+
+=== F(La/o50;)Z
+  invoke-virtual v0, La/o50;->D0()Z
+
+=== G(La/o50; Ljava/lang/String;)V
+  invoke-virtual v0, v1, La/o50;->F0(Ljava/lang/String;)V
+
+=== H(La/o50; La/w30;)V
+  sput-object v1, La/o50;->a La/w30;
+
+=== I(La/o50; I)V
+  sput v1, La/o50;->f I
+
+=== J(La/o50; Z)V
+  sput-boolean v1, La/o50;->e Z
+
+=== K(La/o50; Ljava/lang/String;)V
+  sput-object v1, La/o50;->f Ljava/lang/String;
+
+=== L(La/o50; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String;)[B
+  invoke-virtual v0, v1, v2, v3, La/o50;->m1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/String;)[B
+
+=== L0(La/o50; Ljava/lang/String; Ljava/lang/String; I Ljava/lang/Object;)La/y50;
+  const-string ''
+  invoke-virtual v0, v1, v2, La/o50;->K0(Ljava/lang/String; Ljava/lang/String;)La/y50;
+
+=== M(La/o50; La/s50; Ljava/util/ArrayList;)V
+  invoke-virtual v0, v1, v2, La/o50;->n1(La/s50; Ljava/util/ArrayList;)V
+
+=== N(La/o50; La/f60; [B)V
+  invoke-virtual v0, v1, v2, La/o50;->p1(La/f60; [B)V
+
+=== O(La/o50; Ljava/nio/channels/SocketChannel; [B)V
+  invoke-virtual v0, v1, v2, La/o50;->q1(Ljava/nio/channels/SocketChannel; [B)V
+
+=== P(La/o50; [B)Ljava/nio/ByteBuffer;
+  invoke-virtual v0, v1, La/o50;->r1([B)Ljava/nio/ByteBuffer;
+
+=== S0(La/o50; Ljava/lang/String; I Ljava/lang/Object;)Ljava/lang/String;
+  const-string 'custom-cache'
+  invoke-virtual v0, v1, La/o50;->R0(Ljava/lang/String;)Ljava/lang/String;
+
+=== U(La/o50; Ljava/lang/String; La/u52; I Ljava/lang/Object;)Ljava/lang/Object;
+  const-string 'all'
+  invoke-virtual v0, v1, v2, La/o50;->T(Ljava/lang/String; La/u52;)Ljava/lang/Object;
+
+=== V0(La/o50; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Z Z La/u52; I Ljava/lang/Object;)Ljava/lang/Object;
+  const-string 'dynamic'
+  const-string ''
+  invoke-virtual/range v1 ... v9, La/o50;->U0(Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Z Z La/u52;)Ljava/lang/Object;
+
+=== g0(La/o50; Ljava/lang/String; Z I Ljava/lang/Object;)Z
+  invoke-virtual v0, v1, v2, La/o50;->f0(Ljava/lang/String; Z)Z
+
+=== j1(La/o50; Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52; I Ljava/lang/Object;)Ljava/lang/Object;
+  invoke-virtual v0, v1, v2, v3, v4, La/o50;->i1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+
+=== l1(La/o50; Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; I Ljava/lang/Object;)Ljava/lang/String;
+  invoke-virtual v0, v1, v2, v3, La/o50;->k1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long;)Ljava/lang/String;
+
+=== u1(La/o50; Z I Ljava/lang/Object;)Z
+  invoke-virtual v0, v1, La/o50;->t1(Z)Z
+
+=== w(La/o50;)Z
+  sget-boolean v0, La/o50;->d Z
+
+=== x(La/o50;)Z
+  sget-boolean v0, La/o50;->c Z
+
+=== x0(La/o50; Ljava/lang/String; Ljava/lang/Double; La/u52; I Ljava/lang/Object;)Ljava/lang/Object;
+  invoke-virtual v0, v1, v2, v3, La/o50;->w0(Ljava/lang/String; Ljava/lang/Double; La/u52;)Ljava/lang/Object;
+
+=== y(La/o50;)Ljava/util/concurrent/ConcurrentHashMap;
+  sget-object v0, La/o50;->a Ljava/util/concurrent/ConcurrentHashMap;
+
+=== z(La/o50;)Ljava/lang/String;
+  sget-object v0, La/o50;->d Ljava/lang/String;
+
+=== A0()Ljava/lang/String;
+  invoke-virtual v1, La/o50;->t0()Z
+  sget-object v0, La/o50;->f Ljava/lang/String;
+  const-string 'basic'
+
+=== A1(La/u52;)Ljava/lang/Object;
+  invoke-static v0, v1, La/m62;->f(J)Ljava/lang/Long;
+  const-string 'user-group'
+  const-string ''
+  invoke-virtual v3, v1, v2, v0, v4, La/o50;->i1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+
+=== B0(Ljava/lang/String; Ljava/lang/String; J)Ljava/lang/String;
+  const-string 'api'
+  invoke-static v8, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'params'
+  invoke-static v9, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-direct v0, v8, v9, La/i40;-><init>(Ljava/lang/String; Ljava/lang/String;)V
+  invoke-direct v8, v0, Ljava/util/concurrent/FutureTask;-><init>(Ljava/util/concurrent/Callable;)V
+  sget-object v1, La/ze2;->a La/ze2;
+  invoke-static La/ie2;->b()La/gd2;
+  invoke-direct v4, v8, v9, La/h40;-><init>(Ljava/util/concurrent/FutureTask; La/u52;)V
+  invoke-static/range v1 ... v6, La/gc2;->d(La/od2; La/e62; La/rd2; La/d82; I Ljava/lang/Object;)La/if2;
+  sget-object v9, Ljava/util/concurrent/TimeUnit;->MILLISECONDS Ljava/util/concurrent/TimeUnit;
+  invoke-virtual v8, v10, v11, v9, Ljava/util/concurrent/FutureTask;->get(J Ljava/util/concurrent/TimeUnit;)Ljava/lang/Object;
+  const-string 'task.get(timeout, TimeUnit.MILLISECONDS)'
+  invoke-static v8, v9, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'error'
+
+=== B1(Ljava/lang/String; La/u52;)Ljava/lang/Object;
+  iget v1, v0, La/l50;->a I
+  iput v1, v0, La/l50;->a I
+  invoke-direct v0, v6, v8, La/l50;-><init>(La/o50; La/u52;)V
+  iget-object v8, v0, La/l50;->a Ljava/lang/Object;
+  invoke-static La/k62;->c()Ljava/lang/Object;
+  iget v2, v0, La/l50;->a I
+  iget-object v7, v0, La/l50;->c Ljava/lang/Object;
+  iget-object v0, v0, La/l50;->b Ljava/lang/Object;
+  invoke-static v8, La/a42;->b(Ljava/lang/Object;)V
+  const-string "call to 'resume' before 'invoke' with coroutine"
+  invoke-direct v7, v8, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+  invoke-static v8, La/a42;->b(Ljava/lang/Object;)V
+  invoke-static v6, v4, v5, v3, v8, La/o50;->D1(La/o50; J I Ljava/lang/Object;)Z
+  sget-object v8, La/o50;->a La/w30;
+  sget-object v2, La/w30;->c La/w30;
+  iput-object v6, v0, La/l50;->b Ljava/lang/Object;
+  iput-object v7, v0, La/l50;->c Ljava/lang/Object;
+  iput v3, v0, La/l50;->a I
+  invoke-virtual v6, v0, La/o50;->A1(La/u52;)Ljava/lang/Object;
+  invoke-static v8, v7, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-static v7, La/m62;->a(Z)Ljava/lang/Boolean;
+
+=== C0(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  const-string 'error'
+  invoke-virtual v4, v5, v6, La/o50;->S(Ljava/lang/String; Ljava/lang/String;)Ljava/net/HttpURLConnection;
+  invoke-static v1, La/y82;->b(Ljava/lang/Object;)V
+  invoke-virtual v4, v1, La/b60;->t(Ljava/net/HttpURLConnection;)Ljava/lang/String;
+  invoke-static v1, La/wb2;->q0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+  invoke-virtual v1, Ljava/lang/Object;->toString()Ljava/lang/String;
+  const-string 'null cannot be cast to non-null type kotlin.CharSequence'
+  invoke-direct v1, v2, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+  invoke-virtual v1, Ljava/lang/Exception;->getCause()Ljava/lang/Throwable;
+  sget-object v2, La/o50;->a La/w30;
+  sget-object v3, La/w30;->c La/w30;
+  invoke-static Ljava/lang/System;->currentTimeMillis()J
+  sput-wide v2, La/o50;->a J
+  invoke-direct v2, Ljava/lang/StringBuilder;-><init>()V
+  const-string '执行出现错误 '
+  invoke-virtual v2, v3, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v2, v5, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v2, v5, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+  invoke-virtual v2, v6, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  const-string ' >> '
+  invoke-virtual v2, v5, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v1, Ljava/lang/Exception;->getMessage()Ljava/lang/String;
+  invoke-virtual v2, v5, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v2, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  const-string 'Scene'
+  invoke-static v6, v5, Landroid/util/Log;->e(Ljava/lang/String; Ljava/lang/String;)I
+
+=== C1(J)Z
+  sget-object v1, La/n50;->a La/n50;
+  invoke-direct v0, v1, Ljava/util/concurrent/FutureTask;-><init>(Ljava/util/concurrent/Callable;)V
+  sget-object v2, La/ze2;->a La/ze2;
+  invoke-static La/ie2;->b()La/gd2;
+  invoke-direct v5, v9, v10, v0, v1, La/m50;-><init>(J Ljava/util/concurrent/FutureTask; La/u52;)V
+  invoke-static/range v2 ... v7, La/gc2;->d(La/od2; La/e62; La/rd2; La/d82; I Ljava/lang/Object;)La/if2;
+  invoke-virtual v0, Ljava/util/concurrent/FutureTask;->get()Ljava/lang/Object;
+  const-string 'r'
+  invoke-static v9, v10, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v9, Ljava/lang/Boolean;->booleanValue()Z
+  sget-object v10, La/w30;->c La/w30;
+  sput-object v10, La/o50;->a La/w30;
+  invoke-virtual v9, Ljava/lang/Boolean;->booleanValue()Z
+
+=== D0()Z
+  invoke-direct v0, Ljava/lang/StringBuilder;-><init>()V
+  const-string '@version:'
+  invoke-virtual v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  sget-object v2, La/o50;->c Ljava/lang/String;
+  invoke-virtual v0, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  sget-boolean v2, La/o50;->b Z
+  sget-object v2, La/o50;->a La/f60;
+  invoke-virtual v2, La/f60;->b()Z
+  sget-object v2, La/o50;->a La/f60;
+  invoke-virtual v4, v2, v4, La/o50;->s1(Ljava/lang/Object; La/s50;)V
+  sget-object v2, La/o50;->a La/f60;
+  invoke-direct v3, Ljava/lang/StringBuilder;-><init>()V
+  invoke-virtual v3, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  sget-object v1, La/o50;->c Ljava/lang/String;
+  invoke-virtual v3, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v3, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-virtual v4, v1, La/o50;->X(Ljava/lang/String;)[B
+  invoke-virtual v4, v2, v1, La/o50;->p1(La/f60; [B)V
+  invoke-virtual v4, v0, v4, La/o50;->j0(Ljava/lang/String; La/s50;)Z
+  invoke-virtual v4, v0, v4, La/o50;->j0(Ljava/lang/String; La/s50;)Z
+
+=== E0()Ljava/nio/channels/SocketChannel;
+  invoke-static Ljava/nio/channels/SocketChannel;->open()Ljava/nio/channels/SocketChannel;
+  invoke-virtual v0, v1, Ljava/nio/channels/SocketChannel;->configureBlocking(Z)Ljava/nio/channels/SelectableChannel;
+  invoke-virtual v0, Ljava/nio/channels/SocketChannel;->socket()Ljava/net/Socket;
+  invoke-virtual v2, v3, Ljava/net/Socket;->setTrafficClass(I)V
+  invoke-virtual v2, v3, Ljava/net/Socket;->setSendBufferSize(I)V
+  invoke-virtual v2, v3, Ljava/net/Socket;->setReceiveBufferSize(I)V
+  invoke-virtual v2, v1, Ljava/net/Socket;->setTcpNoDelay(Z)V
+  invoke-virtual v2, v1, Ljava/net/Socket;->setKeepAlive(Z)V
+  const-string 'SocketChannel.open().app…e\n            }\n        }'
+  invoke-static v0, v1, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+
+=== F0(Ljava/lang/String;)V
+  const-string ':'
+  invoke-static/range v0 ... v5, La/wb2;->M(Ljava/lang/CharSequence; Ljava/lang/String; I Z I Ljava/lang/Object;)I
+  const-string 'null cannot be cast to non-null type java.lang.String'
+  invoke-virtual v7, v2, v0, Ljava/lang/String;->substring(I I)Ljava/lang/String;
+  const-string '(this as java.lang.Strin…ing(startIndex, endIndex)'
+  invoke-static v2, v3, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v7, v0, Ljava/lang/String;->substring(I)Ljava/lang/String;
+  const-string '(this as java.lang.String).substring(startIndex)'
+  invoke-static v7, v0, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v7, v0, Landroid/util/Base64;->decode(Ljava/lang/String; I)[B
+  const-string 'Base64.decode(content, B…DDING or Base64.URL_SAFE)'
+  invoke-static v7, v0, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  sget-object v1, La/ua2;->a Ljava/nio/charset/Charset;
+  invoke-direct v0, v7, v1, Ljava/lang/String;-><init>([B Ljava/nio/charset/Charset;)V
+  sget-object v7, La/o50;->a Ljava/util/concurrent/ConcurrentHashMap;
+  invoke-virtual v7, Ljava/util/concurrent/ConcurrentHashMap;->entrySet()Ljava/util/Set;
+  const-string 'asyncTaskList.entries'
+  invoke-static v7, v1, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-interface v7, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+  invoke-interface v7, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v7, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  invoke-interface v4, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+  invoke-static v4, v2, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-interface v1, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+  sget-object v7, La/o50;->a Ljava/util/concurrent/ConcurrentHashMap;
+  invoke-virtual v7, v2, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+  invoke-interface v1, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+  invoke-interface v7, v0, La/z72;->f(Ljava/lang/Object;)Ljava/lang/Object;
+  invoke-direct v7, Ljava/lang/StringBuilder;-><init>()V
+  const-string 'ApiRequest '
+  invoke-virtual v7, v0, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v7, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  const-string ' Callback Removed!'
+  invoke-virtual v7, v0, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v7, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  const-string '@Scene'
+  invoke-static v0, v7, Landroid/util/Log;->e(Ljava/lang/String; Ljava/lang/String;)I
+  invoke-direct v7, v1, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+  invoke-direct v7, v1, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+=== G0(Ljava/lang/String;)Ljava/lang/String;
+  invoke-static v0, v1, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+  const-string 'path-basic-info'
+  invoke-virtual v2, v1, v3, v0, La/o50;->k1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long;)Ljava/lang/String;
+
+=== H0(Ljava/lang/String;)I
+  const-string 'path'
+  invoke-static v3, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v0, v1, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+  const-string 'dir-child-count'
+  invoke-virtual v2, v1, v3, v0, La/o50;->k1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long;)Ljava/lang/String;
+  invoke-static v3, La/sb2;->i(Ljava/lang/String;)Ljava/lang/Integer;
+  invoke-virtual v3, Ljava/lang/Integer;->intValue()I
+
+=== I0(Ljava/lang/String;)La/x50;
+  const-string 'path'
+  invoke-static v4, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v0, v1, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+  const-string 'path-detail-info'
+  invoke-virtual v3, v1, v4, v0, La/o50;->k1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long;)Ljava/lang/String;
+  invoke-interface v4, Ljava/lang/CharSequence;->length()I
+  const-string 'error'
+  invoke-static v4, v0, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-direct v1, v4, La/o30;-><init>(Ljava/lang/String;)V
+  invoke-direct v0, v1, La/x50;-><init>(La/o30;)V
+
+=== J0(Ljava/lang/String;)Z
+  const-string 'path'
+  invoke-static v5, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v4, v5, La/o50;->G0(Ljava/lang/String;)Ljava/lang/String;
+  const-string 'dir'
+  invoke-static v5, v0, v1, v2, v3, La/tb2;->w(Ljava/lang/String; Ljava/lang/String; Z I Ljava/lang/Object;)Z
+  const-string 'file'
+  invoke-static v5, v0, v1, v2, v3, La/tb2;->w(Ljava/lang/String; Ljava/lang/String; Z I Ljava/lang/Object;)Z
+
+=== K0(Ljava/lang/String; Ljava/lang/String;)La/y50;
+  const-string 'path'
+  invoke-static v4, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'suffix'
+  invoke-static v5, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-direct v1, La/o30;-><init>()V
+  const-string 'dir'
+  invoke-virtual v1, v2, v4, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-virtual v1, v0, v5, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v4, La/f42;->a La/f42;
+  invoke-virtual v1, La/o30;->toString()Ljava/lang/String;
+  const-string 'JSONObject().apply {\n   …fix)\n        }.toString()'
+  invoke-static v4, v5, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v0, v1, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+  const-string 'path-list'
+  invoke-virtual v3, v0, v4, v5, La/o50;->k1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long;)Ljava/lang/String;
+  invoke-interface v4, Ljava/lang/CharSequence;->length()I
+  const-string 'error'
+  invoke-static v4, v5, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-direct v0, v4, La/o30;-><init>(Ljava/lang/String;)V
+  invoke-direct v5, v0, La/y50;-><init>(La/o30;)V
+
+=== M0(Ljava/lang/String;)La/o30;
+  const-string 'path'
+  invoke-static v5, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'path-tree'
+  invoke-static v2, v3, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+  invoke-virtual v4, v1, v5, v2, La/o50;->k1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long;)Ljava/lang/String;
+  invoke-direct v0, v5, La/o30;-><init>(Ljava/lang/String;)V
+
+=== N0(La/u52;)Ljava/lang/Object;
+  iget v1, v0, La/p40;->a I
+  iput v1, v0, La/p40;->a I
+  invoke-direct v0, v6, v7, La/p40;-><init>(La/o50; La/u52;)V
+  iget-object v7, v0, La/p40;->a Ljava/lang/Object;
+  invoke-static La/k62;->c()Ljava/lang/Object;
+  iget v2, v0, La/p40;->a I
+  iget-object v0, v0, La/p40;->b Ljava/lang/Object;
+  invoke-static v7, La/a42;->b(Ljava/lang/Object;)V
+  const-string "call to 'resume' before 'invoke' with coroutine"
+  invoke-direct v7, v0, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+  invoke-static v7, La/a42;->b(Ljava/lang/Object;)V
+  invoke-static v4, v5, La/m62;->f(J)Ljava/lang/Long;
+  iput-object v6, v0, La/p40;->b Ljava/lang/Object;
+  iput v3, v0, La/p40;->a I
+  const-string 'ping'
+  const-string ''
+  invoke-virtual v6, v2, v4, v7, v0, La/o50;->i1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+  const-string 'error'
+  invoke-static v7, v0, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-static v7, La/m62;->a(Z)Ljava/lang/Boolean;
+
+=== O0(La/t50; Ljava/lang/String; La/u52;)Ljava/lang/Object;
+  iget v1, v0, La/s40;->a I
+  iput v1, v0, La/s40;->a I
+  invoke-direct v0, v6, v9, La/s40;-><init>(La/o50; La/u52;)V
+  iget-object v9, v0, La/s40;->a Ljava/lang/Object;
+  invoke-static La/k62;->c()Ljava/lang/Object;
+  iget v2, v0, La/s40;->a I
+  iget-object v7, v0, La/s40;->d Ljava/lang/Object;
+  iget-object v7, v0, La/s40;->c Ljava/lang/Object;
+  iget-object v7, v0, La/s40;->b Ljava/lang/Object;
+  invoke-static v9, La/a42;->b(Ljava/lang/Object;)V
+  const-string "call to 'resume' before 'invoke' with coroutine"
+  invoke-direct v7, v8, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+  invoke-static v9, La/a42;->b(Ljava/lang/Object;)V
+  invoke-direct v9, Ljava/lang/StringBuilder;-><init>()V
+  invoke-virtual v7, Ljava/lang/Enum;->name()Ljava/lang/String;
+  invoke-virtual v9, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v9, v2, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+  invoke-virtual v9, v8, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v9, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-static v4, v5, La/m62;->f(J)Ljava/lang/Long;
+  iput-object v6, v0, La/s40;->b Ljava/lang/Object;
+  iput-object v7, v0, La/s40;->c Ljava/lang/Object;
+  iput-object v8, v0, La/s40;->d Ljava/lang/Object;
+  iput v3, v0, La/s40;->a I
+  const-string 'event'
+  invoke-virtual v6, v7, v9, v2, v0, La/o50;->i1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+  const-string 'success'
+  invoke-static v9, v7, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-static v7, La/m62;->a(Z)Ljava/lang/Boolean;
+
+=== P0(La/l30;)Ljava/lang/String;
+  const-string 'calls'
+  invoke-static v3, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v3, La/l30;->toString()Ljava/lang/String;
+  const-string 'calls.toString()'
+  invoke-static v3, v0, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v0, v1, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+  const-string 'scheduler-func'
+  invoke-virtual v2, v1, v3, v0, La/o50;->k1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long;)Ljava/lang/String;
+
+=== Q(Ljava/lang/String;)Ljava/lang/String;
+  const-string 'code'
+  invoke-static v9, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static Ljava/nio/charset/Charset;->defaultCharset()Ljava/nio/charset/Charset;
+  const-string 'Charset.defaultCharset()'
+  invoke-static v0, v1, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v9, v0, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+  const-string '(this as java.lang.String).getBytes(charset)'
+  invoke-static v9, v0, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static Ljava/lang/System;->currentTimeMillis()J
+  sget-object v3, La/ua2;->a Ljava/nio/charset/Charset;
+  invoke-direct v2, v9, v3, Ljava/lang/String;-><init>([B Ljava/nio/charset/Charset;)V
+  const-string 'activate'
+  invoke-virtual v8, v5, v2, v3, v4, La/o50;->B0(Ljava/lang/String; Ljava/lang/String; J)Ljava/lang/String;
+  const-string 'error'
+  invoke-static v2, v3, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-static v4, v5, Ljava/lang/Thread;->sleep(J)V
+  invoke-static Ljava/lang/System;->currentTimeMillis()J
+
+=== Q0([[Ljava/lang/String;)Ljava/lang/String;
+  const-string 'args'
+  invoke-static v10, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-direct v0, La/l30;-><init>()V
+  invoke-direct v5, La/l30;-><init>()V
+  invoke-virtual v5, v8, La/l30;->k(Ljava/lang/Object;)La/l30;
+  invoke-virtual v0, v5, La/l30;->k(Ljava/lang/Object;)La/l30;
+  invoke-virtual v9, v0, La/o50;->P0(La/l30;)Ljava/lang/String;
+
+=== R()V
+  sget-object v0, La/o50;->a Ljava/util/ArrayList;
+  invoke-virtual v0, Ljava/util/ArrayList;->size()I
+  invoke-virtual v0, v2, v1, Ljava/util/ArrayList;->subList(I I)Ljava/util/List;
+  const-string 'connectList.subList(0, connectList.size)'
+  invoke-static v0, v1, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  sget-object v1, La/o50;->a Ljava/util/ArrayList;
+  invoke-virtual v1, Ljava/util/ArrayList;->clear()V
+  sput v2, La/o50;->f I
+  invoke-interface v0, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+  invoke-interface v0, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v0, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  invoke-virtual v1, Ljava/nio/channels/SocketChannel;->close()V
+
+=== R0(Ljava/lang/String;)Ljava/lang/String;
+  const-string 'action'
+  invoke-static v3, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v0, v1, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+  const-string 'scheduler-refresh'
+  invoke-virtual v2, v1, v3, v0, La/o50;->k1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long;)Ljava/lang/String;
+
+=== S(Ljava/lang/String; Ljava/lang/String;)Ljava/net/HttpURLConnection;
+  sget-object v0, La/o50;->a La/w30;
+  sget-object v1, La/w30;->a La/w30;
+  sget-object v0, La/o50;->a La/w30;
+  sget-object v1, La/w30;->b La/w30;
+  sget-object v0, La/o50;->a La/w30;
+  sget-object v1, La/w30;->a La/w30;
+  sget-object v0, La/o50;->f Ljava/lang/String;
+  const-string 'root'
+  invoke-static v0, v1, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-static v3, v0, v1, v2, La/o50;->u1(La/o50; Z I Ljava/lang/Object;)Z
+  sget-object v0, La/o50;->f Ljava/lang/String;
+  const-string 'adb'
+  invoke-static v0, v1, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-virtual v3, v0, v1, La/o50;->C1(J)Z
+  invoke-virtual v3, v4, La/o50;->p0(Ljava/lang/String;)Ljava/lang/String;
+  invoke-virtual v3, v5, La/o50;->X(Ljava/lang/String;)[B
+  invoke-super v3, v4, v5, La/b60;->h(Ljava/lang/String; [B)Ljava/net/HttpURLConnection;
+  sget-object v5, La/o50;->a La/o50;
+  invoke-virtual v5, La/o50;->j()I
+  invoke-virtual v4, v5, Ljava/net/HttpURLConnection;->setReadTimeout(I)V
+
+=== T(Ljava/lang/String; La/u52;)Ljava/lang/Object;
+  invoke-static v0, v1, La/m62;->f(J)Ljava/lang/Long;
+  const-string 'dex2oat-clear'
+  invoke-virtual v2, v1, v3, v0, v4, La/o50;->i1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+
+=== T0()Ljava/lang/String;
+  invoke-static v0, v1, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+  const-string 'scheduler-status'
+  const-string ''
+  invoke-virtual v3, v1, v2, v0, La/o50;->k1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long;)Ljava/lang/String;
+
+=== U0(Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Z Z La/u52;)Ljava/lang/Object;
+  invoke-direct v0, La/o30;-><init>()V
+  const-string 'source'
+  invoke-virtual v0, v1, v7, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  const-string 'category'
+  invoke-virtual v0, v7, v3, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  const-string 'scene'
+  invoke-virtual v0, v3, v4, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  const-string 'mode'
+  invoke-virtual v0, v3, v5, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  const-string 'force'
+  invoke-virtual v0, v3, v8, La/o30;->y(Ljava/lang/String; Z)La/o30;
+  const-string 'reason'
+  invoke-virtual v0, v3, v6, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  const-string 'logger'
+  invoke-virtual v0, v3, v9, La/o30;->y(Ljava/lang/String; Z)La/o30;
+  sget-object v3, La/f42;->a La/f42;
+  invoke-virtual v0, La/o30;->toString()Ljava/lang/String;
+  const-string '(JSONObject().apply {\n  …er)\n        }).toString()'
+  invoke-static v3, v4, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v4, v5, La/m62;->f(J)Ljava/lang/Long;
+  const-string 'mode-switch'
+  invoke-virtual v2, v5, v3, v4, v10, La/o50;->i1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+
+=== V(Ljava/lang/String;)Z
+  const-string 'path'
+  invoke-static v5, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v4, v5, La/o50;->G0(Ljava/lang/String;)Ljava/lang/String;
+  const-string 'dir'
+  invoke-static v5, v0, v1, v2, v3, La/tb2;->w(Ljava/lang/String; Ljava/lang/String; Z I Ljava/lang/Object;)Z
+
+=== W(Ljava/lang/String; [Ljava/lang/String; La/u52;)Ljava/lang/Object;
+  invoke-direct v0, La/l30;-><init>()V
+  invoke-virtual v0, v4, La/l30;->k(Ljava/lang/Object;)La/l30;
+  invoke-virtual v0, v2, La/l30;->k(Ljava/lang/Object;)La/l30;
+  invoke-virtual v0, La/l30;->toString()Ljava/lang/String;
+  const-string 'dumpArgs.toString()'
+  invoke-static v4, v5, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v0, v1, La/m62;->f(J)Ljava/lang/Long;
+  const-string 'dumpsys'
+  invoke-virtual v3, v0, v4, v5, v6, La/o50;->i1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+
+=== W0(Ljava/lang/Boolean;)V
+  sget-object v0, Ljava/lang/Boolean;->TRUE Ljava/lang/Boolean;
+  invoke-static v8, v0, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sput-boolean v0, La/o50;->c Z
+  invoke-virtual v7, La/o50;->t0()Z
+  invoke-static La/ie2;->b()La/gd2;
+  invoke-static v0, La/pd2;->a(La/e62;)La/od2;
+  invoke-direct v4, v8, v0, La/t40;-><init>(Ljava/lang/Boolean; La/u52;)V
+  invoke-static/range v1 ... v6, La/gc2;->d(La/od2; La/e62; La/rd2; La/d82; I Ljava/lang/Object;)La/if2;
+
+=== X(Ljava/lang/String;)[B
+  sget-object v0, La/o50;->a La/p50;
+  sget-object v1, La/ua2;->a Ljava/nio/charset/Charset;
+  const-string 'null cannot be cast to non-null type java.lang.String'
+  invoke-virtual v6, v1, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+  const-string '(this as java.lang.String).getBytes(charset)'
+  invoke-static v6, v1, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  sget-object v3, La/o50;->e Ljava/lang/String;
+  sget-object v4, La/ua2;->a Ljava/nio/charset/Charset;
+  invoke-virtual v3, v4, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+  invoke-static v2, v1, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v0, v6, v2, La/p50;->b([B [B)[B
+  invoke-static v6, v0, Landroid/util/Base64;->encode([B I)[B
+  const-string 'Base64.encode(\n         …Base64.URL_SAFE\n        )'
+  invoke-static v6, v0, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-direct v6, v2, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+  invoke-direct v6, v2, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+=== X0(Ljava/lang/String; La/r50;)V
+  const-string 'path'
+  invoke-static v2, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'config'
+  invoke-static v3, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  sput-object v2, La/o50;->a Ljava/lang/String;
+  invoke-virtual v3, La/r50;->a()Ljava/lang/String;
+  invoke-virtual v3, La/r50;->c()Ljava/lang/String;
+  sput-object v2, La/o50;->c Ljava/lang/String;
+  invoke-virtual v3, La/r50;->b()Ljava/lang/String;
+  invoke-interface v2, Ljava/lang/CharSequence;->length()I
+  invoke-virtual v3, La/r50;->b()Ljava/lang/String;
+  sput-object v2, La/o50;->b Ljava/lang/String;
+  invoke-direct v2, Landroid/os/StrictMode$ThreadPolicy$Builder;-><init>()V
+  invoke-virtual v2, Landroid/os/StrictMode$ThreadPolicy$Builder;->permitAll()Landroid/os/StrictMode$ThreadPolicy$Builder;
+  invoke-virtual v2, Landroid/os/StrictMode$ThreadPolicy$Builder;->build()Landroid/os/StrictMode$ThreadPolicy;
+  invoke-static v2, Landroid/os/StrictMode;->setThreadPolicy(Landroid/os/StrictMode$ThreadPolicy;)V
+
+=== Y(Ljava/lang/String; La/u52;)Ljava/lang/Object;
+  const-string 'exec-shell'
+  invoke-static/range v0 ... v6, La/o50;->j1(La/o50; Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52; I Ljava/lang/Object;)Ljava/lang/Object;
+
+=== Y0(Ljava/lang/String;)Ljava/lang/String;
+  const-string 'key'
+  invoke-static v3, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  sput-object v3, La/o50;->d Ljava/lang/String;
+  sget-object v0, La/o50;->a La/w30;
+  sget-object v1, La/w30;->c La/w30;
+  invoke-virtual v2, v3, La/o50;->Q(Ljava/lang/String;)Ljava/lang/String;
+  const-string ''
+
+=== Z(Ljava/lang/String;)V
+  const-string 'shell'
+  invoke-static v8, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  sget-object v1, La/ze2;->a La/ze2;
+  invoke-static La/ie2;->b()La/gd2;
+  invoke-direct v4, v8, v0, La/x30;-><init>(Ljava/lang/String; La/u52;)V
+  invoke-static/range v1 ... v6, La/gc2;->d(La/od2; La/e62; La/rd2; La/d82; I Ljava/lang/Object;)La/if2;
+
+=== Z0(Ljava/lang/String;)V
+  const-string 'token'
+  invoke-static v2, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  sput-object v2, La/o50;->e Ljava/lang/String;
+  sget-object v0, La/ua2;->a Ljava/nio/charset/Charset;
+  invoke-virtual v2, v0, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+  const-string '(this as java.lang.String).getBytes(charset)'
+  invoke-static v2, v0, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'null cannot be cast to non-null type java.lang.String'
+  invoke-direct v2, v0, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+=== a(Ljava/nio/channels/SocketChannel;)V
+  const-string 'socketChannel'
+  invoke-static v4, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  sget-object v0, La/o50;->a Ljava/util/ArrayList;
+  invoke-virtual v0, v4, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
+  sget-object v0, La/o50;->a Ljava/util/concurrent/ConcurrentHashMap;
+  invoke-virtual v0, Ljava/util/concurrent/ConcurrentHashMap;->values()Ljava/util/Collection;
+  const-string 'asyncTaskList.values'
+  invoke-static v0, v1, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  sget-object v1, La/o50;->a Ljava/util/ArrayList;
+  invoke-virtual v1, Ljava/util/ArrayList;->size()I
+  invoke-interface v0, Ljava/util/Collection;->isEmpty()Z
+  invoke-direct v1, Ljava/util/ArrayList;-><init>()V
+  invoke-virtual v1, v0, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+  sget-object v0, La/o50;->a Ljava/util/concurrent/ConcurrentHashMap;
+  invoke-virtual v0, Ljava/util/concurrent/ConcurrentHashMap;->clear()V
+  invoke-direct v2, v1, La/k40;-><init>(Ljava/util/ArrayList;)V
+  invoke-direct v0, v2, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
+  invoke-virtual v0, Ljava/lang/Thread;->start()V
+  sget-object v0, La/o50;->a Ljava/util/ArrayList;
+  invoke-virtual v0, v4, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+  sget-object v4, La/o50;->a Ljava/util/ArrayList;
+  invoke-virtual v4, Ljava/util/ArrayList;->isEmpty()Z
+  sget-object v4, La/w30;->a La/w30;
+  sput-object v4, La/o50;->a La/w30;
+  const-string 'Scene'
+  const-string 'Daemon [onDisconnect]'
+  invoke-static v4, v0, Landroid/util/Log;->e(Ljava/lang/String; Ljava/lang/String;)I
+
+=== a0(Ljava/lang/String;)Ljava/lang/String;
+  const-string 'shell'
+  invoke-static v8, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'exec-shell'
+  invoke-static/range v1 ... v6, La/o50;->l1(La/o50; Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; I Ljava/lang/Object;)Ljava/lang/String;
+
+=== a1(Z La/u52;)Ljava/lang/Object;
+  iget v1, v0, La/u40;->a I
+  iput v1, v0, La/u40;->a I
+  invoke-direct v0, v6, v8, La/u40;-><init>(La/o50; La/u52;)V
+  iget-object v8, v0, La/u40;->a Ljava/lang/Object;
+  invoke-static La/k62;->c()Ljava/lang/Object;
+  iget v2, v0, La/u40;->a I
+  iget-boolean v7, v0, La/u40;->b Z
+  iget-object v7, v0, La/u40;->b Ljava/lang/Object;
+  invoke-static v8, La/a42;->b(Ljava/lang/Object;)V
+  const-string "call to 'resume' before 'invoke' with coroutine"
+  invoke-direct v7, v8, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+  invoke-static v8, La/a42;->b(Ljava/lang/Object;)V
+  invoke-virtual v6, La/o50;->A0()Ljava/lang/String;
+  const-string 'root'
+  invoke-static v8, v2, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-direct v8, Ljava/lang/StringBuilder;-><init>()V
+  const-string ''
+  invoke-virtual v8, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v8, v7, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+  invoke-virtual v8, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-static v4, v5, La/m62;->f(J)Ljava/lang/Long;
+  iput-object v6, v0, La/u40;->b Ljava/lang/Object;
+  iput-boolean v7, v0, La/u40;->b Z
+  iput v3, v0, La/u40;->a I
+  const-string 'frame-time'
+  invoke-virtual v6, v7, v8, v2, v0, La/o50;->i1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+  sget-object v7, La/f42;->a La/f42;
+
+=== b(Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'type'
+  invoke-static v2, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'error'
+  invoke-static v3, v2, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'exit'
+  invoke-static v3, v2, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v2, La/w30;->a La/w30;
+  sput-object v2, La/o50;->a La/w30;
+  const-string 'license'
+  invoke-static v3, v2, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v2, La/o50;->f Ljava/lang/String;
+  const-string 'root'
+  invoke-static v2, v3, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+
+=== b0(Ljava/lang/String; J)Ljava/lang/String;
+  const-string 'shell'
+  invoke-static v2, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v3, v4, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+  const-string 'exec-shell'
+  invoke-virtual v1, v4, v2, v3, La/o50;->k1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long;)Ljava/lang/String;
+
+=== b1(Ljava/lang/String; Ljava/lang/String; I Ljava/lang/Long;)Ljava/lang/String;
+  const-string 'prop'
+  invoke-static v3, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'value'
+  invoke-static v4, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-direct v0, La/o30;-><init>()V
+  const-string 'path'
+  invoke-virtual v0, v1, v3, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  const-string 'text'
+  invoke-virtual v0, v3, v4, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  const-string 'mode'
+  invoke-virtual v0, v3, v5, La/o30;->v(Ljava/lang/String; I)La/o30;
+  sget-object v3, La/f42;->a La/f42;
+  invoke-virtual v0, La/o30;->toString()Ljava/lang/String;
+  const-string 'JSONObject().apply {\n   …ode)\n        }.toString()'
+  invoke-static v3, v4, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v6, Ljava/lang/Long;->longValue()J
+  invoke-static v4, v5, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+  const-string 'set-kernel-prop'
+  invoke-virtual v2, v5, v3, v4, La/o50;->k1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long;)Ljava/lang/String;
+
+=== c(Ljava/nio/channels/SocketChannel; La/u50;)V
+  const-string 'socketChannel'
+  invoke-static v7, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'command'
+  invoke-static v8, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  sput v8, La/o50;->f I
+  invoke-virtual v6, La/o50;->R()V
+  sget-object v0, La/o50;->a Ljava/util/ArrayList;
+  invoke-virtual v0, v8, v7, Ljava/util/ArrayList;->add(I Ljava/lang/Object;)V
+  sget-object v7, La/w30;->c La/w30;
+  sput-object v7, La/o50;->a La/w30;
+  const-string 'Scene'
+  const-string 'Daemon [onConnected]'
+  invoke-static v7, v8, Landroid/util/Log;->i(Ljava/lang/String; Ljava/lang/String;)I
+  invoke-static La/ie2;->b()La/gd2;
+  invoke-static v7, La/pd2;->a(La/e62;)La/od2;
+  invoke-direct v3, v7, La/j40;-><init>(La/u52;)V
+  invoke-static/range v0 ... v5, La/gc2;->d(La/od2; La/e62; La/rd2; La/d82; I Ljava/lang/Object;)La/if2;
+
+=== c0()V
+  const-string 'exit'
+  const-string ''
+  invoke-static/range v0 ... v5, La/o50;->l1(La/o50; Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; I Ljava/lang/Object;)Ljava/lang/String;
+
+=== c1(Ljava/lang/String; La/u52;)Ljava/lang/Object;
+  invoke-static v0, v1, La/m62;->f(J)Ljava/lang/Long;
+  const-string 'set-kernel-props'
+  invoke-virtual v2, v1, v3, v0, v4, La/o50;->i1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+
+=== d(Ljava/nio/channels/SocketChannel;)V
+  const-string 'socketChannel'
+  invoke-static v2, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'Scene'
+  const-string 'Daemon [onConnectFail]'
+  invoke-static v2, v0, Landroid/util/Log;->e(Ljava/lang/String; Ljava/lang/String;)I
+
+=== d0(Z)La/o30;
+  invoke-direct v0, Ljava/lang/StringBuilder;-><init>()V
+  const-string ''
+  invoke-virtual v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, v4, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+  invoke-virtual v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-static v0, v1, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+  const-string 'extreme-perf'
+  invoke-virtual v3, v1, v4, v0, La/o50;->k1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long;)Ljava/lang/String;
+  invoke-interface v4, Ljava/lang/CharSequence;->length()I
+  const-string 'error'
+  invoke-static v4, v0, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-direct v0, v4, La/o30;-><init>(Ljava/lang/String;)V
+
+=== d1(I La/u52;)Ljava/lang/Object;
+  invoke-static v3, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+  invoke-static v0, v1, La/m62;->f(J)Ljava/lang/Long;
+  const-string 'set-refresh-rate'
+  invoke-virtual v2, v1, v3, v0, v4, La/o50;->i1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+
+=== e(Ljava/lang/String; Ljava/lang/String;)V
+  const-string 'Base64.decode(message.su…_WRAP or Base64.URL_SAFE)'
+  const-string 'response'
+  const-string 'type'
+  invoke-static v0, v2, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'message'
+  invoke-static v6, v2, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  sget-object v2, La/o50;->a La/v50;
+  invoke-virtual/range v20, Ljava/lang/String;->hashCode()I
+  const-string '@Scene'
+  const-string '(this as java.lang.Strin…ing(startIndex, endIndex)'
+  const-string '@Toast'
+  invoke-virtual v0, v1, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  invoke-static La/ie2;->b()La/gd2;
+  invoke-static v0, La/pd2;->a(La/e62;)La/od2;
+  invoke-direct v4, v6, v12, La/m40;-><init>(Ljava/lang/String; La/u52;)V
+  invoke-virtual v0, v3, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  invoke-static La/ie2;->b()La/gd2;
+  invoke-static v0, La/pd2;->a(La/e62;)La/od2;
+  invoke-direct v4, v6, v12, La/n40;-><init>(Ljava/lang/String; La/u52;)V
+  invoke-static/range v1 ... v6, La/gc2;->d(La/od2; La/e62; La/rd2; La/d82; I Ljava/lang/Object;)La/if2;
+  const-string '@TaskResult'
+  invoke-virtual v0, v1, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  const-string ':'
+  invoke-static/range v0 ... v5, La/wb2;->M(Ljava/lang/CharSequence; Ljava/lang/String; I Z I Ljava/lang/Object;)I
+  const-string '='
+  invoke-static/range v0 ... v5, La/wb2;->M(Ljava/lang/CharSequence; Ljava/lang/String; I Z I Ljava/lang/Object;)I
+  invoke-virtual v6, v7, v0, Ljava/lang/String;->substring(I I)Ljava/lang/String;
+  invoke-static v7, v8, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string '='
+  invoke-static/range v0 ... v5, La/wb2;->M(Ljava/lang/CharSequence; Ljava/lang/String; I Z I Ljava/lang/Object;)I
+  invoke-virtual/range v21, Ljava/lang/String;->length()I
+  invoke-virtual v6, v0, v1, Ljava/lang/String;->substring(I I)Ljava/lang/String;
+  invoke-static v0, v8, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-interface v0, Ljava/lang/CharSequence;->length()I
+  invoke-static v0, v9, Landroid/util/Base64;->decode(Ljava/lang/String; I)[B
+  invoke-static La/ie2;->b()La/gd2;
+  invoke-static v1, La/pd2;->a(La/e62;)La/od2;
+  invoke-direct v1, v7, v0, v12, La/l40;-><init>(Ljava/lang/String; [B La/u52;)V
+  invoke-static/range v13 ... v18, La/gc2;->d(La/od2; La/e62; La/rd2; La/d82; I Ljava/lang/Object;)La/if2;
+  const-string '@Notification'
+  invoke-virtual v0, v1, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  invoke-direct v13, La/g92;-><init>()V
+  const-string ''
+  iput-object v0, v13, La/g92;->a Ljava/lang/Object;
+  invoke-direct v14, La/g92;-><init>()V
+  iput-object v0, v14, La/g92;->a Ljava/lang/Object;
+  invoke-interface/range v21, Ljava/lang/CharSequence;->length()I
+  const-string '|'
+  invoke-static v6, v0, v10, v1, v12, La/wb2;->B(Ljava/lang/CharSequence; Ljava/lang/CharSequence; Z I Ljava/lang/Object;)Z
+  const-string '|'
+  invoke-static/range v0 ... v5, La/wb2;->M(Ljava/lang/CharSequence; Ljava/lang/String; I Z I Ljava/lang/Object;)I
+  invoke-virtual v6, v10, v0, Ljava/lang/String;->substring(I I)Ljava/lang/String;
+  invoke-static v1, v8, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v1, v9, Landroid/util/Base64;->decode(Ljava/lang/String; I)[B
+  invoke-static v1, v7, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  sget-object v3, La/ua2;->a Ljava/nio/charset/Charset;
+  invoke-direct v2, v1, v3, Ljava/lang/String;-><init>([B Ljava/nio/charset/Charset;)V
+  iput-object v2, v13, La/g92;->a Ljava/lang/Object;
+  invoke-virtual v6, v0, Ljava/lang/String;->substring(I)Ljava/lang/String;
+  const-string '(this as java.lang.String).substring(startIndex)'
+  invoke-static v0, v1, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v0, v9, Landroid/util/Base64;->decode(Ljava/lang/String; I)[B
+  invoke-static v0, v7, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  sget-object v2, La/ua2;->a Ljava/nio/charset/Charset;
+  invoke-direct v1, v0, v2, Ljava/lang/String;-><init>([B Ljava/nio/charset/Charset;)V
+  iput-object v1, v14, La/g92;->a Ljava/lang/Object;
+  invoke-static v6, v9, Landroid/util/Base64;->decode(Ljava/lang/String; I)[B
+  const-string 'Base64.decode(\n         …                        )'
+  invoke-static v0, v1, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  sget-object v2, La/ua2;->a Ljava/nio/charset/Charset;
+  invoke-direct v1, v0, v2, Ljava/lang/String;-><init>([B Ljava/nio/charset/Charset;)V
+  iput-object v1, v13, La/g92;->a Ljava/lang/Object;
+  invoke-static La/ie2;->b()La/gd2;
+  invoke-static v0, La/pd2;->a(La/e62;)La/od2;
+  invoke-direct v4, v13, v14, v12, La/o40;-><init>(La/g92; La/g92; La/u52;)V
+  const-string '@Replay'
+  invoke-virtual v0, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  invoke-direct v0, v6, La/o30;-><init>(Ljava/lang/String;)V
+  const-string 'id'
+  invoke-virtual v0, v2, La/o30;->i(Ljava/lang/String;)Ljava/lang/String;
+  invoke-virtual v0, v1, La/o30;->i(Ljava/lang/String;)Ljava/lang/String;
+  sget-object v4, La/o50;->a Ljava/util/concurrent/ConcurrentHashMap;
+  invoke-virtual v4, Ljava/util/concurrent/ConcurrentHashMap;->entrySet()Ljava/util/Set;
+  const-string 'asyncTaskList.entries'
+  invoke-static v4, v5, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-interface v4, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+  invoke-interface v4, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v4, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  invoke-interface v6, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+  invoke-static v6, v2, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-interface v5, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+  sget-object v3, La/o50;->a Ljava/util/concurrent/ConcurrentHashMap;
+  invoke-virtual v3, v2, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+  invoke-interface v5, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+  invoke-static v0, v1, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-interface v2, v0, La/z72;->f(Ljava/lang/Object;)Ljava/lang/Object;
+  invoke-direct v0, Ljava/lang/StringBuilder;-><init>()V
+  const-string 'ApiRequest '
+  invoke-virtual v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  const-string ' Callback Removed!'
+  invoke-virtual v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-static v3, v0, Landroid/util/Log;->e(Ljava/lang/String; Ljava/lang/String;)I
+
+=== e0()Ljava/lang/String;
+  const-string 'fas-supported'
+  const-string ''
+  invoke-static/range v0 ... v5, La/o50;->l1(La/o50; Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; I Ljava/lang/Object;)Ljava/lang/String;
+  const-string 'error'
+  invoke-static v0, v1, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  const-string ''
+
+=== e1(Landroid/app/Application; La/v50;)V
+  const-string 'context'
+  invoke-static v3, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'signalHandler'
+  invoke-static v4, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  sput-object v4, La/o50;->a La/v50;
+  const-string 'daemon-info'
+  invoke-virtual v3, v4, v0, Landroid/app/Application;->getSharedPreferences(Ljava/lang/String; I)Landroid/content/SharedPreferences;
+  const-string 'version'
+  const-string ''
+  invoke-interface v3, v4, v0, Landroid/content/SharedPreferences;->getString(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+  sget-object v1, La/o50;->c Ljava/lang/String;
+  invoke-static v0, v1, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sput-boolean v1, La/o50;->a Z
+  invoke-interface v3, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+  sget-object v0, La/o50;->c Ljava/lang/String;
+  invoke-interface v3, v4, v0, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String; Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+  invoke-interface v3, Landroid/content/SharedPreferences$Editor;->apply()V
+
+=== f(I)V
+
+=== f0(Ljava/lang/String; Z)Z
+  const-string 'path'
+  invoke-static v9, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v8, v9, La/o50;->G0(Ljava/lang/String;)Ljava/lang/String;
+  const-string 'file'
+  invoke-static v9, v0, v7, v1, v2, La/tb2;->w(Ljava/lang/String; Ljava/lang/String; Z I Ljava/lang/Object;)Z
+  invoke-static/range v1 ... v6, La/wb2;->L(Ljava/lang/CharSequence; C I Z I Ljava/lang/Object;)I
+  invoke-virtual v9, v10, Ljava/lang/String;->substring(I)Ljava/lang/String;
+  const-string '(this as java.lang.String).substring(startIndex)'
+  invoke-static v9, v10, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v9, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+  const-string 'null cannot be cast to non-null type java.lang.String'
+  invoke-direct v9, v10, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+=== f1(Ljava/lang/String; La/u52;)Ljava/lang/Object;
+  iget v1, v0, La/v40;->a I
+  iput v1, v0, La/v40;->a I
+  invoke-direct v0, v5, v7, La/v40;-><init>(La/o50; La/u52;)V
+  iget-object v7, v0, La/v40;->a Ljava/lang/Object;
+  invoke-static La/k62;->c()Ljava/lang/Object;
+  iget v2, v0, La/v40;->a I
+  iget-object v6, v0, La/v40;->c Ljava/lang/Object;
+  iget-object v0, v0, La/v40;->b Ljava/lang/Object;
+  invoke-static v7, La/a42;->b(Ljava/lang/Object;)V
+  const-string "call to 'resume' before 'invoke' with coroutine"
+  invoke-direct v6, v7, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+  invoke-static v7, La/a42;->b(Ljava/lang/Object;)V
+  invoke-virtual v6, Ljava/lang/String;->hashCode()I
+  const-string 'basic'
+  invoke-virtual v6, v4, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  const-string 'root'
+  invoke-virtual v6, v7, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  const-string 'adb'
+  invoke-virtual v6, v7, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  iput-object v5, v0, La/v40;->b Ljava/lang/Object;
+  iput-object v6, v0, La/v40;->c Ljava/lang/Object;
+  iput v3, v0, La/v40;->a I
+  invoke-virtual v5, v6, v0, La/o50;->v1(Ljava/lang/String; La/u52;)Ljava/lang/Object;
+  invoke-virtual v7, Ljava/lang/Boolean;->booleanValue()Z
+  sput-object v6, La/o50;->f Ljava/lang/String;
+  invoke-static v3, La/m62;->a(Z)Ljava/lang/Boolean;
+  invoke-direct v7, Ljava/lang/StringBuilder;-><init>()V
+  const-string 'setWorkingMode('
+  invoke-virtual v7, v0, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v7, v6, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  const-string ') Fail!'
+  invoke-virtual v7, v6, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v7, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  const-string 'Scene'
+  invoke-static v7, v6, Landroid/util/Log;->e(Ljava/lang/String; Ljava/lang/String;)I
+  sput-object v4, La/o50;->f Ljava/lang/String;
+  invoke-static v6, La/m62;->a(Z)Ljava/lang/Boolean;
+
+=== g1(Ljava/lang/String; I La/u52;)Ljava/lang/Object;
+  invoke-direct v0, La/o30;-><init>()V
+  const-string 'shell'
+  invoke-virtual v0, v1, v3, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  const-string 'delay'
+  invoke-virtual v0, v3, v4, La/o30;->v(Ljava/lang/String; I)La/o30;
+  invoke-virtual v0, La/o30;->toString()Ljava/lang/String;
+  const-string 'task.toString()'
+  invoke-static v3, v4, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v0, v1, La/m62;->f(J)Ljava/lang/Long;
+  const-string 'shell-delayed-add'
+  invoke-virtual v2, v0, v3, v4, v5, La/o50;->i1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+
+=== h0(Ljava/lang/String;)J
+  const-string 'path'
+  invoke-static v8, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v7, v8, La/o50;->G0(Ljava/lang/String;)Ljava/lang/String;
+  const-string ','
+  invoke-static v8, v0, v1, v2, v3, La/wb2;->B(Ljava/lang/CharSequence; Ljava/lang/CharSequence; Z I Ljava/lang/Object;)Z
+  const-string ','
+  invoke-static/range v1 ... v6, La/wb2;->M(Ljava/lang/CharSequence; Ljava/lang/String; I Z I Ljava/lang/Object;)I
+  invoke-virtual v8, v0, Ljava/lang/String;->substring(I)Ljava/lang/String;
+  const-string '(this as java.lang.String).substring(startIndex)'
+  invoke-static v8, v0, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v8, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+  const-string 'null cannot be cast to non-null type java.lang.String'
+  invoke-direct v8, v0, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+=== h1(Ljava/lang/String; La/u52;)Ljava/lang/Object;
+  invoke-static v0, v1, La/m62;->f(J)Ljava/lang/Long;
+  const-string 'shell-delayed-remove'
+  invoke-virtual v2, v1, v3, v0, v4, La/o50;->i1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+  invoke-static La/k62;->c()Ljava/lang/Object;
+  sget-object v3, La/f42;->a La/f42;
+
+=== i()I
+  sget v0, La/o50;->d I
+
+=== i0(Ljava/lang/String; La/u52;)Ljava/lang/Object;
+  invoke-static v0, v1, La/m62;->f(J)Ljava/lang/Long;
+  const-string 'app-refresh-rate'
+  invoke-virtual v2, v1, v3, v0, v4, La/o50;->i1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+
+=== i1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+  iget v1, v0, La/w40;->a I
+  iput v1, v0, La/w40;->a I
+  invoke-direct v0, v8, v12, La/w40;-><init>(La/o50; La/u52;)V
+  iget-object v12, v6, La/w40;->a Ljava/lang/Object;
+  invoke-static La/k62;->c()Ljava/lang/Object;
+  iget v1, v6, La/w40;->a I
+  const-string 'error'
+  iget-object v9, v6, La/w40;->f Ljava/lang/Object;
+  iget-object v9, v6, La/w40;->e Ljava/lang/Object;
+  iget-object v9, v6, La/w40;->d Ljava/lang/Object;
+  iget-object v9, v6, La/w40;->c Ljava/lang/Object;
+  iget-object v9, v6, La/w40;->b Ljava/lang/Object;
+  invoke-static v12, La/a42;->b(Ljava/lang/Object;)V
+  const-string "call to 'resume' before 'invoke' with coroutine"
+  invoke-direct v9, v10, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+  iget-object v9, v6, La/w40;->e Ljava/lang/Object;
+  iget-object v9, v6, La/w40;->d Ljava/lang/Object;
+  iget-object v9, v6, La/w40;->c Ljava/lang/Object;
+  iget-object v9, v6, La/w40;->b Ljava/lang/Object;
+  invoke-static v12, La/a42;->b(Ljava/lang/Object;)V
+  invoke-static v12, La/a42;->b(Ljava/lang/Object;)V
+  sget-object v12, La/o50;->a La/f60;
+  invoke-virtual v12, La/f60;->c()Z
+  sget-object v2, La/o50;->a La/f60;
+  iput-object v8, v6, La/w40;->b Ljava/lang/Object;
+  iput-object v9, v6, La/w40;->c Ljava/lang/Object;
+  iput-object v10, v6, La/w40;->d Ljava/lang/Object;
+  iput-object v11, v6, La/w40;->e Ljava/lang/Object;
+  iput v3, v6, La/w40;->a I
+  invoke-virtual/range v1 ... v6, La/o50;->o1(Ljava/lang/Object; Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+  sget-boolean v12, La/o50;->e Z
+  invoke-virtual v8, La/o50;->s0()Ljava/nio/channels/SocketChannel;
+  iput-object v8, v6, La/w40;->b Ljava/lang/Object;
+  iput-object v9, v6, La/w40;->c Ljava/lang/Object;
+  iput-object v10, v6, La/w40;->d Ljava/lang/Object;
+  iput-object v11, v6, La/w40;->e Ljava/lang/Object;
+  iput-object v12, v6, La/w40;->f Ljava/lang/Object;
+  iput v2, v6, La/w40;->a I
+  invoke-virtual/range v1 ... v6, La/o50;->o1(Ljava/lang/Object; Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+  invoke-virtual v8, La/o50;->z1()V
+
+=== j()I
+  sget v0, La/o50;->e I
+
+=== j0(Ljava/lang/String; La/s50;)Z
+  const-string 'shellCommand'
+  invoke-static v6, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'handler'
+  invoke-static v7, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v5, La/o50;->E0()Ljava/nio/channels/SocketChannel;
+  sget v2, La/o50;->c I
+  const-string '127.0.0.1'
+  invoke-direct v1, v3, v2, Ljava/net/InetSocketAddress;-><init>(Ljava/lang/String; I)V
+  invoke-virtual v0, v1, Ljava/nio/channels/SocketChannel;->connect(Ljava/net/SocketAddress;)Z
+  invoke-virtual v5, v0, La/o50;->l0(Ljava/nio/channels/SocketChannel;)La/u50;
+  invoke-interface v7, v0, v1, La/s50;->c(Ljava/nio/channels/SocketChannel; La/u50;)V
+  invoke-virtual v5, v0, v7, La/o50;->s1(Ljava/lang/Object; La/s50;)V
+  invoke-virtual v5, v6, La/o50;->X(Ljava/lang/String;)[B
+  invoke-virtual v5, v0, v6, La/o50;->q1(Ljava/nio/channels/SocketChannel; [B)V
+  invoke-virtual v6, Ljava/io/IOException;->getMessage()Ljava/lang/String;
+  const-string 'Permission denied'
+  invoke-static v6, v1, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-static Ljava/lang/System;->currentTimeMillis()J
+  sget-wide v3, La/o50;->a J
+  sget-object v6, La/o50;->a La/v50;
+  const-string '请不要禁止Scene连接网络!\nDo not deny Scene access to the network!'
+  invoke-interface v6, v1, La/v50;->c(Ljava/lang/String;)V
+  invoke-static Ljava/lang/System;->currentTimeMillis()J
+  sput-wide v1, La/o50;->a J
+  invoke-interface v7, v0, La/s50;->d(Ljava/nio/channels/SocketChannel;)V
+
+=== k0(La/u52;)Ljava/lang/Object;
+  iget v1, v0, La/y30;->a I
+  iput v1, v0, La/y30;->a I
+  invoke-direct v0, v10, v11, La/y30;-><init>(La/o50; La/u52;)V
+  iget-object v11, v0, La/y30;->a Ljava/lang/Object;
+  invoke-static La/k62;->c()Ljava/lang/Object;
+  iget v2, v0, La/y30;->a I
+  iget-object v1, v0, La/y30;->c Ljava/lang/Object;
+  iget-object v0, v0, La/y30;->b Ljava/lang/Object;
+  invoke-static v11, La/a42;->b(Ljava/lang/Object;)V
+  const-string "call to 'resume' before 'invoke' with coroutine"
+  invoke-direct v11, v0, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+  invoke-static v11, La/a42;->b(Ljava/lang/Object;)V
+  invoke-direct v11, Ljava/util/ArrayList;-><init>()V
+  invoke-static v4, v5, La/m62;->f(J)Ljava/lang/Long;
+  iput-object v10, v0, La/y30;->b Ljava/lang/Object;
+  iput-object v11, v0, La/y30;->c Ljava/lang/Object;
+  iput v3, v0, La/y30;->a I
+  const-string 'cpu-cycles'
+  const-string ''
+  invoke-virtual v10, v4, v5, v2, v0, La/o50;->i1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+  invoke-interface v4, Ljava/lang/CharSequence;->length()I
+  const-string 'error'
+  invoke-static v4, v11, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  const-string '\n'
+  invoke-static/range v4 ... v9, La/wb2;->c0(Ljava/lang/CharSequence; [Ljava/lang/String; Z I I Ljava/lang/Object;)Ljava/util/List;
+  invoke-interface v11, Ljava/util/List;->iterator()Ljava/util/Iterator;
+  invoke-interface v11, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v11, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  invoke-static v0, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+  invoke-static v0, La/m62;->e(I)Ljava/lang/Integer;
+  invoke-virtual v1, v0, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+=== k1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long;)Ljava/lang/String;
+  const-string 'api'
+  invoke-static v5, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'content'
+  invoke-static v6, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v7, Ljava/lang/Long;->longValue()J
+  invoke-static Landroid/os/Looper;->myLooper()Landroid/os/Looper;
+  sget-object v1, La/o50;->a Landroid/os/Looper;
+  invoke-static v0, v1, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-direct v0, Ljava/lang/StringBuilder;-><init>()V
+  const-string '在主线程上执行耗时调用！'
+  invoke-virtual v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, v5, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  const-string '@Scene'
+  invoke-static v1, v0, Landroid/util/Log;->e(Ljava/lang/String; Ljava/lang/String;)I
+  invoke-direct v0, v5, v6, v7, v1, La/x40;-><init>(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)V
+  invoke-static v1, v0, v5, v1, La/gc2;->f(La/e62; La/d82; I Ljava/lang/Object;)Ljava/lang/Object;
+
+=== l0(Ljava/nio/channels/SocketChannel;)La/u50;
+  invoke-direct v0, v2, La/a40;-><init>(Ljava/nio/channels/SocketChannel;)V
+
+=== m0()Ljava/lang/String;
+  const-string 'daemon-version'
+  const-string ''
+  invoke-virtual v4, v0, v1, v2, v3, La/o50;->B0(Ljava/lang/String; Ljava/lang/String; J)Ljava/lang/String;
+  invoke-interface v0, Ljava/lang/CharSequence;->length()I
+  const-string 'error'
+  invoke-static v0, v1, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+
+=== m1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/String;)[B
+  invoke-direct v0, Ljava/lang/StringBuilder;-><init>()V
+  invoke-static v4, v1, v2, La/wb2;->W(Ljava/lang/String; I C)Ljava/lang/String;
+  invoke-virtual v0, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-static v5, v4, v2, La/wb2;->W(Ljava/lang/String; I C)Ljava/lang/String;
+  invoke-virtual v0, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, v6, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-direct v5, Ljava/lang/StringBuilder;-><init>()V
+  const-string '@Api:'
+  invoke-virtual v5, v6, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v5, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v5, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-virtual v3, v4, La/o50;->X(Ljava/lang/String;)[B
+
+=== n0()La/o30;
+  invoke-static v0, v1, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+  const-string 'device-id'
+  const-string ''
+  invoke-virtual v4, v1, v2, v0, La/o50;->k1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long;)Ljava/lang/String;
+  invoke-interface v0, Ljava/lang/CharSequence;->length()I
+  const-string 'error'
+  invoke-static v0, v1, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-direct v1, v0, La/o30;-><init>(Ljava/lang/String;)V
+
+=== n1(La/s50; Ljava/util/ArrayList;)V
+  invoke-virtual v10, Ljava/util/ArrayList;->size()I
+  sget-object v2, La/ze2;->a La/ze2;
+  invoke-static La/ie2;->b()La/gd2;
+  invoke-direct v5, v10, v9, v0, La/y40;-><init>(Ljava/util/ArrayList; La/s50; La/u52;)V
+  invoke-static/range v2 ... v7, La/gc2;->d(La/od2; La/e62; La/rd2; La/d82; I Ljava/lang/Object;)La/if2;
+
+=== o0(La/u52;)Ljava/lang/Object;
+  iget v1, v0, La/b40;->a I
+  iput v1, v0, La/b40;->a I
+  invoke-direct v0, v8, v9, La/b40;-><init>(La/o50; La/u52;)V
+  iget-object v9, v5, La/b40;->a Ljava/lang/Object;
+  invoke-static La/k62;->c()Ljava/lang/Object;
+  iget v1, v5, La/b40;->a I
+  iget-object v0, v5, La/b40;->b Ljava/lang/Object;
+  invoke-static v9, La/a42;->b(Ljava/lang/Object;)V
+  const-string "call to 'resume' before 'invoke' with coroutine"
+  invoke-direct v9, v0, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+  invoke-static v9, La/a42;->b(Ljava/lang/Object;)V
+  iput-object v8, v5, La/b40;->b Ljava/lang/Object;
+  iput v2, v5, La/b40;->a I
+  const-string 'focused-activity'
+  const-string ''
+  invoke-static/range v1 ... v7, La/o50;->j1(La/o50; Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52; I Ljava/lang/Object;)Ljava/lang/Object;
+
+=== o1(Ljava/lang/Object; Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+  iget v3, v2, La/z40;->a I
+  iput v3, v2, La/z40;->a I
+  invoke-direct v2, v0, v1, La/z40;-><init>(La/o50; La/u52;)V
+  iget-object v1, v12, La/z40;->a Ljava/lang/Object;
+  invoke-static La/k62;->c()Ljava/lang/Object;
+  iget v2, v12, La/z40;->a I
+  iget-object v2, v12, La/z40;->h Ljava/lang/Object;
+  iget-object v3, v12, La/z40;->g Ljava/lang/Object;
+  iget-object v4, v12, La/z40;->f Ljava/lang/Object;
+  iget-object v4, v12, La/z40;->e Ljava/lang/Object;
+  iget-object v5, v12, La/z40;->d Ljava/lang/Object;
+  iget-object v6, v12, La/z40;->c Ljava/lang/Object;
+  iget-object v6, v12, La/z40;->b Ljava/lang/Object;
+  invoke-static v1, La/a42;->b(Ljava/lang/Object;)V
+  const-string "call to 'resume' before 'invoke' with coroutine"
+  invoke-direct v1, v2, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+  iget-object v2, v12, La/z40;->h Ljava/lang/Object;
+  iget-object v3, v12, La/z40;->g Ljava/lang/Object;
+  iget-object v4, v12, La/z40;->f Ljava/lang/Object;
+  iget-object v4, v12, La/z40;->e Ljava/lang/Object;
+  iget-object v5, v12, La/z40;->d Ljava/lang/Object;
+  iget-object v6, v12, La/z40;->c Ljava/lang/Object;
+  iget-object v6, v12, La/z40;->b Ljava/lang/Object;
+  invoke-static v1, La/a42;->b(Ljava/lang/Object;)V
+  invoke-static v1, La/a42;->b(Ljava/lang/Object;)V
+  sget-object v4, La/d60;->a La/d60;
+  invoke-virtual v4, La/d60;->a()Ljava/lang/String;
+  invoke-direct v7, La/g92;-><init>()V
+  iput-object v2, v7, La/g92;->a Ljava/lang/Object;
+  invoke-virtual/range v25, Ljava/lang/Long;->longValue()J
+  invoke-static/range v25, La/y82;->b(Ljava/lang/Object;)V
+  invoke-virtual/range v25, Ljava/lang/Long;->longValue()J
+  invoke-direct/range v1 ... v7, La/b50;-><init>(La/g92; Ljava/lang/String; Ljava/lang/Object; Ljava/lang/String; Ljava/lang/String; La/u52;)V
+  iput-object v0, v12, La/z40;->b Ljava/lang/Object;
+  iput-object v8, v12, La/z40;->c Ljava/lang/Object;
+  iput-object v9, v12, La/z40;->d Ljava/lang/Object;
+  iput-object v10, v12, La/z40;->e Ljava/lang/Object;
+  iput-object v11, v12, La/z40;->f Ljava/lang/Object;
+  iput-object v15, v12, La/z40;->g Ljava/lang/Object;
+  iput-object v14, v12, La/z40;->h Ljava/lang/Object;
+  iput v1, v12, La/z40;->a I
+  invoke-static v1, v2, v3, v12, La/og2;->c(J La/d82; La/u52;)Ljava/lang/Object;
+  const-string 'error'
+  iput-object v0, v12, La/z40;->b Ljava/lang/Object;
+  iput-object v8, v12, La/z40;->c Ljava/lang/Object;
+  iput-object v9, v12, La/z40;->d Ljava/lang/Object;
+  iput-object v10, v12, La/z40;->e Ljava/lang/Object;
+  iput-object v11, v12, La/z40;->f Ljava/lang/Object;
+  iput-object v15, v12, La/z40;->g Ljava/lang/Object;
+  iput-object v14, v12, La/z40;->h Ljava/lang/Object;
+  iput v3, v12, La/z40;->a I
+  invoke-static v12, La/j62;->b(La/u52;)La/u52;
+  invoke-direct v2, v3, v4, La/mc2;-><init>(La/u52; I)V
+  invoke-virtual v2, La/mc2;->B()V
+  iput-object v2, v14, La/g92;->a Ljava/lang/Object;
+  sget-object v3, La/o50;->a La/o50;
+  invoke-static v3, La/o50;->y(La/o50;)Ljava/util/concurrent/ConcurrentHashMap;
+  invoke-direct v4, v2, La/c50;-><init>(La/lc2;)V
+  invoke-interface v3, v15, v4, Ljava/util/Map;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;
+  sget-object v1, La/o50;->a La/o50;
+  invoke-static v1, v15, v9, v10, La/o50;->L(La/o50; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String;)[B
+  invoke-static v1, v3, v4, La/o50;->N(La/o50; La/f60; [B)V
+  sget-object v1, La/o50;->a La/o50;
+  invoke-static v1, v15, v9, v10, La/o50;->L(La/o50; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String;)[B
+  invoke-static v1, v3, v4, La/o50;->O(La/o50; Ljava/nio/channels/SocketChannel; [B)V
+  invoke-virtual v2, La/mc2;->z()Ljava/lang/Object;
+  invoke-static La/k62;->c()Ljava/lang/Object;
+  invoke-static v12, La/s62;->c(La/u52;)V
+  iget-object v2, v2, La/g92;->a Ljava/lang/Object;
+  invoke-static v2, La/y82;->b(Ljava/lang/Object;)V
+  invoke-interface v2, La/lc2;->t()Z
+  invoke-virtual v6, v5, v10, La/o50;->y1(Ljava/lang/String; Ljava/lang/String;)V
+  sget-object v2, La/o50;->a Ljava/util/concurrent/ConcurrentHashMap;
+  invoke-virtual v2, v3, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+=== p0(Ljava/lang/String;)Ljava/lang/String;
+  invoke-direct v0, Ljava/lang/StringBuilder;-><init>()V
+  const-string 'http://127.0.0.1:'
+  invoke-virtual v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  sget-object v1, La/o50;->b Ljava/lang/String;
+  invoke-virtual v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, v1, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+  invoke-virtual v0, v3, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+=== p1(La/f60; [B)V
+  invoke-static v2, La/e60;->b(I)[B
+  invoke-static v2, v3, v0, v3, v1, Ljava/lang/System;->arraycopy(Ljava/lang/Object; I Ljava/lang/Object; I I)V
+  invoke-static v9, v3, v0, v1, v2, Ljava/lang/System;->arraycopy(Ljava/lang/Object; I Ljava/lang/Object; I I)V
+  invoke-static La/ie2;->b()La/gd2;
+  invoke-static v9, La/pd2;->a(La/e62;)La/od2;
+  invoke-direct v4, v8, v0, v9, La/e50;-><init>(La/f60; [B La/u52;)V
+  invoke-static/range v1 ... v6, La/gc2;->d(La/od2; La/e62; La/rd2; La/d82; I Ljava/lang/Object;)La/if2;
+  invoke-virtual v8, Ljava/lang/Exception;->printStackTrace()V
+
+=== q0(Ljava/lang/String; La/u52;)Ljava/lang/Object;
+  iget v1, v0, La/c40;->a I
+  iput v1, v0, La/c40;->a I
+  invoke-direct v0, v6, v8, La/c40;-><init>(La/o50; La/u52;)V
+  iget-object v8, v0, La/c40;->a Ljava/lang/Object;
+  invoke-static La/k62;->c()Ljava/lang/Object;
+  iget v2, v0, La/c40;->a I
+  iget-object v7, v0, La/c40;->c Ljava/lang/Object;
+  iget-object v7, v0, La/c40;->b Ljava/lang/Object;
+  invoke-static v8, La/a42;->b(Ljava/lang/Object;)V
+  const-string "call to 'resume' before 'invoke' with coroutine"
+  invoke-direct v7, v8, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+  invoke-static v8, La/a42;->b(Ljava/lang/Object;)V
+  invoke-static v4, v5, La/m62;->f(J)Ljava/lang/Long;
+  iput-object v6, v0, La/c40;->b Ljava/lang/Object;
+  iput-object v7, v0, La/c40;->c Ljava/lang/Object;
+  iput v3, v0, La/c40;->a I
+  const-string 'get-kernel-prop'
+  invoke-virtual v6, v2, v7, v8, v0, La/o50;->i1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+  invoke-static v8, La/wb2;->q0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+  invoke-virtual v7, Ljava/lang/Object;->toString()Ljava/lang/String;
+  const-string 'null cannot be cast to non-null type kotlin.CharSequence'
+  invoke-direct v7, v8, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+=== q1(Ljava/nio/channels/SocketChannel; [B)V
+  invoke-virtual v7, v9, La/o50;->r1([B)Ljava/nio/ByteBuffer;
+  invoke-static La/ie2;->b()La/gd2;
+  invoke-static v0, La/pd2;->a(La/e62;)La/od2;
+  invoke-direct v4, v8, v9, v0, La/d50;-><init>(Ljava/nio/channels/SocketChannel; Ljava/nio/ByteBuffer; La/u52;)V
+  invoke-static/range v1 ... v6, La/gc2;->d(La/od2; La/e62; La/rd2; La/d82; I Ljava/lang/Object;)La/if2;
+  invoke-virtual v8, Ljava/lang/Exception;->printStackTrace()V
+
+=== r0([Ljava/lang/String; La/u52;)Ljava/lang/Object;
+  iget v1, v0, La/d40;->a I
+  iput v1, v0, La/d40;->a I
+  invoke-direct v0, v13, v15, La/d40;-><init>(La/o50; La/u52;)V
+  iget-object v15, v0, La/d40;->a Ljava/lang/Object;
+  invoke-static La/k62;->c()Ljava/lang/Object;
+  iget v2, v0, La/d40;->a I
+  iget-object v14, v0, La/d40;->c Ljava/lang/Object;
+  iget-object v0, v0, La/d40;->b Ljava/lang/Object;
+  invoke-static v15, La/a42;->b(Ljava/lang/Object;)V
+  const-string "call to 'resume' before 'invoke' with coroutine"
+  invoke-direct v14, v15, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+  invoke-static v15, La/a42;->b(Ljava/lang/Object;)V
+  const-string '\n'
+  invoke-static/range v4 ... v12, La/n42;->x([Ljava/lang/Object; Ljava/lang/CharSequence; Ljava/lang/CharSequence; Ljava/lang/CharSequence; I Ljava/lang/CharSequence; La/z72; I Ljava/lang/Object;)Ljava/lang/String;
+  invoke-static v4, v5, La/m62;->f(J)Ljava/lang/Long;
+  iput-object v13, v0, La/d40;->b Ljava/lang/Object;
+  iput-object v14, v0, La/d40;->c Ljava/lang/Object;
+  iput v3, v0, La/d40;->a I
+  const-string 'get-kernel-props'
+  invoke-virtual v13, v3, v15, v2, v0, La/o50;->i1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+  invoke-static v15, La/wb2;->q0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+  invoke-virtual v15, Ljava/lang/Object;->toString()Ljava/lang/String;
+  invoke-direct v0, v14, Ljava/util/ArrayList;-><init>(I)V
+  invoke-direct v1, v15, La/l30;-><init>(Ljava/lang/String;)V
+  invoke-virtual v1, La/l30;->g()I
+  invoke-virtual v1, v2, La/l30;->f(I)Z
+  invoke-virtual v1, v2, La/l30;->e(I)Ljava/lang/String;
+  invoke-virtual v0, v3, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+  invoke-interface v0, v14, Ljava/util/Collection;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+  const-string 'null cannot be cast to non-null type kotlin.Array<T>'
+  invoke-direct v14, v15, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+  const-string 'null cannot be cast to non-null type kotlin.CharSequence'
+  invoke-direct v14, v15, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+=== r1([B)Ljava/nio/ByteBuffer;
+  invoke-static v0, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
+  invoke-static v1, La/e60;->b(I)[B
+  invoke-virtual v0, v1, Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;
+  invoke-virtual v0, v3, Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;
+  invoke-virtual v3, Ljava/nio/ByteBuffer;->flip()Ljava/nio/Buffer;
+  const-string 'buffer'
+  invoke-static v3, v0, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+
+=== s0()Ljava/nio/channels/SocketChannel;
+  sget-object v0, La/o50;->a Ljava/util/ArrayList;
+  invoke-interface v0, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+  invoke-interface v0, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v0, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  invoke-virtual v2, Ljava/nio/channels/SocketChannel;->isConnected()Z
+
+=== s1(Ljava/lang/Object; La/s50;)V
+  invoke-direct v0, v2, v3, La/h50;-><init>(Ljava/lang/Object; La/s50;)V
+  invoke-virtual v0, Ljava/lang/Thread;->start()V
+
+=== t0()Z
+  invoke-virtual v2, La/o50;->s0()Ljava/nio/channels/SocketChannel;
+  sget-object v0, La/o50;->a La/f60;
+  invoke-virtual v0, La/f60;->c()Z
+  sget-object v0, La/o50;->a La/w30;
+  sget-object v1, La/w30;->c La/w30;
+  sget-boolean v0, La/o50;->e Z
+
+=== t1(Z)Z
+  sget-object v0, La/o50;->a Ljava/lang/String;
+  invoke-interface v0, Ljava/lang/CharSequence;->length()I
+  const-string 'Scene'
+  const-string '启动流程错误，在启动Daemon进程前未设置Daemon程序文件路径'
+  invoke-static v10, v0, Landroid/util/Log;->e(Ljava/lang/String; Ljava/lang/String;)I
+  sget-object v0, La/w30;->b La/w30;
+  sput-object v0, La/o50;->a La/w30;
+  invoke-virtual v9, v3, v4, La/o50;->C1(J)Z
+  sget-object v3, La/o50;->a La/w30;
+  sget-object v4, La/w30;->c La/w30;
+  invoke-static v2, La/k70;->f(Z)Ljava/lang/String;
+  const-string 'xsu'
+  invoke-static v3, v4, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  const-string 'sh '
+  invoke-direct v10, Ljava/lang/StringBuilder;-><init>()V
+  invoke-virtual v10, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  sget-object v3, La/o50;->a Ljava/lang/String;
+  invoke-virtual v10, v3, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v10, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-static v10, La/k70;->k(Ljava/lang/String;)Ljava/lang/Process;
+  invoke-static v2, La/k70;->f(Z)Ljava/lang/String;
+  const-string 'mqsas'
+  invoke-static v3, v5, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v10, La/o50;->a Ljava/lang/String;
+  invoke-static v10, La/k70;->h(Ljava/lang/String;)Ljava/lang/Process;
+  invoke-static La/k70;->g()Ljava/lang/Process;
+  invoke-virtual v3, Ljava/lang/Process;->getOutputStream()Ljava/io/OutputStream;
+  sget-boolean v6, La/o50;->a Z
+  const-string '(this as java.lang.String).getBytes(charset)'
+  const-string 'killall scene-daemon\n'
+  sget-object v6, La/ua2;->a Ljava/nio/charset/Charset;
+  invoke-virtual v10, v6, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+  invoke-static v10, v7, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v5, v10, Ljava/io/OutputStream;->write([B)V
+  invoke-direct v10, Ljava/lang/StringBuilder;-><init>()V
+  invoke-virtual v10, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  sget-object v4, La/o50;->a Ljava/lang/String;
+  invoke-virtual v10, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  const-string " 2>&1\nsleep 0.3;echo -n 'PID:';pidof scene-daemon;\nexit 0\nexti 0\n"
+  invoke-virtual v10, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v10, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  sget-object v4, La/ua2;->a Ljava/nio/charset/Charset;
+  invoke-virtual v10, v4, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+  invoke-static v10, v7, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v5, v10, Ljava/io/OutputStream;->write([B)V
+  invoke-virtual v5, Ljava/io/OutputStream;->flush()V
+  invoke-virtual v5, Ljava/io/OutputStream;->close()V
+  const-string 'null cannot be cast to non-null type java.lang.String'
+  invoke-direct v10, v3, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+  sget v3, Landroid/os/Build$VERSION;->SDK_INT I
+  sget-object v3, Ljava/util/concurrent/TimeUnit;->SECONDS Ljava/util/concurrent/TimeUnit;
+  invoke-virtual v10, v5, v6, v3, Ljava/lang/Process;->waitFor(J Ljava/util/concurrent/TimeUnit;)Z
+  invoke-virtual v10, Ljava/lang/Process;->waitFor()I
+  sget v3, Landroid/os/Build$VERSION;->SDK_INT I
+  invoke-virtual v10, Ljava/lang/Process;->isAlive()Z
+  invoke-virtual v10, Ljava/lang/Process;->getInputStream()Ljava/io/InputStream;
+  invoke-direct v3, v4, Ljava/io/InputStreamReader;-><init>(Ljava/io/InputStream;)V
+  invoke-static v3, La/m72;->e(Ljava/io/Reader;)Ljava/lang/String;
+  const-string 'wait timeout'
+  invoke-virtual v10, Ljava/lang/Process;->getInputStream()Ljava/io/InputStream;
+  invoke-direct v3, v4, Ljava/io/InputStreamReader;-><init>(Ljava/io/InputStream;)V
+  sput-object v3, La/o50;->g Ljava/lang/String;
+  sput-boolean v2, La/o50;->a Z
+  const-string 'Scene-Daemon OK'
+  invoke-static v3, v4, v2, v5, v0, La/wb2;->B(Ljava/lang/CharSequence; Ljava/lang/CharSequence; Z I Ljava/lang/Object;)Z
+  sget-object v3, La/o50;->g Ljava/lang/String;
+  const-string 'PID:[0-9]+'
+  invoke-direct v4, v5, La/gb2;-><init>(Ljava/lang/String;)V
+  invoke-virtual v4, v3, La/gb2;->a(Ljava/lang/CharSequence;)Z
+  sget-object v3, La/w30;->c La/w30;
+  sput-object v3, La/o50;->a La/w30;
+  invoke-static v9, v3, v4, v1, v0, La/o50;->D1(La/o50; J I Ljava/lang/Object;)Z
+  invoke-virtual v10, Ljava/lang/Process;->destroy()V
+  sget-object v5, La/o50;->a La/w30;
+  sget-object v6, La/w30;->b La/w30;
+  invoke-virtual v9, v3, v4, La/o50;->C1(J)Z
+  invoke-virtual v10, Ljava/lang/Process;->destroy()V
+  sget-object v0, La/o50;->a La/v50;
+  const-string '无法启动scene-daemon\nUnable to start scene-daemon'
+  invoke-interface v0, v3, La/v50;->c(Ljava/lang/String;)V
+  invoke-virtual v10, Ljava/lang/Process;->destroy()V
+  sget-object v10, La/w30;->d La/w30;
+  sput-object v10, La/o50;->a La/w30;
+  invoke-virtual v0, Ljava/lang/Process;->destroy()V
+  sget-object v10, La/o50;->a La/w30;
+  sget-object v0, La/w30;->c La/w30;
+  invoke-virtual v0, Ljava/lang/Process;->destroy()V
+
+=== u0()Ljava/lang/String;
+  sget-object v0, La/o50;->g Ljava/lang/String;
+
+=== v0(Ljava/lang/String; La/u52;)Ljava/lang/Object;
+  const-string 'surface-view-size'
+  invoke-static/range v0 ... v6, La/o50;->j1(La/o50; Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52; I Ljava/lang/Object;)Ljava/lang/Object;
+
+=== v1(Ljava/lang/String; La/u52;)Ljava/lang/Object;
+  iget v1, v0, La/i50;->a I
+  iput v1, v0, La/i50;->a I
+  invoke-direct v0, v10, v12, La/i50;-><init>(La/o50; La/u52;)V
+  iget-object v12, v0, La/i50;->a Ljava/lang/Object;
+  invoke-static La/k62;->c()Ljava/lang/Object;
+  iget v2, v0, La/i50;->a I
+  const-string 'root'
+  const-string 'adb'
+  iget-object v11, v0, La/i50;->c Ljava/lang/Object;
+  iget-object v11, v0, La/i50;->b Ljava/lang/Object;
+  invoke-static v12, La/a42;->b(Ljava/lang/Object;)V
+  const-string "call to 'resume' before 'invoke' with coroutine"
+  invoke-direct v11, v12, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+  iget-object v11, v0, La/i50;->d Ljava/lang/Object;
+  iget-object v11, v0, La/i50;->c Ljava/lang/Object;
+  iget-object v11, v0, La/i50;->b Ljava/lang/Object;
+  invoke-static v12, La/a42;->b(Ljava/lang/Object;)V
+  iget-object v11, v0, La/i50;->c Ljava/lang/Object;
+  iget-object v2, v0, La/i50;->b Ljava/lang/Object;
+  invoke-static v12, La/a42;->b(Ljava/lang/Object;)V
+  iget-object v11, v0, La/i50;->c Ljava/lang/Object;
+  iget-object v2, v0, La/i50;->b Ljava/lang/Object;
+  invoke-static v12, La/a42;->b(Ljava/lang/Object;)V
+  invoke-static v12, La/a42;->b(Ljava/lang/Object;)V
+  sget-boolean v12, La/o50;->a Z
+  sget-object v12, La/o50;->a La/w30;
+  sget-object v2, La/w30;->a La/w30;
+  iput-object v10, v0, La/i50;->b Ljava/lang/Object;
+  iput-object v11, v0, La/i50;->c Ljava/lang/Object;
+  iput v8, v0, La/i50;->a I
+  invoke-virtual v10, v11, v0, La/o50;->B1(Ljava/lang/String; La/u52;)Ljava/lang/Object;
+  invoke-virtual v12, Ljava/lang/Boolean;->booleanValue()Z
+  invoke-static v8, La/m62;->a(Z)Ljava/lang/Boolean;
+  invoke-virtual v11, Ljava/lang/String;->hashCode()I
+  invoke-virtual v11, v3, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  iput-object v2, v0, La/i50;->b Ljava/lang/Object;
+  iput-object v11, v0, La/i50;->c Ljava/lang/Object;
+  iput v7, v0, La/i50;->a I
+  invoke-virtual v2, v0, La/o50;->A1(La/u52;)Ljava/lang/Object;
+  invoke-static v12, v4, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-virtual v2, La/o50;->c0()V
+  invoke-static v12, v3, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-virtual v2, v3, La/o50;->t1(Z)Z
+  iput-object v2, v0, La/i50;->b Ljava/lang/Object;
+  iput-object v11, v0, La/i50;->c Ljava/lang/Object;
+  iput-object v12, v0, La/i50;->d Ljava/lang/Object;
+  iput v6, v0, La/i50;->a I
+  invoke-virtual v2, v11, v0, La/o50;->B1(Ljava/lang/String; La/u52;)Ljava/lang/Object;
+  invoke-virtual v12, Ljava/lang/Boolean;->booleanValue()Z
+  invoke-virtual v11, v4, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+  iput-object v2, v0, La/i50;->b Ljava/lang/Object;
+  iput-object v11, v0, La/i50;->c Ljava/lang/Object;
+  iput v5, v0, La/i50;->a I
+  invoke-virtual v2, v11, v0, La/o50;->B1(Ljava/lang/String; La/u52;)Ljava/lang/Object;
+  invoke-virtual v12, Ljava/lang/Boolean;->booleanValue()Z
+  invoke-static v8, La/m62;->a(Z)Ljava/lang/Boolean;
+
+=== w0(Ljava/lang/String; Ljava/lang/Double; La/u52;)Ljava/lang/Object;
+  iget v1, v0, La/e40;->a I
+  iput v1, v0, La/e40;->a I
+  invoke-direct v0, v6, v9, La/e40;-><init>(La/o50; La/u52;)V
+  iget-object v9, v0, La/e40;->a Ljava/lang/Object;
+  invoke-static La/k62;->c()Ljava/lang/Object;
+  iget v2, v0, La/e40;->a I
+  iget-object v7, v0, La/e40;->d Ljava/lang/Object;
+  iget-object v7, v0, La/e40;->c Ljava/lang/Object;
+  iget-object v7, v0, La/e40;->b Ljava/lang/Object;
+  invoke-static v9, La/a42;->b(Ljava/lang/Object;)V
+  const-string "call to 'resume' before 'invoke' with coroutine"
+  invoke-direct v7, v8, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+  invoke-static v9, La/a42;->b(Ljava/lang/Object;)V
+  invoke-static v4, v5, La/m62;->f(J)Ljava/lang/Long;
+  iput-object v6, v0, La/e40;->b Ljava/lang/Object;
+  iput-object v7, v0, La/e40;->c Ljava/lang/Object;
+  iput-object v8, v0, La/e40;->d Ljava/lang/Object;
+  iput v3, v0, La/e40;->a I
+  const-string 'temperature'
+  invoke-virtual v6, v2, v7, v9, v0, La/o50;->i1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+  invoke-static v9, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+  invoke-static v7, La/m62;->e(I)Ljava/lang/Integer;
+  invoke-virtual v7, Ljava/lang/Integer;->intValue()I
+  invoke-virtual v7, Ljava/lang/Integer;->intValue()I
+  invoke-virtual v8, Ljava/lang/Double;->doubleValue()D
+  invoke-static v7, v8, La/m62;->c(D)Ljava/lang/Double;
+
+=== w1(Z)V
+  sput-boolean v8, La/o50;->d Z
+  invoke-static La/ie2;->b()La/gd2;
+  invoke-static v0, La/pd2;->a(La/e62;)La/od2;
+  invoke-direct v4, v8, v0, La/j50;-><init>(Z La/u52;)V
+  invoke-static/range v1 ... v6, La/gc2;->d(La/od2; La/e62; La/rd2; La/d82; I Ljava/lang/Object;)La/if2;
+
+=== x1(Ljava/lang/String; Ljava/lang/String;)Z
+  const-string 'path'
+  invoke-static v4, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  const-string 'text'
+  invoke-static v5, v1, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-direct v2, La/o30;-><init>()V
+  invoke-virtual v2, v0, v4, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  invoke-virtual v2, v1, v5, La/o30;->x(Ljava/lang/String; Ljava/lang/Object;)La/o30;
+  sget-object v4, La/f42;->a La/f42;
+  invoke-virtual v2, La/o30;->toString()Ljava/lang/String;
+  const-string 'JSONObject().apply {\n   …ext)\n        }.toString()'
+  invoke-static v4, v5, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-static v0, v1, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+  const-string 'text-write'
+  invoke-virtual v3, v0, v4, v5, La/o50;->k1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long;)Ljava/lang/String;
+  const-string 'true'
+  invoke-static v4, v5, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+
+=== y0(I La/u52;)Ljava/lang/Object;
+  iget v1, v0, La/f40;->a I
+  iput v1, v0, La/f40;->a I
+  invoke-direct v0, v6, v8, La/f40;-><init>(La/o50; La/u52;)V
+  iget-object v8, v0, La/f40;->a Ljava/lang/Object;
+  invoke-static La/k62;->c()Ljava/lang/Object;
+  iget v2, v0, La/f40;->a I
+  iget v7, v0, La/f40;->b I
+  iget-object v7, v0, La/f40;->b Ljava/lang/Object;
+  invoke-static v8, La/a42;->b(Ljava/lang/Object;)V
+  const-string "call to 'resume' before 'invoke' with coroutine"
+  invoke-direct v7, v8, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+  invoke-static v8, La/a42;->b(Ljava/lang/Object;)V
+  invoke-static v7, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+  invoke-static v4, v5, La/m62;->f(J)Ljava/lang/Long;
+  iput-object v6, v0, La/f40;->b Ljava/lang/Object;
+  iput v7, v0, La/f40;->b I
+  iput v3, v0, La/f40;->a I
+  const-string 'get-threads'
+  invoke-virtual v6, v7, v8, v2, v0, La/o50;->i1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+  invoke-interface v8, Ljava/lang/CharSequence;->length()I
+  const-string 'error'
+  invoke-static v8, v7, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-direct v7, v8, La/l30;-><init>(Ljava/lang/String;)V
+
+=== y1(Ljava/lang/String; Ljava/lang/String;)V
+  invoke-direct v13, Ljava/lang/StringBuilder;-><init>()V
+  const-string 'api:'
+  invoke-virtual v13, v0, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v13, v12, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v13, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  const-string '@Scene'
+  invoke-static v13, v12, Landroid/util/Log;->e(Ljava/lang/String; Ljava/lang/String;)I
+  sget v12, La/o50;->f I
+  sput v0, La/o50;->f I
+  sget-object v12, La/o50;->a Ljava/util/ArrayList;
+  invoke-virtual v12, Ljava/util/ArrayList;->size()I
+  invoke-virtual v12, v0, v13, Ljava/util/ArrayList;->subList(I I)Ljava/util/List;
+  const-string 'connectList.subList(0, connectList.size)'
+  invoke-static v12, v13, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-interface v12, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+  invoke-interface v12, Ljava/util/Iterator;->hasNext()Z
+  invoke-interface v12, Ljava/util/Iterator;->next()Ljava/lang/Object;
+  invoke-virtual v13, Ljava/nio/channels/SocketChannel;->close()V
+  invoke-static Ljava/lang/Thread;->activeCount()I
+  sget-object v1, La/o50;->a Ljava/util/concurrent/ConcurrentHashMap;
+  invoke-virtual v1, Ljava/util/concurrent/ConcurrentHashMap;->size()I
+  invoke-static Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+  const-string 'current'
+  invoke-static v3, v4, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-virtual v3, Ljava/lang/Thread;->getThreadGroup()Ljava/lang/ThreadGroup;
+  invoke-virtual v3, v2, Ljava/lang/ThreadGroup;->enumerate([Ljava/lang/Thread;)I
+  invoke-direct v3, Ljava/lang/StringBuilder;-><init>()V
+  invoke-virtual v8, Ljava/lang/Thread;->getState()Ljava/lang/Thread$State;
+  sget-object v10, Ljava/lang/Thread$State;->BLOCKED Ljava/lang/Thread$State;
+  invoke-virtual v8, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+  invoke-virtual v9, Ljava/lang/Class;->getName()Ljava/lang/String;
+  const-string 'kotlinx.coroutines.scheduling.CoroutineScheduler$Worker'
+  invoke-static v9, v10, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-virtual v8, Ljava/lang/Thread;->getName()Ljava/lang/String;
+  const-string 'main'
+  invoke-static v9, v10, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-virtual v8, Ljava/lang/Thread;->getName()Ljava/lang/String;
+  invoke-virtual v3, v7, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  const-string ','
+  invoke-virtual v3, v7, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  sget v0, La/o50;->f I
+  sput v0, La/o50;->f I
+  invoke-direct v0, Ljava/lang/StringBuilder;-><init>()V
+  const-string '出现阻塞，线程数:'
+  invoke-virtual v0, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, v12, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+  const-string '，挂起任务:'
+  invoke-virtual v0, v12, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, v1, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+  const-string '，阻塞协程:'
+  invoke-virtual v0, v12, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, v6, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+  const-string '，阻塞线程:'
+  invoke-virtual v0, v12, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, v5, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+  invoke-virtual v0, v12, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+  invoke-virtual v0, v3, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+  invoke-virtual v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-static v13, v12, Landroid/util/Log;->e(Ljava/lang/String; Ljava/lang/String;)I
+  invoke-static Landroid/os/Process;->myPid()I
+  invoke-static v12, Landroid/os/Process;->killProcess(I)V
+  invoke-virtual v11, La/o50;->R()V
+
+=== z0(Ljava/lang/String; La/u52;)Ljava/lang/Object;
+  iget v1, v0, La/g40;->a I
+  iput v1, v0, La/g40;->a I
+  invoke-direct v0, v6, v8, La/g40;-><init>(La/o50; La/u52;)V
+  iget-object v8, v0, La/g40;->a Ljava/lang/Object;
+  invoke-static La/k62;->c()Ljava/lang/Object;
+  iget v2, v0, La/g40;->a I
+  iget-object v7, v0, La/g40;->c Ljava/lang/Object;
+  iget-object v7, v0, La/g40;->b Ljava/lang/Object;
+  invoke-static v8, La/a42;->b(Ljava/lang/Object;)V
+  const-string "call to 'resume' before 'invoke' with coroutine"
+  invoke-direct v7, v8, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+  invoke-static v8, La/a42;->b(Ljava/lang/Object;)V
+  invoke-direct v8, Ljava/lang/StringBuilder;-><init>()V
+  const-string 'pkg:'
+  invoke-virtual v8, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v8, v7, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v8, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-static v4, v5, La/m62;->f(J)Ljava/lang/Long;
+  iput-object v6, v0, La/g40;->b Ljava/lang/Object;
+  iput-object v7, v0, La/g40;->c Ljava/lang/Object;
+  iput v3, v0, La/g40;->a I
+  const-string 'get-threads'
+  invoke-virtual v6, v7, v8, v2, v0, La/o50;->i1(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Long; La/u52;)Ljava/lang/Object;
+  invoke-interface v8, Ljava/lang/CharSequence;->length()I
+  const-string 'error'
+  invoke-static v8, v7, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-direct v7, v8, La/l30;-><init>(Ljava/lang/String;)V
+
+=== z1()V
+  sget-boolean v0, La/o50;->e Z
+  sput-boolean v0, La/o50;->e Z
+  invoke-virtual v7, La/o50;->R()V
+  invoke-static La/ie2;->b()La/gd2;
+  invoke-static v0, La/pd2;->a(La/e62;)La/od2;
+  invoke-direct v4, v0, La/k50;-><init>(La/u52;)V
+  invoke-static/range v1 ... v6, La/gc2;->d(La/od2; La/e62; La/rd2; La/d82; I Ljava/lang/Object;)La/if2;
+
+########## La/xx1;
+  field a J
+  field a La/od2;
+  field a La/yx1;
+  field a Landroid/view/View;
+  field a Ljava/lang/Object;
+  field b I
+  field b Ljava/lang/Object;
+  field b Z
+  field c Ljava/lang/Object;
+  field c Z
+  field d Ljava/lang/Object;
+  field d Z
+  field e Ljava/lang/Object;
+
+=== <init>(La/yx1; Landroid/view/View; La/u52;)V
+  iput-object v1, v0, La/xx1;->a La/yx1;
+  iput-object v2, v0, La/xx1;->a Landroid/view/View;
+  invoke-direct v0, v1, v3, La/w62;-><init>(I La/u52;)V
+
+=== a(Ljava/lang/Object; La/u52;)La/u52;
+  const-string 'completion'
+  invoke-static v5, v0, La/y82;->d(Ljava/lang/Object; Ljava/lang/String;)V
+  iget-object v1, v3, La/xx1;->a La/yx1;
+  iget-object v2, v3, La/xx1;->a Landroid/view/View;
+  invoke-direct v0, v1, v2, v5, La/xx1;-><init>(La/yx1; Landroid/view/View; La/u52;)V
+  iput-object v4, v0, La/xx1;->a La/od2;
+
+=== d(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;
+  invoke-virtual v0, v1, v2, La/xx1;->a(Ljava/lang/Object; La/u52;)La/u52;
+  sget-object v2, La/f42;->a La/f42;
+  invoke-virtual v1, v2, La/xx1;->j(Ljava/lang/Object;)Ljava/lang/Object;
+
+=== j(Ljava/lang/Object;)Ljava/lang/Object;
+  const-string ''
+  invoke-static La/k62;->c()Ljava/lang/Object;
+  iget v0, v1, La/xx1;->b I
+  const-string "call to 'resume' before 'invoke' with coroutine"
+  invoke-direct v0, v2, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+  iget-object v0, v1, La/xx1;->d Ljava/lang/Object;
+  iget-object v0, v1, La/xx1;->c Ljava/lang/Object;
+  iget-object v0, v1, La/xx1;->b Ljava/lang/Object;
+  iget-object v0, v1, La/xx1;->a Ljava/lang/Object;
+  invoke-static/range v29, La/a42;->b(Ljava/lang/Object;)V
+  iget-object v0, v1, La/xx1;->d Ljava/lang/Object;
+  iget-wide v6, v1, La/xx1;->a J
+  iget-object v2, v1, La/xx1;->c Ljava/lang/Object;
+  iget-boolean v4, v1, La/xx1;->d Z
+  iget-boolean v8, v1, La/xx1;->c Z
+  iget-boolean v9, v1, La/xx1;->b Z
+  iget-object v10, v1, La/xx1;->b Ljava/lang/Object;
+  iget-object v11, v1, La/xx1;->a Ljava/lang/Object;
+  invoke-static/range v29, La/a42;->b(Ljava/lang/Object;)V
+  iget-object v0, v1, La/xx1;->d Ljava/lang/Object;
+  iget-wide v6, v1, La/xx1;->a J
+  iget-object v2, v1, La/xx1;->c Ljava/lang/Object;
+  iget-boolean v4, v1, La/xx1;->d Z
+  iget-boolean v8, v1, La/xx1;->c Z
+  iget-boolean v9, v1, La/xx1;->b Z
+  iget-object v10, v1, La/xx1;->b Ljava/lang/Object;
+  iget-object v11, v1, La/xx1;->a Ljava/lang/Object;
+  invoke-static/range v29, La/a42;->b(Ljava/lang/Object;)V
+  iget-object v0, v1, La/xx1;->e Ljava/lang/Object;
+  iget-object v2, v1, La/xx1;->d Ljava/lang/Object;
+  iget-wide v6, v1, La/xx1;->a J
+  iget-object v4, v1, La/xx1;->c Ljava/lang/Object;
+  iget-boolean v8, v1, La/xx1;->d Z
+  iget-boolean v9, v1, La/xx1;->c Z
+  iget-boolean v10, v1, La/xx1;->b Z
+  iget-object v11, v1, La/xx1;->b Ljava/lang/Object;
+  iget-object v12, v1, La/xx1;->a Ljava/lang/Object;
+  invoke-static/range v29, La/a42;->b(Ljava/lang/Object;)V
+  iget-object v0, v1, La/xx1;->d Ljava/lang/Object;
+  iget-wide v6, v1, La/xx1;->a J
+  iget-object v2, v1, La/xx1;->c Ljava/lang/Object;
+  iget-boolean v4, v1, La/xx1;->d Z
+  iget-boolean v8, v1, La/xx1;->c Z
+  iget-boolean v9, v1, La/xx1;->b Z
+  iget-object v10, v1, La/xx1;->b Ljava/lang/Object;
+  iget-object v11, v1, La/xx1;->a Ljava/lang/Object;
+  invoke-static/range v29, La/a42;->b(Ljava/lang/Object;)V
+  iget-object v0, v1, La/xx1;->c Ljava/lang/Object;
+  iget-object v7, v1, La/xx1;->b Ljava/lang/Object;
+  iget-object v8, v1, La/xx1;->a Ljava/lang/Object;
+  invoke-static/range v29, La/a42;->b(Ljava/lang/Object;)V
+  invoke-static/range v29, La/a42;->b(Ljava/lang/Object;)V
+  iget-object v8, v1, La/xx1;->a La/od2;
+  invoke-direct v0, La/g92;-><init>()V
+  sget-object v7, La/pa0;->a La/pa0;
+  invoke-virtual v7, La/pa0;->j()Ljava/lang/String;
+  invoke-interface v7, Ljava/lang/CharSequence;->length()I
+  sget-object v7, La/o50;->a La/o50;
+  iput-object v8, v1, La/xx1;->a Ljava/lang/Object;
+  iput-object v0, v1, La/xx1;->b Ljava/lang/Object;
+  iput-object v0, v1, La/xx1;->c Ljava/lang/Object;
+  iput v4, v1, La/xx1;->b I
+  invoke-virtual v7, v1, La/o50;->o0(La/u52;)Ljava/lang/Object;
+  const-string '/'
+  invoke-static/range v10 ... v15, La/wb2;->c0(Ljava/lang/CharSequence; [Ljava/lang/String; Z I I Ljava/lang/Object;)Ljava/util/List;
+  invoke-static v7, La/b52;->A(Ljava/util/List;)Ljava/lang/Object;
+  iput-object v7, v0, La/g92;->a Ljava/lang/Object;
+  iget-object v0, v8, La/g92;->a Ljava/lang/Object;
+  invoke-interface v0, Ljava/lang/CharSequence;->length()I
+  const-string 'android'
+  iput-object v0, v8, La/g92;->a Ljava/lang/Object;
+  iget-object v7, v1, La/xx1;->a La/yx1;
+  iget-object v7, v7, La/yx1;->a La/iy1;
+  invoke-static v7, La/iy1;->f(La/iy1;)Landroid/content/Context;
+  invoke-direct/range v10 ... v15, La/su0;-><init>(Landroid/content/Context; Z I I La/u82;)V
+  iget-object v7, v8, La/g92;->a Ljava/lang/Object;
+  invoke-virtual v0, v7, La/su0;->j(Ljava/lang/String;)V
+  invoke-direct v0, La/jh0;-><init>()V
+  iget-object v7, v1, La/xx1;->a La/yx1;
+  iget-object v7, v7, La/yx1;->a Landroid/content/Context;
+  invoke-virtual v0, v7, La/jh0;->a(Landroid/content/Context;)Z
+  iget-object v10, v1, La/xx1;->a La/yx1;
+  iget-object v10, v10, La/yx1;->a Landroid/content/Context;
+  invoke-direct v0, v10, La/aj0;-><init>(Landroid/content/Context;)V
+  iget-object v10, v8, La/g92;->a Ljava/lang/Object;
+  invoke-virtual v0, v10, La/aj0;->d(Ljava/lang/String;)Ljava/lang/Boolean;
+  invoke-static v4, La/m62;->a(Z)Ljava/lang/Boolean;
+  invoke-static v0, v10, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  sget-object v0, La/i70;->a La/i70;
+  const-string '/dev/fas_rs/mode'
+  invoke-virtual v0, v11, La/i70;->d(Ljava/lang/String;)Z
+  sget-object v0, La/hz0;->a La/hz0;
+  invoke-virtual v0, La/hz0;->A()Z
+  sget-object v0, La/hz0;->a La/hz0;
+  invoke-virtual v0, La/hz0;->a0()Z
+  sget-object v0, La/h70;->a La/h70;
+  invoke-virtual v0, v11, La/h70;->c(Ljava/lang/String;)Ljava/lang/String;
+  sget-object v0, La/xu0;->a La/tu0;
+  invoke-virtual v0, La/tu0;->d()Ljava/lang/String;
+  invoke-static Ljava/lang/System;->currentTimeMillis()J
+  iget-object v0, v1, La/xx1;->a La/yx1;
+  iget-object v0, v0, La/yx1;->a La/iy1;
+  invoke-static v0, v14, v15, La/iy1;->t(La/iy1; J)V
+  iget-object v0, v1, La/xx1;->a La/yx1;
+  iget-object v0, v0, La/yx1;->a La/iy1;
+  invoke-static v0, v6, La/iy1;->s(La/iy1; I)V
+  iget-object v0, v1, La/xx1;->a La/yx1;
+  iget-object v0, v0, La/yx1;->a Landroid/content/Context;
+  invoke-virtual v0, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+  iget-object v4, v8, La/g92;->a Ljava/lang/Object;
+  invoke-virtual v0, v4, v6, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String; I)Landroid/content/pm/PackageInfo;
+  iget-object v0, v0, Landroid/content/pm/PackageInfo;->versionName Ljava/lang/String;
+  iget-object v0, v1, La/xx1;->a La/yx1;
+  iget-object v5, v0, La/yx1;->a La/iy1;
+  invoke-static v5, La/iy1;->e(La/iy1;)La/py0;
+  iget-object v0, v8, La/g92;->a Ljava/lang/Object;
+  sget-object v0, La/z32;->a La/x32;
+  iget-object v0, v1, La/xx1;->a La/yx1;
+  iget-object v0, v0, La/yx1;->a Landroid/content/Context;
+  invoke-virtual v0, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+  iget-object v6, v8, La/g92;->a Ljava/lang/Object;
+  invoke-virtual v0, v6, v3, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String; I)Landroid/content/pm/PackageInfo;
+  iget-object v0, v0, Landroid/content/pm/PackageInfo;->applicationInfo Landroid/content/pm/ApplicationInfo;
+  iget-object v6, v1, La/xx1;->a La/yx1;
+  iget-object v6, v6, La/yx1;->a Landroid/content/Context;
+  invoke-virtual v6, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+  invoke-virtual v0, v6, Landroid/content/pm/ApplicationInfo;->loadLabel(Landroid/content/pm/PackageManager;)Ljava/lang/CharSequence;
+  invoke-static v0, La/z32;->a(Ljava/lang/Object;)Ljava/lang/Object;
+  sget-object v6, La/z32;->a La/x32;
+  invoke-static v0, La/a42;->a(Ljava/lang/Throwable;)Ljava/lang/Object;
+  invoke-static v0, La/z32;->a(Ljava/lang/Object;)Ljava/lang/Object;
+  invoke-static v0, La/z32;->c(Ljava/lang/Object;)Z
+  invoke-virtual v0, Ljava/lang/Object;->toString()Ljava/lang/String;
+  const-string 'appVersion'
+  invoke-static v4, v0, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  sget v21, Landroid/os/Build$VERSION;->SDK_INT I
+  sget-object v0, La/qm0;->a La/pm0;
+  invoke-virtual v0, La/pm0;->a()Ljava/lang/String;
+  iget-object v0, v1, La/xx1;->a La/yx1;
+  iget-object v0, v0, La/yx1;->a La/iy1;
+  invoke-static v0, La/iy1;->b(La/iy1;)La/rl0;
+  invoke-virtual v0, v2, La/rl0;->v(Ljava/lang/String;)Ljava/lang/String;
+  const-string 'cpuUtils.getScheme("")'
+  invoke-static v0, v6, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  sget-object v6, Landroid/os/Build;->MODEL Ljava/lang/String;
+  const-string 'Build.MODEL'
+  invoke-static v6, v3, La/y82;->c(Ljava/lang/Object; Ljava/lang/String;)V
+  invoke-interface v11, Ljava/lang/CharSequence;->length()I
+  invoke-direct v3, Ljava/lang/StringBuilder;-><init>()V
+  const-string 'FAS_RS'
+  invoke-virtual v3, v13, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v3, v2, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+  invoke-virtual v3, v11, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v3, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  sget-object v3, La/xu0;->a La/tu0;
+  invoke-virtual v3, La/tu0;->e()Ljava/lang/String;
+  const-string 'SOURCE_OUTSIDE'
+  invoke-static v3, v13, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-direct v13, La/xu0;-><init>()V
+  invoke-virtual v13, La/xu0;->p()La/dr0;
+  invoke-virtual v13, La/dr0;->a()Ljava/lang/String;
+  const-string '吟惋兮'
+  invoke-static v13, v2, La/y82;->a(Ljava/lang/Object; Ljava/lang/Object;)Z
+  invoke-direct v2, Ljava/lang/StringBuilder;-><init>()V
+  const-string 'UGT'
+  invoke-direct v2, Ljava/lang/StringBuilder;-><init>()V
+  invoke-virtual v2, v3, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v2, v3, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+  invoke-interface v11, Ljava/lang/CharSequence;->length()I
+  invoke-direct v2, Ljava/lang/StringBuilder;-><init>()V
+  sget-object v3, La/xu0;->a La/tu0;
+  invoke-virtual v3, La/tu0;->e()Ljava/lang/String;
+  invoke-virtual v2, v3, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  const-string '#'
+  invoke-virtual v2, v3, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v2, v11, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+  invoke-virtual v2, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+  invoke-virtual/range v17 ... v25, La/py0;->c(Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; I Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Ljava/lang/String;)J
+  invoke-static v5, v2, v3, La/iy1;->r(La/iy1; J)V
+  iget-object v0, v1, La/xx1;->a La/yx1;
+  iget-object v0, v0, La/yx1;->a La/iy1;
+  iget-object v2, v8, La/g92;->a Ljava/lang/Object;
+  invoke-static v0, v2, La/iy1;->o(La/iy1; Ljava/lang/String;)V
+  invoke-static La/ie2;->c()La/xf2;
+  invoke-direct v2, v1, v3, La/vx1;-><init>(La/xx1; La/u52;)V
+  iput-object v9, v1, La/xx1;->a Ljava/lang/Object;
+  iput-object v8, v1, La/xx1;->b Ljava/lang/Object;
+  iput-boolean v7, v1, La/xx1;->b Z
+  iput-boolean v10, v1, La/xx1;->c Z
+  iput-boolean v12, v1, La/xx1;->d Z
+  iput-object v11, v1, La/xx1;->c Ljava/lang/Object;
+  iput-wide v14, v1, La/xx1;->a J
+  iput-object v4, v1, La/xx1;->d Ljava/lang/Object;
+  iput v3, v1, La/xx1;->b I
+  invoke-static v0, v2, v1, La/gc2;->g(La/e62; La/d82; La/u52;)Ljava/lang/Object;
+  iget-object v3, v1, La/xx1;->a La/yx1;
+  iget-object v3, v3, La/yx1;->a La/iy1;
+  invoke-direct v5, La/an0;-><init>()V
+  iget-object v13, v11, La/g92;->a Ljava/lang/Object;
+  iput-object v12, v1, La/xx1;->a Ljava/lang/Object;
+  iput-object v11, v1, La/xx1;->b Ljava/lang/Object;
+  iput-boolean v10, v1, La/xx1;->b Z
+  iput-boolean v9, v1, La/xx1;->c Z
+  iput-boolean v8, v1, La/xx1;->d Z
+  iput-object v4, v1, La/xx1;->c Ljava/lang/Object;
+  iput-wide v6, v1, La/xx1;->a J
+  iput-object v0, v1, La/xx1;->d Ljava/lang/Object;
+  iput-object v3, v1, La/xx1;->e Ljava/lang/Object;
+  iput v14, v1, La/xx1;->b I
+  invoke-virtual v5, v13, v1, La/an0;->a(Ljava/lang/String; La/u52;)Ljava/lang/Object;
+  invoke-static v0, v5, La/iy1;->p(La/iy1; Ljava/lang/Integer;)V
+  iget-object v0, v1, La/xx1;->a La/yx1;
+  iget-object v0, v0, La/yx1;->a La/iy1;
+  invoke-static v0, La/iy1;->n(La/iy1;)V
+  iget-object v0, v1, La/xx1;->a La/yx1;
+  iget-object v0, v0, La/yx1;->a La/iy1;
+  invoke-static v0, La/iy1;->h(La/iy1;)La/lm0;
+  iput-object v12, v1, La/xx1;->a Ljava/lang/Object;
+  iput-object v11, v1, La/xx1;->b Ljava/lang/Object;
+  iput-boolean v10, v1, La/xx1;->b Z
+  iput-boolean v9, v1, La/xx1;->c Z
+  iput-boolean v8, v1, La/xx1;->d Z
+  iput-object v4, v1, La/xx1;->c Ljava/lang/Object;
+  iput-wide v6, v1, La/xx1;->a J
+  iput-object v3, v1, La/xx1;->d Ljava/lang/Object;
+  iput v5, v1, La/xx1;->b I
+  invoke-virtual v0, v1, La/lm0;->b(La/u52;)Ljava/lang/Object;
+  iput-object v12, v1, La/xx1;->a Ljava/lang/Object;
+  iput-object v11, v1, La/xx1;->b Ljava/lang/Object;
+  iput-boolean v10, v1, La/xx1;->b Z
+  iput-boolean v9, v1, La/xx1;->c Z
+  iput-boolean v8, v1, La/xx1;->d Z
+  iput-object v4, v1, La/xx1;->c Ljava/lang/Object;
+  iput-wide v6, v1, La/xx1;->a J
+  iput-object v0, v1, La/xx1;->d Ljava/lang/Object;
+  iput v3, v1, La/xx1;->b I
+  invoke-static v13, v14, v1, La/ce2;->a(J La/u52;)Ljava/lang/Object;
+  iget-object v3, v1, La/xx1;->a La/yx1;
+  iget-object v3, v3, La/yx1;->a La/iy1;
+  invoke-static v3, La/iy1;->l(La/iy1;)J
+  invoke-static La/ie2;->c()La/xf2;
+  invoke-direct v5, v1, v13, La/wx1;-><init>(La/xx1; La/u52;)V
+  iput-object v12, v1, La/xx1;->a Ljava/lang/Object;
+  iput-object v11, v1, La/xx1;->b Ljava/lang/Object;
+  iput-boolean v10, v1, La/xx1;->b Z
+  iput-boolean v9, v1, La/xx1;->c Z
+  iput-boolean v8, v1, La/xx1;->d Z
+  iput-object v4, v1, La/xx1;->c Ljava/lang/Object;
+  iput-wide v6, v1, La/xx1;->a J
+  iput-object v0, v1, La/xx1;->d Ljava/lang/Object;
+  iput v0, v1, La/xx1;->b I
+  invoke-static v3, v5, v1, La/gc2;->g(La/e62; La/d82; La/u52;)Ljava/lang/Object;
+  sget-object v0, La/f42;->a La/f42;

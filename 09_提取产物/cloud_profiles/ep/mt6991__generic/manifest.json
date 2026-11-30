@@ -1,0 +1,20 @@
+{
+  "version": "EP",
+  "versionCode": 20261007,
+  "author": "SCENE N1",
+  "target": "SCENE N1",
+  "projectUrl": "http://vtools.omarea.com/",
+  "features": {
+    "strict": true,
+    "pedestal": true,
+    "fas": false,
+    "reboot": false
+  },
+  "files": [
+    "_apps.json",
+    "_games.json",
+    "ddr_mapping.conf",
+    "powercfg.sh",
+    "profile.json"
+  ]
+}

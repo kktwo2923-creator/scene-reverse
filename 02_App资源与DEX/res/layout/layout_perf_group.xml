@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/ItemTop"
+        android:paddingTop="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="10dp">
+        <TextView
+            android:id="@+id/ItemTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/textSmall"/>
+        <TextView
+            android:id="@+id/ItemDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textIsSelectable="true"
+            style="@style/textSmall"/>
+    </LinearLayout>
+    <com.omarea.ui.BlurViewLinearLayout
+        android:orientation="vertical"
+        android:id="@+id/perf_group_list"
+        android:background="@drawable/krscript_item_ripple_inactive"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_below="@+id/ItemTop"
+        android:paddingHorizontal="@dimen/activity_horizontal_margin"/>
+</RelativeLayout>

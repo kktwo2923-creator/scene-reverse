@@ -1,0 +1,797 @@
+# Scene N1 反编译源码索引
+
+源文件 2994 个；按关键词自动打标签（一个类可命中多个标签）。
+
+## 标签统计
+
+| 标签 | 类数 |
+|---|---|
+| 脚本引擎 | 479 |
+| FAS / 帧率闭环 | 206 |
+| 前台识别 | 143 |
+| 网络 / 云配置 | 142 |
+| CPU / 核心分配 | 130 |
+| GPU / DDR | 94 |
+| 温控 | 89 |
+| 监视 / 帧率记录 | 55 |
+| 内存 / swap | 44 |
+| daemon / 进程 | 36 |
+| 限频 / 旁路供电 | 19 |
+| 调度配置 / 模式 | 18 |
+
+## 分类清单
+
+### FAS / 帧率闭环（206）
+
+- `a.Cif` — 58 行 — , activityQuickStart.e, ; am start -n '; shell
+- `a.a10` — 49 行 — Method not decompiled: a.a10.e(java.lang.Object):java.lang.Object
+- `a.a2` — 145 行 — values.get(this)
+- `a.a9` — 465 行 — android.settings.ACTION_NOTIFICATION_LISTENER_SETTINGS; getString(R.string.fps_pk_invalid_uri); getString(R.string.fps_upload_5g_desc)
+- `a.aa` — 34 行 — this$0
+- `a.af0` — 234 行 — governor_middle; $this$$receiver; governor_little
+- `a.af1` — 138 行 — nativePattern.matcher(in…).replaceAll(replacement); getString(R.string.fps_export_confirm); getString(R.string.fps_export_csv)
+- `a.b10` — 35 行
+- `a.b71` — 109 行 — float_accessibility_overlay; dumpsys battery reset; frame_time_monitor
+- `a.b9` — 88 行 — getString(message); packageName; sessionId
+- `a.bf0` — 52 行 — $this$$receiver; visible; items
+- `a.bi` — 122 行 — getString(R.string.fps_delete_desc); getString(R.string.fps_all_apps); getString(R.string.fps_delete)
+- `a.bm0` — 98 行
+- `a.c10` — 294 行 — colors.get(colorIndex); #aa888888; sample[i]
+- `a.c21` — 359 行 — NEGATIVE_BUTTON_TEXT_RES_ID_KEY; POSITIVE_BUTTON_TEXT_RES_ID_KEY;  does not have a Dialog.
+- `a.c80` — 36 行 — scene:monitor_fps; selected
+- `a.c81` — 63 行 — $this$$receiver; fpsVariance; cpuTempAvg
+- `a.c9` — 372 行 — Method not decompiled: a.c9.e(java.lang.Object):java.lang.Object; insert into clip_transition_ids values ; insert into fps_record(id, session, 
+- `a.ca` — 49 行
+- `a.cf0` — 29 行 — $this$$receiver; visible; always
+- `a.d10` — 35 行
+- `a.d31` — 94 行
+- `a.d80` — 121 行 — context.getString(R.string.task_choose_actions); custom-action-picker; scene:monitor_fps
+- `a.d81` — 120 行 — $this$$receiver; modifiedFrom; manufacturer
+- `a.d9` — 56 行 — <anonymous parameter 0>; session; id = ?
+- `a.da` — 129 行 — select id, cloud_id from session; delete from session_summary; delete from fps_record
+- `a.de` — 233 行 — CPU(℃),Power(mW),-#I(mW),Efficiency by cycles(%),Efficiency by score(%); this as java.lang.String).getBytes(charset); getString(R.string.fps_export_su…
+- `a.df0` — 81 行 — variance_adjust; $this$$receiver; $this$null
+- `a.do0` — 1057 行 — Method not decompiled: a.do0.T(a.do0, a.kz):java.lang.Object; Method not decompiled: a.do0.c0(a.kz):java.lang.Object; getString(R.string.home_core_swi…
+- `a.dr0` — 35 行
+- `a.e10` — 40 行 — Method not decompiled: a.e10.e(java.lang.Object):java.lang.Object
+- `a.ef0` — 34 行 — $this$$receiver; visible; items
+- `a.ef1` — 272 行 — getString(R.string.fps_export_confirm); getString(R.string.fps_export_csv); monitor_general2_refresh
+- `a.er0` — 192 行 — #aa888888; #40888888; #888888
+- `a.es` — 35 行
+- `a.ev0` — 235 行
+- `a.f30` — 1383 行 — Method not decompiled: a.f30.t(java.lang.String, java.lang.Double, a.kz):java.lang.Object; Method not decompiled: a.f30.y(int, java.lang.String, a.kz)…
+- `a.f81` — 96 行 — $this$$receiver; threads; session
+- `a.fa` — 106 行 — android
+- `a.fh0` — 63 行 — targetFPS; samples; json
+- `a.fr0` — 35 行
+- `a.fs` — 40 行 — Method not decompiled: a.fs.e(java.lang.Object):java.lang.Object
+- `a.g8` — 44 行 — $layoutManager; this$0
+- `a.g80` — 68 行 — Method not decompiled: a.g80.e(java.lang.Object):java.lang.Object
+- `a.g81` — 32 行
+- `a.g9` — 40 行
+- `a.ga` — 56 行 — Method not decompiled: a.ga.e(java.lang.Object):java.lang.Object
+- `a.gh0` — 68 行 — from(mContext).inflate(R.layout.fw_fas_stat, null); view.findViewById(R.id.ft_view); window
+- `a.gi0` — 315 行 — Method not decompiled: a.gi0.a(a.gi0, a.kz):java.lang.Object; findViewById(R.id.duration_10m); findViewById(R.id.duration_15m)
+- `a.gl` — 301 行 — this as java.lang.String…ing(startIndex, endIndex); this as java.lang.String).substring(startIndex); filterResult[position]
+- `a.gr0` — 204 行 — format(format, *args); #B3d81e06; #8887d3ff
+- `a.gz` — 138 行 — Method not decompiled: a.gz.b(android.content.Context, int):android.content.res.ColorStateList; android.permission.POST_NOTIFICATIONS; permission must…
+- `a.h81` — 1134 行 — select session, fps_variance, fps_avg from session_summary; UPDATE session SET cloud_id = ''; PRAGMA table_info(fps_record)
+- `a.h91` — 35 行
+- `a.ha` — 45 行 — this.filterResult.get(position); filterResult[position]; item.sessionId
+- `a.hh0` — 85 行 — data
+- `a.hv` — 431 行 — format(locale, format, *args); , (f13 - paint9.measureText(; FPS (1s samples): waiting
+- `a.i9` — 221 行 — context.getString(R.string.schedule_bypass_power); $recyclerLayoutParams; $layoutManager
+- `a.i91` — 44 行 — Method not decompiled: a.i91.e(java.lang.Object):java.lang.Object
+- `a.ia` — 85 行 — fpsWatchStore; 数据上传失败，功能暂未开放; it.beginTime
+- `a.ia0` — 119 行 — context.getString(R.string.fas_adjust); features/fas.conf; context
+- `a.ih0` — 64 行 — from(mContext).inflate(R…yout.fw_frame_time, null); view.findViewById(R.id.ft_view); context
+- `a.ir0` — 35 行
+- `a.jh` — 45 行
+- `a.jr` — 269 行 —  : String.format(lrVar.b.n, context.getString(R.string.mtrl_exceed_max_badge_number_suffix), Integer.valueOf(this.j), ; Theme.MaterialComponents
+- `a.jr0` — 226 行 — format(format, *args); #55ffffff; FPS: %.1f
+- `a.k2` — 60 行
+- `a.k9` — 50 行 — Method not decompiled: a.k9.e(java.lang.Object):java.lang.Object
+- `a.kw` — 91 行 — cannot have more than 2 params; , new value ; Method 
+- `a.l41` — 79 行 — adb-monitor-full; cpu_instructions; get-accurate-fps
+- `a.l9` — 48 行 — format(format, *args); %.1f℃
+- `a.ld` — 262 行 — value as JSONObject).keys(); response.keys(); /sync-download
+- `a.le1` — 220 行 — getString(R.string.swap_swapfile_speed); format(this, *args); dd if=/dev/zero of=
+- `a.li0` — 206 行 — FloatMonitorMini; batterymanager; monitor_mini
+- `a.ll` — 13 行
+- `a.ln` — 41 行
+- `a.ln1` — 540 行 — AccessibilityNodeInfo.roleDescription; Tab not attached to a TabLayout; Unable to create badge
+- `a.lt0` — 30 行
+- `a.lx` — 376 行 — /data/system/users/0/package-restrictions.xml.reservecopy; /data/system/users/0/package-restrictions.xml.fallback; requireContext().getStri….string.kr…
+- `a.m9` — 38 行
+- …另有 126 个同类文件
+
+### daemon / 进程（36）
+
+- `a.b71` — 109 行 — float_accessibility_overlay; dumpsys battery reset; frame_time_monitor
+- `a.bi0` — 86 行 — Method not decompiled: a.bi0.e(java.lang.Object):java.lang.Object; daemon_auto
+- `a.dj0` — 72 行 — AccessibilitySceneMode; dynamic_control; serviceInfo.id
+- `a.fq` — 288 行 — res.getStringArray(R.arr…ig_powercfg_force_igoned); com.android.systemui; scene_black_list_spf
+- `a.kf` — 131 行 — Method not decompiled: a.kf.<clinit>():void; android.app.ActivityThread; requestRelaunchActivity
+- `a.lt` — 14 行 — bundle
+- `a.ne0` — 87 行 — BATTERY_CAPACITY_CHANGED; CHARGE_CONFIG_CHANGED; ACCESSIBILITY_SERVICE
+- `a.nh1` — 131 行 — $this$$receiver;  : xk1.g(str, ; daemonVersion
+- `a.oh1` — 60 行 — daemon_version_name; daemon_build_time; scene-daemon-bak
+- `a.ou0` — 81 行 — com.omarea.vaddin.IAppConfigAidlInterface
+- `a.pu0` — 11 行
+- `a.q20` — 50 行 — Method not decompiled: a.q20.run():void; Scene-daemon响应异常，响应尺寸异常：; @Scene
+- `a.q30` — 3580 行 — Method not decompiled: a.q30.G(android.content.Context, java.lang.String):java.lang.String; /sbin:/system/sbin:/system/bin:/system/xbin:/odm/bin:/vend…
+- `a.rj1` — 125 行 — <anonymous parameter 0>; custom-cache; daemon_auto
+- `a.su0` — 171 行 — com.omarea.editor.service.IEditorFileService;  字节），整体读取上限 921600 字节，请使用分块接口;  字节），整体写入上限 921600 字节，请使用分块接口
+- `a.u01` — 94 行 — com.mediatek.powerhalmgr.IPowerHalMgr; power_hal_mgr_service
+- `a.uf1` — 168 行 — Can't put value with type ; Illegal value array type ; Illegal value type 
+- `a.uh0` — 355 行 — com.tencent.mm.plugin.scanner.ui.widget.ScanSharedMaskView; com.tencent.mm.plugin.scanner.ui.ScanMaskView; android.widget.RelativeLayout
+- `a.up` — 16 行
+- `a.wf1` — 402 行 — file:///android_asset/kr-script/miui/miui-thermal.xml; context.getString(R.string.schedule_feature_fps); this as java.lang.String).toLowerCase(locale)
+- `a.x4` — 47 行 — com.omarea.vaddin.IAppConfigAidlInterface
+- `a.xa1` — 104 行 — com.qualcomm.qti.IPerfManager; vendor.perfservice
+- `a.xh1` — 42 行 — CLOUD_PROFILE_VERSION; CLOUD_PROFILE_BRANCH; scene_profile_source
+- `a.xk1` — 2846 行 — Method not decompiled: a.xk1.a0(java.util.ArrayList, java.util.HashSet, java.lang.String):java.util.ArrayList; jadx.core.dex.visitors.regions.SwitchOv…
+- `a.zx1` — 45 行 — com.omarea.vaddin.IAppConfigAidlInterface
+- `com.omarea.Scene` — 210 行 — getString(R.string.config_toolkit_install_path); android.intent.action.ACTION_POWER_DISCONNECTED; android.intent.action.ACTION_POWER_CONNECTED
+- `com.omarea.vtools.AccessibilitySceneMode` — 425 行 — Method not decompiled: com.omarea.vtools.AccessibilitySceneMode.b(android.view.accessibility.AccessibilityEvent):void; Method not decompiled: com.omar…
+- `com.omarea.vtools.R` — 9123 行
+- `com.omarea.vtools.activities.ActivityOtherSettings` — 542 行 — Method not decompiled: com.omarea.vtools.activities.ActivityOtherSettings.onThemeClick(android.view.View):void; Method not decompiled: com.omarea.vtoo…
+- `com.omarea.vtools.activities.ActivityStartSplash` — 350 行 — /storage/emulated/0/Android/data/com.omarea.vtools/up.sh; context.createConfigurationContext(config); http://vtools.omarea.com/scene-policy.html
+- `com.omarea.vtools.services.EditorFileService` — 194 行 — Scene 守护进程不可用或无 root 权限，无法读取 ; Scene 守护进程不可用或无 root 权限，写入 ; 写入数据超出声明的总大小（
+- `com.omarea.vtools.services.KeepAliveService` — 45 行 — intent
+- `com.omarea.vtools.services.QuickPanelService` — 71 行
+- `defpackage.K` — 32 行 — Server is not running
+- `defpackage.M` — 127 行 — package
+- `rikka.shizuku.shell.ShizukuShellLoader` — 130 行 — rikka.shizuku.intent.action.REQUEST_BINDER; moe.shizuku.manager.shell.Shell; Request binder from Shizuku
+
+### 调度配置 / 模式（18）
+
+- `a.a41` — 277 行 — SOURCE_SCENE_CUSTOM; SOURCE_SCENE_ONLINE; features/env.conf
+- `a.d4` — 142 行 — /sys/devices/system/cpu/bus_dcvs/DDR/available_frequencies; this as java.lang.String).toUpperCase(Locale.ROOT); AccessibilitySceneMode
+- `a.fq` — 288 行 — res.getStringArray(R.arr…ig_powercfg_force_igoned); com.android.systemui; scene_black_list_spf
+- `a.ga1` — 562 行 — Method not decompiled: a.ga1.g(java.lang.String, a.kz):java.lang.Object; Method not decompiled: a.ga1.a(a.ga1, a.kz):java.io.Serializable; Scene.conte…
+- `a.kd0` — 190 行 — /cpufreq/scaling_governor; /sys/devices/system/cpu/; cluster.governor_params
+- `a.ma1` — 48 行 — this as java.lang.String).toLowerCase(locale); , false) && (am1.z2(l, ; ))) || ((am1.e2(l, 
+- `a.n1` — 937 行 — /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_governors; /data/misc/apexdata/com.android.wifi/WifiConfigStore.xml; alipayqr://platformapi/sta…
+- `a.p00` — 112 行 — this as java.lang.String).getBytes(charset); json.toString(2); custom_fas.json
+- `a.pp0` — 205 行 — Method not decompiled: a.pp0.D(android.view.View, android.os.Bundle):void; getString(R.string.schedule_remove_outside); this.requireContext().applicat…
+- `a.ql` — 1305 行 — Method not decompiled: a.ql.w(java.lang.String):java.util.ArrayList; Method not decompiled: a.ql.Q(android.content.Context):void; this as java.lang.St…
+- `a.rt` — 571 行 — /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_frequencies; /sys/devices/platform/soc/soc:oplus-omrg/oplus-omrg0/ruler_enable; /sys/devices/sy…
+- `a.sj0` — 128 行 — Method not decompiled: a.sj0.e(android.content.Context):android.view.View; context.applicationContext; pedestal_mode
+- `a.sn` — 938 行 — https://magisk-modules-repo.github.io/submission/modules.json; Method not decompiled: a.sn.u(android.view.View, a.lx1):a.lx1; Method not decompiled: a…
+- `a.wh1` — 84 行 — fas.blackListFile.keys; fas.whiteListFile.keys; scene_black_list_spf
+- `com.omarea.vtools.R` — 9123 行
+- `com.omarea.vtools.activities.ActivityAppConfig2` — 348 行 — resources.getStringArray….powercfg_apptype_filter); resources.getStringArray…ay.powercfg_modes_filter); getString(R.string.detail_dynamic_required)
+- `com.omarea.vtools.activities.ActivityAppDetails` — 521 行 — Method not decompiled: com.omarea.vtools.activities.ActivityAppDetails.onCreate(android.os.Bundle):void; getString(R.string.task_choose_actions); scen…
+- `com.omarea.vtools.activities.ActivityAppXposedConfig` — 276 行 — jadx.core.dex.visitors.regions.SwitchOverStringVisitor$SwitchData.getNewCases(); resources.getStringArray….powercfg_apptype_filter); context.getShared…
+
+### CPU / 核心分配（130）
+
+- `a.a10` — 49 行 — Method not decompiled: a.a10.e(java.lang.Object):java.lang.Object
+- `a.a2` — 145 行 — values.get(this)
+- `a.a7` — 45 行
+- `a.af` — 119 行 — android; other; item
+- `a.af0` — 234 行 — governor_middle; $this$$receiver; governor_little
+- `a.b10` — 35 行
+- `a.b7` — 91 行 — /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_governors; cpuUtil.getAvailableFrequencies(cluster); cpuUtil.availableGovernors
+- `a.bf0` — 52 行 — $this$$receiver; visible; items
+- `a.bl0` — 153 行
+- `a.bz0` — 94 行 — getString(R.string.kr_shortcut_create_fail); getString(R.string.kr_ushortcut_nsupported); clickableNode
+- `a.c10` — 294 行 — colors.get(colorIndex); #aa888888; sample[i]
+- `a.c7` — 54 行 — getString(R.string.perf_warn); getString(R.string.warn)
+- `a.c81` — 63 行 — $this$$receiver; fpsVariance; cpuTempAvg
+- `a.c9` — 372 行 — Method not decompiled: a.c9.e(java.lang.Object):java.lang.Object; insert into clip_transition_ids values ; insert into fps_record(id, session, 
+- `a.ca1` — 47 行 — $this$$receiver; filter; cpu>0
+- `a.d10` — 35 行
+- `a.d4` — 142 行 — /sys/devices/system/cpu/bus_dcvs/DDR/available_frequencies; this as java.lang.String).toUpperCase(Locale.ROOT); AccessibilitySceneMode
+- `a.d7` — 55 行 — getString(R.string.perf_warn2); getString(R.string.warn)
+- `a.de` — 233 行 — CPU(℃),Power(mW),-#I(mW),Efficiency by cycles(%),Efficiency by score(%); this as java.lang.String).getBytes(charset); getString(R.string.fps_export_su…
+- `a.do0` — 1057 行 — Method not decompiled: a.do0.T(a.do0, a.kz):java.lang.Object; Method not decompiled: a.do0.c0(a.kz):java.lang.Object; getString(R.string.home_core_swi…
+- `a.e10` — 40 行 — Method not decompiled: a.e10.e(java.lang.Object):java.lang.Object
+- `a.e7` — 25 行
+- `a.f30` — 1383 行 — Method not decompiled: a.f30.t(java.lang.String, java.lang.Double, a.kz):java.lang.Object; Method not decompiled: a.f30.y(int, java.lang.String, a.kz)…
+- `a.f7` — 36 行
+- `a.g6` — 22 行
+- `a.ga1` — 562 行 — Method not decompiled: a.ga1.g(java.lang.String, a.kz):java.lang.Object; Method not decompiled: a.ga1.a(a.ga1, a.kz):java.io.Serializable; Scene.conte…
+- `a.gk0` — 283 行 — Method not decompiled: a.gk0.a(a.gk0, a.kz):java.lang.Object; FloatTemperature; $lastClickTime
+- `a.h81` — 1134 行 — select session, fps_variance, fps_avg from session_summary; UPDATE session SET cloud_id = ''; PRAGMA table_info(fps_record)
+- `a.ii0` — 105 行 — ) && !str.startsWith(; /proc/cpuinfo; CPU part
+- `a.ja1` — 47 行 — ProcessUserGroup(user=; , displayName=; , packageName=
+- `a.ji0` — 237 行 — cpuFrequencyUtils.clusterInfo; clustersLoad; $cpuMaxFreq
+- `a.k00` — 447 行 — Method not decompiled: a.k00.close():void; Idle worker keep alive time ;  should be at least 1
+- `a.kd0` — 190 行 — /cpufreq/scaling_governor; /sys/devices/system/cpu/; cluster.governor_params
+- `a.kl` — 80 行 — itemView.findViewById(R.id.thread_load); itemView.findViewById(R.id.thread_pid); itemView.findViewById(R.id.item_comm)
+- `a.l41` — 79 行 — adb-monitor-full; cpu_instructions; get-accurate-fps
+- `a.l91` — 151 行
+- `a.ld` — 262 行 — value as JSONObject).keys(); response.keys(); /sync-download
+- `a.li0` — 206 行 — FloatMonitorMini; batterymanager; monitor_mini
+- `a.ll` — 13 行
+- `a.ls0` — 188 行 — /sys/kernel/ged/hal/custom_upbound_gpu_freq; /sys/kernel/ged/hal/custom_boost_gpu_freq; /proc/gpufreqv2/stack_working_opp_table
+- `a.me` — 53 行 — $this$$receiver; ddrMinFreq; durationMS
+- `a.ml` — 142 行 — Method not decompiled: a.ml.i(a.vc1, int):void; convertView.findViewById(R.id.threadDuration); convertView.findViewById(R.id.threadName)
+- `a.ms` — 104 行
+- `a.mz` — 1388 行 — /sys/devices/system/cpu/cpu4/cpufreq/scaling_available_frequencies; /sys/devices/system/cpu/cpu7/cpufreq/scaling_available_frequencies; Method not dec…
+- `a.n1` — 937 行 — /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_governors; /data/misc/apexdata/com.android.wifi/WifiConfigStore.xml; alipayqr://platformapi/sta…
+- `a.n6` — 61 行 — this$0
+- `a.ne` — 113 行 — cpuUtil.getAvailableFrequencies(cluster.index); clusters; <this>
+- `a.nh1` — 131 行 — $this$$receiver;  : xk1.g(str, ; daemonVersion
+- `a.nj1` — 186 行 — this as java.lang.String).substring(startIndex); parentView.findViewById(R.id.select_state_all); getString(R.string.home_governor_params)
+- `a.o6` — 125 行 — getString(R.string.perf_choose_cpu_governor); getString(R.string.perf_choose_cpu_min); getString(R.string.perf_choose_cpu_max)
+- `a.o9` — 96 行 — cpu_temperature;     ≥90℃ ; sessionId
+- `a.oj` — 99 行 — this as java.lang.String…ing(startIndex, endIndex); inflate(context, layoutId, null);  + a(cpuCoreInfo.maxFreq) + 
+- `a.ok` — 44 行 — view.findViewById(R.id.ProcessFriendlyName); view.findViewById(R.id.ProcessName); view.findViewById(R.id.ProcessIcon)
+- `a.ot` — 123 行 — middle_min_freq; $this$$receiver; big_min_freq
+- `a.p00` — 112 行 — this as java.lang.String).getBytes(charset); json.toString(2); custom_fas.json
+- `a.p6` — 93 行 — getString(R.string.perf_choose_gpu_governor); getString(R.string.perf_choose_gpu_max); getString(R.string.perf_choose_gpu_min)
+- `a.ph1` — 159 行 — /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_governors; this as java.lang.String).toLowerCase(locale); this as java.lang.String).getBytes(ch…
+- `a.pp0` — 205 行 — Method not decompiled: a.pp0.D(android.view.View, android.os.Bundle):void; getString(R.string.schedule_remove_outside); this.requireContext().applicat…
+- `a.px0` — 140 行 — $this$$receiver; $this$arrayOf; visible
+- `a.q91` — 62 行 — ProcessGroupRow(isGroup=; , displayName=; , packageName=
+- `a.qd` — 62 行 — cpu-bench
+- `a.qk` — 325 行 — Method not decompiled: a.qk.q(com.omarea.model.ProcessInfo):boolean; this as java.lang.String…ing(startIndex, endIndex); this as java.lang.String).toL…
+- `a.ql` — 1305 行 — Method not decompiled: a.ql.w(java.lang.String):java.util.ArrayList; Method not decompiled: a.ql.Q(android.content.Context):void; this as java.lang.St…
+- `a.r00` — 35 行
+- `a.rd` — 46 行 — $this$$receiver; durationMS; targetLoad
+- `a.rh0` — 190 行 — /system/fonts/DroidSansMono.ttf; monitor_general; batterymanager
+- `a.rt` — 571 行 — /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_frequencies; /sys/devices/platform/soc/soc:oplus-omrg/oplus-omrg0/ruler_enable; /sys/devices/sy…
+- `a.s00` — 47 行 — Method not decompiled: a.s00.e(java.lang.Object):java.lang.Object
+- `a.s10` — 319 行 — cpuUtils.clusterInfo.last().last(); cpuUtils.clusterInfo.last(); colors.get(colorIndex)
+- `a.s6` — 62 行 — result
+- `a.s91` — 53 行 — view.findViewById(R.id.ProcessFriendlyName); view.findViewById(R.id.ProcessExpand); view.findViewById(R.id.ProcessName)
+- `a.sk` — 28 行 — view.findViewById(R.id.ProcessFriendlyName); view.findViewById(R.id.ProcessIcon); view.findViewById(R.id.ProcessCPU)
+- `a.sn` — 938 行 — https://magisk-modules-repo.github.io/submission/modules.json; Method not decompiled: a.sn.u(android.view.View, a.lx1):a.lx1; Method not decompiled: a…
+- `a.t00` — 35 行
+- `a.t10` — 56 行 — /sys/class/devfreq/mtk-dvfsrc-devfreq/available_frequencies; /sys/devices/system/cpu/bus_dcvs/DDR/cur_freq; /clk/measure_only_mccc_clk/clk_measure
+- `a.t91` — 50 行 — view.findViewById(R.id.ProcessFriendlyName); view.findViewById(R.id.ProcessName); view.findViewById(R.id.ProcessIcon)
+- `a.u00` — 45 行 — Method not decompiled: a.u00.e(java.lang.Object):java.lang.Object
+- `a.u6` — 24 行
+- `a.uk` — 300 行 — Method not decompiled: a.uk.a(com.omarea.model.ProcessInfo):boolean; inflate(context, R.layou…item_process_small, null); this as java.lang.String…ing(…
+- `a.v00` — 35 行
+- …另有 50 个同类文件
+
+### GPU / DDR（94）
+
+- `a.b7` — 91 行 — /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_governors; cpuUtil.getAvailableFrequencies(cluster); cpuUtil.availableGovernors
+- `a.be0` — 68 行 — conservative; compatible; $this$null
+- `a.bo` — 37 行
+- `a.c21` — 359 行 — NEGATIVE_BUTTON_TEXT_RES_ID_KEY; POSITIVE_BUTTON_TEXT_RES_ID_KEY;  does not have a Dialog.
+- `a.c9` — 372 行 — Method not decompiled: a.c9.e(java.lang.Object):java.lang.Object; insert into clip_transition_ids values ; insert into fps_record(id, session, 
+- `a.ce0` — 66 行 — $this$arrayOf; visible; always
+- `a.d4` — 142 行 — /sys/devices/system/cpu/bus_dcvs/DDR/available_frequencies; this as java.lang.String).toUpperCase(Locale.ROOT); AccessibilitySceneMode
+- `a.d71` — 498 行 — settings put secure location_providers_allowed -gps; settings put secure location_providers_allowed +gps; view.context.getString(R…ing.file_delete_sel…
+- `a.de1` — 361 行 — Method not decompiled: a.de1.i(android.content.Context, int, android.graphics.drawable.Drawable):boolean; Method not decompiled: a.de1.e(int, android.…
+- `a.do0` — 1057 行 — Method not decompiled: a.do0.T(a.do0, a.kz):java.lang.Object; Method not decompiled: a.do0.c0(a.kz):java.lang.Object; getString(R.string.home_core_swi…
+- `a.f30` — 1383 行 — Method not decompiled: a.f30.t(java.lang.String, java.lang.Double, a.kz):java.lang.Object; Method not decompiled: a.f30.y(int, java.lang.String, a.kz)…
+- `a.fg1` — 121 行 — androidx.lifecycle.savedstate.vm.tag; owner
+- `a.gk0` — 283 行 — Method not decompiled: a.gk0.a(a.gk0, a.kz):java.lang.Object; FloatTemperature; $lastClickTime
+- `a.gp` — 151 行
+- `a.gt1` — 33 行
+- `a.h81` — 1134 行 — select session, fps_variance, fps_avg from session_summary; UPDATE session SET cloud_id = ''; PRAGMA table_info(fps_record)
+- `a.k11` — 224 行 — accessibility; meizu
+- `a.kd0` — 190 行 — /cpufreq/scaling_governor; /sys/devices/system/cpu/; cluster.governor_params
+- `a.l41` — 79 行 — adb-monitor-full; cpu_instructions; get-accurate-fps
+- `a.li0` — 206 行 — FloatMonitorMini; batterymanager; monitor_mini
+- `a.ln` — 41 行
+- `a.lo1` — 42 行
+- `a.ls0` — 188 行 — /sys/kernel/ged/hal/custom_upbound_gpu_freq; /sys/kernel/ged/hal/custom_boost_gpu_freq; /proc/gpufreqv2/stack_working_opp_table
+- `a.ma1` — 48 行 — this as java.lang.String).toLowerCase(locale); , false) && (am1.z2(l, ; ))) || ((am1.e2(l, 
+- `a.mb1` — 37 行
+- `a.me` — 53 行 — $this$$receiver; ddrMinFreq; durationMS
+- `a.mo1` — 41 行
+- `a.mz` — 1388 行 — /sys/devices/system/cpu/cpu4/cpufreq/scaling_available_frequencies; /sys/devices/system/cpu/cpu7/cpufreq/scaling_available_frequencies; Method not dec…
+- `a.n51` — 50 行
+- `a.nn` — 1342 行 — Method not decompiled: a.nn.H(a.mn, android.view.KeyEvent):void; Method not decompiled: a.nn.x(android.view.KeyEvent):boolean; Method not decompiled: …
+- `a.no` — 428 行 — Method not decompiled: a.no.<init>(android.content.Context, android.util.AttributeSet):void; Could not read android:spinnerMode; AppCompatSpinner
+- `a.nv1` — 1457 行 — Method not decompiled: a.nv1.D(android.content.Context, java.lang.String):java.lang.String; Method not decompiled: a.nv1.C(android.content.Context, an…
+- `a.p6` — 93 行 — getString(R.string.perf_choose_gpu_governor); getString(R.string.perf_choose_gpu_max); getString(R.string.perf_choose_gpu_min)
+- `a.ph1` — 159 行 — /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_governors; this as java.lang.String).toLowerCase(locale); this as java.lang.String).getBytes(ch…
+- `a.pt0` — 35 行
+- `a.qj1` — 152 行 — anchor.context; this$0; anchor
+- `a.qk0` — 228 行 — Didn't initialize content background; iconScale; opacity
+- `a.qm` — 202 行
+- `a.qt0` — 53 行 — Method not decompiled: a.qt0.e(java.lang.Object):java.lang.Object
+- `a.rh0` — 190 行 — /system/fonts/DroidSansMono.ttf; monitor_general; batterymanager
+- `a.ro` — 21 行
+- `a.sm` — 313 行 — WrongConstant
+- `a.t10` — 56 行 — /sys/class/devfreq/mtk-dvfsrc-devfreq/available_frequencies; /sys/devices/system/cpu/bus_dcvs/DDR/cur_freq; /clk/measure_only_mccc_clk/clk_measure
+- `a.u10` — 35 行
+- `a.um` — 222 行
+- `a.un` — 192 行
+- `a.uz0` — 304 行 — Could not invoke setEpicenterBounds on PopupWindow; setClipToScreenEnabled; setEpicenterBounds
+- `a.v10` — 199 行 — #aa888888; #40888888; #888888
+- `a.v51` — 140 行 — Method not decompiled: a.v51.a():java.lang.String; /orms_core_config.xml; AES/GCM/NoPadding
+- `a.v7` — 69 行 — FileWrite.Downloads; request.toString(); passphrase
+- `a.vm` — 239 行
+- `a.vn0` — 111 行 — android.hardware.vulkan.version; android.hardware.vulkan.level;   Driver Version: 
+- `a.vo` — 562 行 — Unknown auto-size text type: 
+- `a.wn` — 190 行
+- `a.x8` — 200 行 —  + sq.h2(strArr2) : ; clusters[i].first(); chart-cpu-options
+- `a.xk1` — 2846 行 — Method not decompiled: a.xk1.a0(java.util.ArrayList, java.util.HashSet, java.lang.String):java.util.ArrayList; jadx.core.dex.visitors.regions.SwitchOv…
+- `a.y81` — 113 行 — temperature_avg; load_period_ms; step_duration
+- `a.yo` — 546 行 — Context cannot be null; WrongConstant
+- `a.z6` — 74 行 — @gpu_freq_min; @gpu_freq_max; /governor
+- `a.zj1` — 198 行
+- `a.zn` — 223 行
+- `a.zr` — 244 行
+- `androidx.appcompat.view.menu.ActionMenuItemView` — 222 行
+- `androidx.appcompat.view.menu.ExpandedMenuView` — 58 行
+- `androidx.appcompat.widget.ActivityChooserView$InnerLayout` — 22 行
+- `androidx.appcompat.widget.AppCompatEditText` — 314 行 — Can't handle drop: no activity: view=; ReceiveContent; clipboard
+- `androidx.appcompat.widget.AppCompatImageView` — 203 行
+- `androidx.cardview.widget.CardView` — 192 行
+- `androidx.coordinatorlayout.widget.CoordinatorLayout` — 1318 行 — Method not decompiled: androidx.coordinatorlayout.widget.CoordinatorLayout.onMeasure(int, int):void; Method not decompiled: androidx.coordinatorlayout…
+- `androidx.core.content.FileProvider` — 246 行 — Failed to parse android.support.FILE_PROVIDER_PATHS meta-data; Missing android.support.FILE_PROVIDER_PATHS meta-data; Provider must grant uri permissi…
+- `androidx.drawerlayout.widget.DrawerLayout` — 1070 行 — Method not decompiled: androidx.drawerlayout.widget.DrawerLayout.onInterceptTouchEvent(android.view.MotionEvent):boolean; Method not decompiled: andro…
+- `androidx.lifecycle.LegacySavedStateHandleController$tryToAddRecreator$1` — 27 行
+- `androidx.recyclerview.widget.RecyclerView` — 2753 行 — Method not decompiled: androidx.recyclerview.widget.RecyclerView.onInterceptTouchEvent(android.view.MotionEvent):boolean; Method not decompiled: andro…
+- `androidx.viewpager.widget.ViewPager` — 1573 行 — Method not decompiled: androidx.viewpager.widget.ViewPager.dispatchKeyEvent(android.view.KeyEvent):boolean; Method not decompiled: androidx.viewpager.…
+- `com.google.android.material.button.MaterialButton` — 772 行 — iconSize cannot be less than 0; MaterialButton
+- `com.google.android.material.button.MaterialButtonToggleGroup` — 358 行 — Child order wasn't updated; Button ID is not valid: ; MButtonToggleGroup
+- `com.google.android.material.chip.Chip` — 1878 行 — Method not decompiled: com.google.android.material.chip.Chip.dispatchKeyEvent(android.view.KeyEvent):boolean; Method not decompiled: com.google.androi…
+- `com.google.android.material.floatingactionbutton.FloatingActionButton` — 839 行 — Custom size must be non-negative; expandedComponentIdHint; expandableWidgetHelper
+- `com.google.android.material.internal.NavigationMenuItemView` — 222 行
+- `com.google.android.material.snackbar.Snackbar$SnackbarLayout` — 61 行
+- …另有 14 个同类文件
+
+### 温控（89）
+
+- `a.a91` — 199 行 — select max(time) AS current from records; Analyser-Power; context
+- `a.av` — 73 行
+- `a.aw0` — 578 行 — Method not decompiled: a.aw0.q(a.vc1, int):void; recyclerView
+- `a.bv` — 84 行 — refresh()V; saveLog()V; refresh
+- `a.c41` — 150 行
+- `a.c81` — 63 行 — $this$$receiver; fpsVariance; cpuTempAvg
+- `a.c9` — 372 行 — Method not decompiled: a.c9.e(java.lang.Object):java.lang.Object; insert into clip_transition_ids values ; insert into fps_record(id, session, 
+- `a.d10` — 35 行
+- `a.dj1` — 52 行
+- `a.do0` — 1057 行 — Method not decompiled: a.do0.T(a.do0, a.kz):java.lang.Object; Method not decompiled: a.do0.c0(a.kz):java.lang.Object; getString(R.string.home_core_swi…
+- `a.dv` — 17 行
+- `a.e10` — 40 行 — Method not decompiled: a.e10.e(java.lang.Object):java.lang.Object
+- `a.et1` — 157 行 — WindowInsetsCompat
+- `a.f30` — 1383 行 — Method not decompiled: a.f30.t(java.lang.String, java.lang.Double, a.kz):java.lang.Object; Method not decompiled: a.f30.y(int, java.lang.String, a.kz)…
+- `a.fp` — 250 行 — Failed to invoke TextView#nullLayouts() method; The auto-size step granularity (; Minimum auto-size text size (
+- `a.fv` — 579 行 — select max(session) from records; delete from records; delete from summary
+- `a.fw` — 997 行
+- `a.g3` — 84 行 — scene_app_contents; auto_skip_config; magisk_modules
+- `a.gk0` — 283 行 — Method not decompiled: a.gk0.a(a.gk0, a.kz):java.lang.Object; FloatTemperature; $lastClickTime
+- `a.gt1` — 33 行
+- `a.h81` — 1134 行 — select session, fps_variance, fps_avg from session_summary; UPDATE session SET cloud_id = ''; PRAGMA table_info(fps_record)
+- `a.ho` — 144 行 — AppCompatSpinner
+- `a.il` — 68 行 — priority; size; path
+- `a.je` — 38 行 — getString(R.string.pb_temp_high_full); getString(R.string.pb_temp_high)
+- `a.jt0` — 135 行 — Method not decompiled: a.jt0.f():double; format(format, *args); %.2fW
+- `a.k11` — 224 行 — accessibility; meizu
+- `a.k31` — 88 行
+- `a.kf1` — 57 行 — $listener; this$0; item
+- `a.ko` — 119 行
+- `a.kq1` — 241 行 — /sys/class/thermal/thermal_message/board_sensor_temp; /sys/class/thermal/thermal_message/dynamic_tj; /sys/devices/virtual/xr_thermal/lpc/throttle
+- `a.ks` — 126 行 — , 0, false, 6), am1.n2(str2, ; format(format, *args); %.1fW?
+- `a.kx` — 221 行 — Method not decompiled: a.kx.c(android.content.res.Resources, int, android.content.res.Resources$Theme):a.kx; context.getString(R.string.file_open_sele…
+- `a.l41` — 79 行 — adb-monitor-full; cpu_instructions; get-accurate-fps
+- `a.li0` — 206 行 — FloatMonitorMini; batterymanager; monitor_mini
+- `a.lm0` — 20 行 — TEMPERATURE; CAPACITY; LOAD
+- `a.mb1` — 37 行
+- `a.no` — 428 行 — Method not decompiled: a.no.<init>(android.content.Context, android.util.AttributeSet):void; Could not read android:spinnerMode; AppCompatSpinner
+- `a.o9` — 96 行 — cpu_temperature;     ≥90℃ ; sessionId
+- `a.p80` — 141 行 — custom-cache; $dialog
+- `a.p91` — 122 行 — recyclerView.context.obt…attr.textColorSecondary)); parent; canvas
+- `a.pp0` — 205 行 — Method not decompiled: a.pp0.D(android.view.View, android.os.Bundle):void; getString(R.string.schedule_remove_outside); this.requireContext().applicat…
+- `a.ps` — 51 行 — /sys/class/power_supply/battery/constant_charge_current_max; /sys/class/xm_power/charger/charger_thermal/wired_chg_curr; /sys/class/power_supply/main/…
+- `a.q00` — 20 行 — TEMPERATURE; CAPACITY; LOAD
+- `a.q30` — 3580 行 — Method not decompiled: a.q30.G(android.content.Context, java.lang.String):java.lang.String; /sbin:/system/sbin:/system/bin:/system/xbin:/odm/bin:/vend…
+- `a.rh0` — 190 行 — /system/fonts/DroidSansMono.ttf; monitor_general; batterymanager
+- `a.sf` — 43 行 —  and input 
+- `a.t10` — 56 行 — /sys/class/devfreq/mtk-dvfsrc-devfreq/available_frequencies; /sys/devices/system/cpu/bus_dcvs/DDR/cur_freq; /clk/measure_only_mccc_clk/clk_measure
+- `a.u7` — 91 行 — getString(R.string.fs_offer_failed); , str) : dl1.h(
+- `a.u90` — 795 行 — context.getString(R.string.monitor_customize); context; view
+- `a.uz0` — 304 行 — Could not invoke setEpicenterBounds on PopupWindow; setClipToScreenEnabled; setEpicenterBounds
+- `a.vc1` — 238 行 — Attempting to reset temp-detached ViewHolder: ;  + Integer.toHexString(hashCode()) + ;  undefined adapter position
+- `a.vw0` — 176 行 — context.openOrCreateData…ntext.MODE_PRIVATE, null); /odm/etc/default_cloud.json; rawQuery(sql, arrayOf())
+- `a.w01` — 162 行 — jadx.core.dex.visitors.regions.SwitchOverStringVisitor$SwitchData.getNewCases(); this as java.lang.String…ing(startIndex, endIndex); this as java.lang…
+- `a.w31` — 788 行 — from(mContext).inflate(R.layout.fw_logview, null); https://play.google.com/store/apps/details?id=; https://vtools.oss-cn-beijing.aliyuncs.com/
+- `a.wf1` — 402 行 — file:///android_asset/kr-script/miui/miui-thermal.xml; context.getString(R.string.schedule_feature_fps); this as java.lang.String).toLowerCase(locale)
+- `a.x00` — 20 行 — TEMPERATURE; CAPACITY; LOAD
+- `a.x8` — 200 行 —  + sq.h2(strArr2) : ; clusters[i].first(); chart-cpu-options
+- `a.xk1` — 2846 行 — Method not decompiled: a.xk1.a0(java.util.ArrayList, java.util.HashSet, java.lang.String):java.util.ArrayList; jadx.core.dex.visitors.regions.SwitchOv…
+- `a.xl` — 400 行 — Method not decompiled: a.xl.<init>(android.content.Context, int):void
+- `a.y1` — 260 行 — this as java.lang.String).getBytes(charset); android.permission.WRITE_EXTERNAL_STORAGE; android.permission.READ_EXTERNAL_STORAGE
+- `a.y81` — 113 行 — temperature_avg; load_period_ms; step_duration
+- `a.yb0` — 239 行 — Method not decompiled: a.yb0.b(android.view.MotionEvent, int):boolean
+- `a.zi` — 336 行 — inflater.inflate(R.layou…ery_group, parent, false); context.getString(R.string.power_group_standby); convertView.findViewById(R.id.itemTemperature)
+- `a.zs0` — 191 行 — attempting to post unregistered view!; RV Nested Prefetch; RV Prefetch
+- `androidx.activity.result.a` — 174 行 — Dropping pending result for request ; ActivityResultRegistry; LifecycleOwner 
+- `androidx.coordinatorlayout.widget.CoordinatorLayout` — 1318 行 — Method not decompiled: androidx.coordinatorlayout.widget.CoordinatorLayout.onMeasure(int, int):void; Method not decompiled: androidx.coordinatorlayout…
+- `androidx.core.widget.NestedScrollView` — 1331 行 — Method not decompiled: androidx.core.widget.NestedScrollView.computeScroll():void; Expected theme to define listPreferredItemHeight.;  in onInterceptT…
+- `com.google.android.material.button.MaterialButton` — 772 行 — iconSize cannot be less than 0; MaterialButton
+- `com.google.android.material.chip.Chip` — 1878 行 — Method not decompiled: com.google.android.material.chip.Chip.dispatchKeyEvent(android.view.KeyEvent):boolean; Method not decompiled: com.google.androi…
+- `com.google.android.material.datepicker.MaterialCalendarGridView` — 123 行
+- `com.omarea.data.customer.BatteryReceiver` — 431 行 — Method not decompiled: com.omarea.data.customer.BatteryReceiver.setChargerLimitToValue(int, a.ne0, boolean):void; Method not decompiled: com.omarea.da…
+- `com.omarea.model.BatteryStatus` — 18 行
+- `com.omarea.model.ChargeStatRecord` — 12 行
+- `com.omarea.model.PowerStatAVG` — 16 行
+- `com.omarea.ui.BatteryRealtimeStatus` — 188 行 — context.obtainStyledAttr…trs, R.styleable.NavItem); settings get global stay_on_while_plugged_in; battery_capacity_chart
+- `com.omarea.ui.charge.ChargeCurveView` — 555 行 — Method not decompiled: com.omarea.ui.charge.ChargeCurveView.onTouchEvent(android.view.MotionEvent):boolean; createBitmap(width, heig… Bitmap.Config.AR…
+- `com.omarea.ui.fps.CpuCyclesView` — 324 行 — cpuFrequencyUtils.clusterInfo.last().last(); cpuFrequencyUtils.clusterInfo.last(); cpuFrequencyUtils.clusterInfo
+- `com.omarea.ui.fps.CpuTemperatureView` — 167 行 — format(format, *args); CPU %.1f℃; context
+- `com.omarea.ui.fps.FpsDataView` — 242 行 — format(format, *args); rightDIMENSION; Discard %d
+- `com.omarea.ui.fw.FloatMonitorRender` — 851 行 — Method not decompiled: com.omarea.ui.fw.FloatMonitorRender.c(com.omarea.ui.fw.FloatMonitorRender, a.kz):java.lang.Object; Method not decompiled: com.o…
+- …另有 9 个同类文件
+
+### 限频 / 旁路供电（19）
+
+- `a.am1` — 479 行 — Method not decompiled: a.am1.F2(java.lang.String, char[]):java.lang.String; this as java.lang.String…ing(startIndex, endIndex); stringBuilder.append(t…
+- `a.cc0` — 200 行 — accessibility
+- `a.h81` — 1134 行 — select session, fps_variance, fps_avg from session_summary; UPDATE session SET cloud_id = ''; PRAGMA table_info(fps_record)
+- `a.i9` — 221 行 — context.getString(R.string.schedule_bypass_power); $recyclerLayoutParams; $layoutManager
+- `a.jd1` — 160 行 — $this$$receiver;  + ld1Var.b + ;  (120Hz)
+- `a.lb1` — 42 行
+- `a.qm1` — 55 行 — /vm_swappiness_threshold2; /vm_swappiness_threshold1; /hybridswapd_swappiness
+- `a.qx0` — 177 行 — low_battery_threshold; brightness_threshold; High - Middle - Low
+- `a.rs` — 133 行 — /sys/devices/platform/11e01000.i2c/i2c-5/5-0034/11e01000.i2c:mt6375@34:mtk_gauge/power_supply/battery/night_charging; /sys/class/power_supply/battery/…
+- `a.rw` — 65 行 — versionCode; buildTime; executor
+- `a.wf1` — 402 行 — file:///android_asset/kr-script/miui/miui-thermal.xml; context.getString(R.string.schedule_feature_fps); this as java.lang.String).toLowerCase(locale)
+- `a.xz` — 93 行 — $this$$receiver; visible; always
+- `a.yz` — 71 行 — $this$$receiver; visible; always
+- `androidx.appcompat.widget.SearchView` — 959 行 — android.speech.extra.RESULTS_PENDINGINTENT_BUNDLE; android.speech.extra.RESULTS_PENDINGINTENT; android.speech.action.RECOGNIZE_SPEECH
+- `com.omarea.scene_mode.BypassTileService` — 80 行 — getString(R.string.device_unsupport); getString(R.string.error_root); cmd statusbar collapse
+- `com.omarea.vtools.R` — 9123 行
+- `com.omarea.vtools.activities.ActivityChargeControl` — 235 行 — Method not decompiled: com.omarea.vtools.activities.ActivityChargeControl.onCreate(android.os.Bundle):void; battery_bp_level_desc.co…string.battery_bp…
+- `com.omarea.vtools.activities.ActivityChargeStat` — 181 行 — Method not decompiled: com.omarea.vtools.activities.ActivityChargeStat.r():void; charge_capacity_legend2; charge_capacity_legend
+- `com.omarea.vtools.activities.ActivityPowerStat` — 321 行 — getString(R.string.menu_power_utilization); Method not decompiled: a.oe.run():void; nav_scene_service_not_active
+
+### 监视 / 帧率记录（55）
+
+- `a.ad` — 45 行 — getString(R.string.md_refresh_interval, it * 100); getString(R.string.md_line_height, it + 100); getString(R.string.md_scale, it + 100)
+- `a.b71` — 109 行 — float_accessibility_overlay; dumpsys battery reset; frame_time_monitor
+- `a.bd` — 60 行 — monitor_general2_scale; monitor_general2_lh
+- `a.bi` — 122 行 — getString(R.string.fps_delete_desc); getString(R.string.fps_all_apps); getString(R.string.fps_delete)
+- `a.bk0` — 241 行 — process_list.context; FloatTaskManager; processInfo.name
+- `a.c80` — 36 行 — scene:monitor_fps; selected
+- `a.c9` — 372 行 — Method not decompiled: a.c9.e(java.lang.Object):java.lang.Object; insert into clip_transition_ids values ; insert into fps_record(id, session, 
+- `a.d80` — 121 行 — context.getString(R.string.task_choose_actions); custom-action-picker; scene:monitor_fps
+- `a.da` — 129 行 — select id, cloud_id from session; delete from session_summary; delete from fps_record
+- `a.de1` — 361 行 — Method not decompiled: a.de1.i(android.content.Context, int, android.graphics.drawable.Drawable):boolean; Method not decompiled: a.de1.e(int, android.…
+- `a.do0` — 1057 行 — Method not decompiled: a.do0.T(a.do0, a.kz):java.lang.Object; Method not decompiled: a.do0.c0(a.kz):java.lang.Object; getString(R.string.home_core_swi…
+- `a.ef1` — 272 行 — getString(R.string.fps_export_confirm); getString(R.string.fps_export_csv); monitor_general2_refresh
+- `a.er0` — 192 行 — #aa888888; #40888888; #888888
+- `a.fv` — 579 行 — select max(session) from records; delete from records; delete from summary
+- `a.gi0` — 315 行 — Method not decompiled: a.gi0.a(a.gi0, a.kz):java.lang.Object; findViewById(R.id.duration_10m); findViewById(R.id.duration_15m)
+- `a.gk0` — 283 行 — Method not decompiled: a.gk0.a(a.gk0, a.kz):java.lang.Object; FloatTemperature; $lastClickTime
+- `a.gz` — 138 行 — Method not decompiled: a.gz.b(android.content.Context, int):android.content.res.ColorStateList; android.permission.POST_NOTIFICATIONS; permission must…
+- `a.h81` — 1134 行 — select session, fps_variance, fps_avg from session_summary; UPDATE session SET cloud_id = ''; PRAGMA table_info(fps_record)
+- `a.ih0` — 64 行 — from(mContext).inflate(R…yout.fw_frame_time, null); view.findViewById(R.id.ft_view); context
+- `a.k00` — 447 行 — Method not decompiled: a.k00.close():void; Idle worker keep alive time ;  should be at least 1
+- `a.kh1` — 533 行 — Method not decompiled: a.kh1.e(boolean, int, a.kz):java.lang.Object; settings put secure location_providers_allowed -gps,-network; Method not decompil…
+- `a.l41` — 79 行 — adb-monitor-full; cpu_instructions; get-accurate-fps
+- `a.li0` — 206 行 — FloatMonitorMini; batterymanager; monitor_mini
+- `a.ne0` — 87 行 — BATTERY_CAPACITY_CHANGED; CHARGE_CONFIG_CHANGED; ACCESSIBILITY_SERVICE
+- `a.ni` — 46 行 — <anonymous parameter 0>; this$0
+- `a.ni0` — 36 行 — context.applicationContext; activity
+- `a.nn` — 1342 行 — Method not decompiled: a.nn.H(a.mn, android.view.KeyEvent):void; Method not decompiled: a.nn.x(android.view.KeyEvent):boolean; Method not decompiled: …
+- `a.oi0` — 31 行
+- `a.p9` — 76 行 — /system/fonts/DroidSansMono.ttf; defaultCharset(); logs.toString()
+- `a.pi0` — 28 行
+- `a.pm0` — 283 行 — #aa888888; #8087d3ff; #40888888
+- `a.qh0` — 141 行 — mContext.getSharedPrefer…FS, Context.MODE_PRIVATE); base.createConfigurationContext(config); monitor_general2_refresh
+- `a.rh0` — 190 行 — /system/fonts/DroidSansMono.ttf; monitor_general; batterymanager
+- `a.ri0` — 96 行 — Method not decompiled: a.ri0.e(java.lang.Object):java.lang.Object
+- `a.si0` — 29 行
+- `a.t01` — 143 行 — LruCache[maxSize=%d,hits=%d,misses=%d,hitRate=%d%%]; .sizeOf() is reporting inconsistent results!; Method not decompiled: a.t01.c(int):void
+- `a.tq0` — 65 行 — $threadsRealtimeState; this$0; $text
+- `a.u90` — 795 行 — context.getString(R.string.monitor_customize); context; view
+- `a.uj0` — 114 行 — context.applicationContext; SCENE ; V2509A
+- `a.vh0` — 84 行 — scene_actions_enter; scene_actions_exit; scene:monitor_fps
+- `a.vp` — 40 行 — Method not decompiled: a.vp.run():void; monitor_general; monitor_mini
+- `a.wf1` — 402 行 — file:///android_asset/kr-script/miui/miui-thermal.xml; context.getString(R.string.schedule_feature_fps); this as java.lang.String).toLowerCase(locale)
+- `a.wi0` — 170 行 — Method not decompiled: a.wi0.a(a.wi0, a.kz):java.lang.Object; from(mContext).inflate(R.layout.fw_threads, null); view.findViewById(R.id.fw_thread_deta…
+- `a.x3` — 52 行 — processBarDialog; this$0
+- `a.yh0` — 46 行 — frame_time_monitor; low_fps
+- `com.omarea.model.SceneConfigInfo` — 15 行
+- `com.omarea.ui.FloatMonitorBatteryView` — 90 行 — context.obtainStyledAttr…trs, R.styleable.RamInfo); context; canvas
+- `com.omarea.ui.FloatMonitorChartView` — 94 行 — context.obtainStyledAttr…trs, R.styleable.RamInfo); context; canvas
+- `com.omarea.ui.fw.FloatMonitorBatteryView` — 91 行 — context.obtainStyledAttr…trs, R.styleable.RamInfo); context; canvas
+- `com.omarea.ui.fw.FloatMonitorChartView` — 95 行 — context.obtainStyledAttr…trs, R.styleable.RamInfo); context; canvas
+- `com.omarea.ui.fw.FloatMonitorRender` — 851 行 — Method not decompiled: com.omarea.ui.fw.FloatMonitorRender.c(com.omarea.ui.fw.FloatMonitorRender, a.kz):java.lang.Object; Method not decompiled: com.o…
+- `com.omarea.vtools.R` — 9123 行
+- `com.omarea.vtools.activities.ActivityAppDetails` — 521 行 — Method not decompiled: com.omarea.vtools.activities.ActivityAppDetails.onCreate(android.os.Bundle):void; getString(R.string.task_choose_actions); scen…
+- `com.omarea.vtools.activities.ActivityMonitorDesigner` — 157 行 — getString(R.string.md_filter_chart); getString(R.string.md_filter_text); getString(R.string.md_filter_all)
+- `com.omarea.vtools.activities.ActivityOtherSettings` — 542 行 — Method not decompiled: com.omarea.vtools.activities.ActivityOtherSettings.onThemeClick(android.view.View):void; Method not decompiled: com.omarea.vtoo…
+
+### 前台识别（143）
+
+- `a.a0` — 43 行
+- `a.a30` — 34 行 — notify-accessibility-state
+- `a.ae0` — 93 行
+- `a.ar` — 64 行 — com.android.systemui; com.tencent.mobileqq; com.android.settings
+- `a.as` — 206 行 — Theme.AppCompat; accessibility
+- `a.ay1` — 56 行 — stopForeground; setForeground
+- `a.b71` — 109 行 — float_accessibility_overlay; dumpsys battery reset; frame_time_monitor
+- `a.bt1` — 37 行
+- `a.c1` — 59 行 — context.getString(R.stri…sibility_please_activate); android.settings.ACCESSIBILITY_SETTINGS
+- `a.cc0` — 200 行 — accessibility
+- `a.d4` — 142 行 — /sys/devices/system/cpu/bus_dcvs/DDR/available_frequencies; this as java.lang.String).toUpperCase(Locale.ROOT); AccessibilitySceneMode
+- `a.dj0` — 72 行 — AccessibilitySceneMode; dynamic_control; serviceInfo.id
+- `a.dv0` — 26 行
+- `a.dw` — 65 行
+- `a.eb` — 80 行 — getString(R.string.img_saved_path); getString(R.string.img_succeed); getString(R.string.img_fail)
+- `a.eo1` — 87 行
+- `a.eq` — 42 行
+- `a.et1` — 157 行 — WindowInsetsCompat
+- `a.g0` — 180 行 — AccessibilityActionCompat: ; ACTION_UNKNOWN
+- `a.ga1` — 562 行 — Method not decompiled: a.ga1.g(java.lang.String, a.kz):java.lang.Object; Method not decompiled: a.ga1.a(a.ga1, a.kz):java.io.Serializable; Scene.conte…
+- `a.gh0` — 68 行 — from(mContext).inflate(R.layout.fw_fas_stat, null); view.findViewById(R.id.ft_view); window
+- `a.h0` — 12 行
+- `a.hk` — 149 行 — this as java.lang.String).toLowerCase(locale); , c41Var.getVersionCode(), ; result[position]
+- `a.hn` — 301 行 — Window callback may not be null
+- `a.i0` — 275 行 — androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_ACTION_ID_KEY; androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_FLAGS_KEY; …
+- `a.ih0` — 64 行 — from(mContext).inflate(R…yout.fw_frame_time, null); view.findViewById(R.id.ft_view); context
+- `a.ip` — 71 行 — >, but returned null; android.widget.; android.webkit.
+- `a.j0` — 38 行
+- `a.j90` — 208 行 — msg.obj; onExit
+- `a.jt1` — 58 行
+- `a.jz0` — 82 行 — context
+- `a.k0` — 16 行
+- `a.k11` — 224 行 — accessibility; meizu
+- `a.kt1` — 28 行
+- `a.l0` — 13 行
+- `a.lb1` — 42 行
+- `a.le1` — 220 行 — getString(R.string.swap_swapfile_speed); format(this, *args); dd if=/dev/zero of=
+- `a.li0` — 206 行 — FloatMonitorMini; batterymanager; monitor_mini
+- `a.ln1` — 540 行 — AccessibilityNodeInfo.roleDescription; Tab not attached to a TabLayout; Unable to create badge
+- `a.lx` — 376 行 — /data/system/users/0/package-restrictions.xml.reservecopy; /data/system/users/0/package-restrictions.xml.fallback; requireContext().getStri….string.kr…
+- `a.m0` — 23 行
+- `a.mb1` — 37 行
+- `a.ms` — 104 行
+- `a.mu` — 113 行
+- `a.mz` — 1388 行 — /sys/devices/system/cpu/cpu4/cpufreq/scaling_available_frequencies; /sys/devices/system/cpu/cpu7/cpufreq/scaling_available_frequencies; Method not dec…
+- `a.n0` — 12 行
+- `a.ne0` — 87 行 — BATTERY_CAPACITY_CHANGED; CHARGE_CONFIG_CHANGED; ACCESSIBILITY_SERVICE
+- `a.nj` — 205 行 — this as java.lang.String).toLowerCase(locale); list!![position]; currentView
+- `a.nn` — 1342 行 — Method not decompiled: a.nn.H(a.mn, android.view.KeyEvent):void; Method not decompiled: a.nn.x(android.view.KeyEvent):boolean; Method not decompiled: …
+- `a.o20` — 36 行 — accessibility-daemon
+- `a.ob0` — 99 行 — androidx.drawerlayout.widget.DrawerLayout
+- `a.p0` — 54 行
+- `a.q61` — 1420 行 — Method not decompiled: a.q61.o(com.omarea.krscript.model.ActionNode, org.xmlpull.v1.XmlPullParser):void; Method not decompiled: a.q61.p(com.omarea.krs…
+- `a.qk` — 325 行 — Method not decompiled: a.qk.q(com.omarea.model.ProcessInfo):boolean; this as java.lang.String…ing(startIndex, endIndex); this as java.lang.String).toL…
+- `a.ql0` — 166 行
+- `a.qt1` — 341 行 —  does not fully implement ViewParent; performReceiveContent: ; mAccessibilityDelegate
+- `a.qy0` — 394 行 — Method not decompiled: a.qy0.onMeasure(int, int):void; androidx.appcompat.widget.LinearLayoutCompat
+- `a.r0` — 69 行 — context.packageManager.q…ivities(resolveIntent, 0); android.intent.category.HOME; android.intent.action.MAIN
+- `a.r11` — 40 行
+- `a.re0` — 98 行
+- `a.rh0` — 190 行 — /system/fonts/DroidSansMono.ttf; monitor_general; batterymanager
+- `a.sb0` — 173 行
+- `a.se` — 56 行 — getString(R.string.accessibility_please_activate); android.settings.ACCESSIBILITY_SETTINGS
+- `a.se0` — 265 行 — Method not decompiled: a.se0.m(int, android.graphics.Rect):boolean; View may not be null; android.view.View
+- `a.sh` — 191 行 — this as java.lang.String).toLowerCase(locale); list!![position]; currentView
+- `a.sm` — 313 行 — WrongConstant
+- `a.t` — 28 行 — ACCESSIBILITY_CLICKABLE_SPAN_ID
+- `a.t0` — 56 行
+- `a.tu1` — 188 行 — Method not decompiled: a.tu1.c(android.view.View, android.view.accessibility.AccessibilityEvent):void
+- `a.u` — 146 行 — androidx.view.accessibility.AccessibilityNodeInfoCompat.STATE_DESCRIPTION_KEY; androidx.view.accessibility.AccessibilityNodeInfoCompat.BOOLEAN_PROPERT…
+- `a.u11` — 51 行 — yMMMM
+- `a.u41` — 164 行 — Method not decompiled: a.u41.g(android.view.View, int, android.os.Bundle):boolean
+- `a.uh` — 126 行 — this as java.lang.String).toLowerCase(Locale.ROOT); list!![position]; keywords
+- `a.uh0` — 355 行 — com.tencent.mm.plugin.scanner.ui.widget.ScanSharedMaskView; com.tencent.mm.plugin.scanner.ui.ScanMaskView; android.widget.RelativeLayout
+- `a.uk` — 300 行 — Method not decompiled: a.uk.a(com.omarea.model.ProcessInfo):boolean; inflate(context, R.layou…item_process_small, null); this as java.lang.String…ing(…
+- `a.ur` — 87 行
+- `a.v` — 17 行
+- `a.v6` — 54 行 — /dev/cpuset/system-background/cpus; /dev/cpuset/background/cpus; /dev/cpuset/foreground/cpus
+- `a.w` — 131 行 — ACCESSIBILITY_CLICKABLE_SPAN_ID; A11yActionCompat
+- `a.w11` — 18 行
+- …另有 63 个同类文件
+
+### 内存 / swap（44）
+
+- `a.a9` — 465 行 — android.settings.ACTION_NOTIFICATION_LISTENER_SETTINGS; getString(R.string.fps_pk_invalid_uri); getString(R.string.fps_upload_5g_desc)
+- `a.b50` — 175 行 — nativePattern.matcher(in…).replaceAll(replacement); compile(pattern, ensureUnicodeCase(option.value)); this as java.lang.String).toLowerCase(locale)
+- `a.bo0` — 34 行 —  + longValue + ;  + i21Var.d + ; Memory Stat
+- `a.ch` — 61 行 — Method not decompiled: a.ch.a():void
+- `a.co0` — 31 行 —  + i21Var.d + ; Memory Stat;  + j2 + 
+- `a.d71` — 498 行 — settings put secure location_providers_allowed -gps; settings put secure location_providers_allowed +gps; view.context.getString(R…ing.file_delete_sel…
+- `a.do0` — 1057 行 — Method not decompiled: a.do0.T(a.do0, a.kz):java.lang.Object; Method not decompiled: a.do0.c0(a.kz):java.lang.Object; getString(R.string.home_core_swi…
+- `a.eh` — 137 行 — format(format, *args); tipStr.toString(); processBarDialog
+- `a.il` — 68 行 — priority; size; path
+- `a.le1` — 220 行 — getString(R.string.swap_swapfile_speed); format(this, *args); dd if=/dev/zero of=
+- `a.ms` — 104 行
+- `a.mz` — 1388 行 — /sys/devices/system/cpu/cpu4/cpufreq/scaling_available_frequencies; /sys/devices/system/cpu/cpu7/cpufreq/scaling_available_frequencies; Method not dec…
+- `a.nt` — 94 行
+- `a.ox0` — 71 行 — $this$$receiver; $this$arrayOf; visible
+- `a.p80` — 141 行 — custom-cache; $dialog
+- `a.pm1` — 96 行 — this as java.lang.String).substring(startIndex); /cache/force_compact.log; addin/force_compact.sh
+- `a.px0` — 140 行 — $this$$receiver; $this$arrayOf; visible
+- `a.ql` — 1305 行 — Method not decompiled: a.ql.w(java.lang.String):java.util.ArrayList; Method not decompiled: a.ql.Q(android.content.Context):void; this as java.lang.St…
+- `a.qm1` — 55 行 — /vm_swappiness_threshold2; /vm_swappiness_threshold1; /hybridswapd_swappiness
+- `a.qn0` — 36 行
+- `a.qx0` — 177 行 — low_battery_threshold; brightness_threshold; High - Middle - Low
+- `a.rm1` — 57 行 — kswapd_swappiness=; swapd_swappiness=; vm_swappiness=
+- `a.rx0` — 56 行 — $this$$receiver; $this$arrayOf; visible
+- `a.sm1` — 339 行 — this as java.lang.String).substring(startIndex); /sys/module/oplus_bsp_zram_opt/parameters; /sys/block/zram0/hybridswap_loop_device
+- `a.sn` — 938 行 — https://magisk-modules-repo.github.io/submission/modules.json; Method not decompiled: a.sn.u(android.view.View, a.lx1):a.lx1; Method not decompiled: a…
+- `a.sx0` — 22 行 — ctx.getString(id)
+- `a.up1` — 189 行 — /sys/module/lowmemorykiller/parameters/enable_adaptive_lmk; /sys/module/lowmemorykiller/parameters/minfree; JSONHelper>>>>setFiedlValue -> not supper …
+- `a.v4` — 153 行 — this as java.lang.String).toLowerCase(locale); , (String) ym1Var.a(), ; installedList!![i]
+- `a.wd` — 40 行 — $next; $tmp0
+- `a.wf1` — 402 行 — file:///android_asset/kr-script/miui/miui-thermal.xml; context.getString(R.string.schedule_feature_fps); this as java.lang.String).toLowerCase(locale)
+- `a.wh1` — 84 行 — fas.blackListFile.keys; fas.whiteListFile.keys; scene_black_list_spf
+- `a.wz` — 339 行 — FEAS | FAS | FASLite; proactive_reclaim; feas|fas|fas_lite
+- `a.yg` — 162 行 — getString(R.string.zram_resizing); getString(R.string.file_creating); /dev/block/zram0 
+- `a.zg` — 136 行 — getString(R.string.please_wait); android_dis_service_foreground; com.android.systemui_hide_su
+- `com.omarea.model.ProcessInfo` — 64 行 — D (device I/O); t (trace stop); K (wakekill)
+- `com.omarea.model.ZramMMStat` — 85 行 — <set-?>
+- `com.omarea.model.ZramWriteBackStat` — 45 行 — <set-?>
+- `com.omarea.ui.ZRamStateView` — 118 行 — context.obtainStyledAttr…trs, R.styleable.RamInfo); context.obtainStyledAttributes(attrsArray); context
+- `com.omarea.ui.fw.FloatMonitorRender` — 851 行 — Method not decompiled: com.omarea.ui.fw.FloatMonitorRender.c(com.omarea.ui.fw.FloatMonitorRender, a.kz):java.lang.Object; Method not decompiled: com.o…
+- `com.omarea.vtools.R` — 9123 行
+- `com.omarea.vtools.activities.ActivityPerfBench` — 517 行 — /data/adb/modules/scene_swap_controller/scripts/alive_benchmark.sh; dumpsys battery set level ; addin/alive_benchmark.sh
+- `com.omarea.vtools.activities.ActivitySwap` — 340 行 — Method not decompiled: com.omarea.vtools.activities.ActivitySwap.onCreate(android.os.Bundle):void; watermark_scale_factor_display; getString(R.string.…
+- `com.omarea.vtools.services.BootService` — 124 行 — Method not decompiled: com.omarea.vtools.services.BootService.onHandleIntent(android.content.Intent):void; getString(R.string.boot_script_running); ge…
+- `com.omarea.vtools.services.CompileService` — 291 行 — packageManager.getInstalledApplications(0); resetprop dalvik.vm.dex2oat-swap false; getString(R.string.dex2oat_completed)
+
+### 脚本引擎（479）
+
+- `a.a2` — 145 行 — values.get(this)
+- `a.a40` — 100 行
+- `a.a71` — 185 行 — currentValue; app-chooser; valueView
+- `a.a9` — 465 行 — android.settings.ACTION_NOTIFICATION_LISTENER_SETTINGS; getString(R.string.fps_pk_invalid_uri); getString(R.string.fps_upload_5g_desc)
+- `a.aa` — 34 行 — this$0
+- `a.ac` — 40 行 — /odm/etc/default_cloud.json; this$0
+- `a.ac0` — 86 行 — this$0
+- `a.ad` — 45 行 — getString(R.string.md_refresh_interval, it * 100); getString(R.string.md_line_height, it + 100); getString(R.string.md_scale, it + 100)
+- `a.ad0` — 31 行 — EmojiCompat.EmojiCompatInitializer.run
+- `a.ae` — 57 行
+- `a.af` — 119 行 — android; other; item
+- `a.af0` — 234 行 — governor_middle; $this$$receiver; governor_little
+- `a.af1` — 138 行 — nativePattern.matcher(in…).replaceAll(replacement); getString(R.string.fps_export_confirm); getString(R.string.fps_export_csv)
+- `a.ag` — 110 行 — scene1_contract; $heightInput; $clickItems
+- `a.ak` — 50 行
+- `a.ap1` — 31 行
+- `a.at` — 152 行 — createBitmap(w, h, Bitmap.Config.ARGB_8888); this$0
+- `a.au1` — 106 行 — iterator; array
+- `a.aw` — 154 行 — <anonymous parameter 0>; process_manager; compoundButton
+- `a.aw1` — 99 行 — absPath; folder; file
+- `a.ay` — 162 行
+- `a.ay1` — 56 行 — stopForeground; setForeground
+- `a.az0` — 64 行 — context
+- `a.b2` — 323 行 — Imagination; Qualcomm; NVIDIA
+- `a.b4` — 54 行 — <anonymous parameter 0>
+- `a.b40` — 103 行
+- `a.b50` — 175 行 — nativePattern.matcher(in…).replaceAll(replacement); compile(pattern, ensureUnicodeCase(option.value)); this as java.lang.String).toLowerCase(locale)
+- `a.b71` — 109 行 — float_accessibility_overlay; dumpsys battery reset; frame_time_monitor
+- `a.b8` — 51 行 — path; file
+- `a.b9` — 88 行 — getString(message); packageName; sessionId
+- `a.bd` — 60 行 — monitor_general2_scale; monitor_general2_lh
+- `a.be` — 98 行 — calcModes[it.getCheckedIndex()]; getString(R.string.pb_pi_warn); ) || xk1.g(str2, 
+- `a.be0` — 68 行 — conservative; compatible; $this$null
+- `a.bf` — 61 行 — process
+- `a.bf0` — 52 行 — $this$$receiver; visible; items
+- `a.bi` — 122 行 — getString(R.string.fps_delete_desc); getString(R.string.fps_all_apps); getString(R.string.fps_delete)
+- `a.bj1` — 50 行
+- `a.bk` — 222 行 — file:///android_asset/kr-script/pages/favorites.xml; context.resources.getStr…y.config_games_blacklist); packageManager.getApplic…ageManager.GET_META_…
+- `a.bk0` — 241 行 — process_list.context; FloatTaskManager; processInfo.name
+- `a.bl0` — 153 行
+- `a.bm0` — 98 行
+- `a.bt` — 132 行 — #20ffffff; #40ffffff; view
+- `a.bv` — 84 行 — refresh()V; saveLog()V; refresh
+- `a.bv0` — 31 行
+- `a.bv1` — 88 行
+- `a.bw` — 60 行
+- `a.bw1` — 75 行 — message; type
+- `a.by1` — 112 行 — logicalDensityDpi; mDisplayInfo; mMetrics
+- `a.bz0` — 94 行 — getString(R.string.kr_shortcut_create_fail); getString(R.string.kr_ushortcut_nsupported); clickableNode
+- `a.c11` — 249 行
+- `a.c2` — 561 行 — Method not decompiled: a.c2.W(com.omarea.krscript.model.ClickableNode):boolean; executeResultRoot(requir…hellScript, nodeInfoBase); requireContext().g…
+- `a.c4` — 80 行
+- `a.c5` — 105 行 — apps_search_box.text; $fileOpen; $file
+- `a.c61` — 33 行
+- `a.c71` — 256 行 — this as java.lang.String).toLowerCase(Locale.ROOT); ) || xk1.g(this.b.getType(), ; format(format, *args)
+- `a.c90` — 53 行 — selected
+- `a.ca1` — 47 行 — $this$$receiver; filter; cpu>0
+- `a.ce0` — 66 行 — $this$arrayOf; visible; always
+- `a.cf1` — 59 行 — $this$$receiver; remark
+- `a.cg` — 43 行 — Method not decompiled: a.cg.e(java.lang.Object):java.lang.Object; toolkit/busybox; busybox
+- `a.ch` — 61 行 — Method not decompiled: a.ch.a():void
+- `a.ci` — 43 行 — this$0
+- `a.ci1` — 114 行 — Cloud Request(account exist), Fail!; Cloud Request(exchangeCode), Fail!; /account-exist?t=
+- `a.cj0` — 52 行 — this$0
+- `a.cn` — 92 行
+- `a.ct0` — 37 行
+- `a.cy` — 108 行
+- `a.cz0` — 101 行 — Method not decompiled: a.cz0.<init>(android.content.Context, int, com.omarea.krscript.model.ClickableNode):void; clickableNode.pageConfigDir; decodeSt…
+- `a.d00` — 27 行
+- `a.d4` — 142 行 — /sys/devices/system/cpu/bus_dcvs/DDR/available_frequencies; this as java.lang.String).toUpperCase(Locale.ROOT); AccessibilitySceneMode
+- `a.d40` — 73 行
+- `a.d71` — 498 行 — settings put secure location_providers_allowed -gps; settings put secure location_providers_allowed +gps; view.context.getString(R…ing.file_delete_sel…
+- `a.d9` — 56 行 — <anonymous parameter 0>; session; id = ?
+- `a.db` — 53 行 — Flashing, Please wait……; Running, Please wait……; $outPath
+- `a.db0` — 54 行 — DisposeOnCancel[; InvokeOnCancel[
+- `a.dc1` — 49 行
+- `a.de0` — 137 行 — settings get global side_button; wxscan+ali_scan; $this$$receiver
+- `a.df0` — 81 行 — variance_adjust; $this$$receiver; $this$null
+- `a.dj0` — 72 行 — AccessibilitySceneMode; dynamic_control; serviceInfo.id
+- `a.dj1` — 52 行
+- …另有 399 个同类文件
+
+### 网络 / 云配置（142）
+
+- `a.a9` — 465 行 — android.settings.ACTION_NOTIFICATION_LISTENER_SETTINGS; getString(R.string.fps_pk_invalid_uri); getString(R.string.fps_upload_5g_desc)
+- `a.a90` — 157 行 — gridView.context; absListView; items
+- `a.ac` — 40 行 — /odm/etc/default_cloud.json; this$0
+- `a.ac0` — 86 行 — this$0
+- `a.af0` — 234 行 — governor_middle; $this$$receiver; governor_little
+- `a.ai` — 124 行 — filterApps[position]; parent
+- `a.b50` — 175 行 — nativePattern.matcher(in…).replaceAll(replacement); compile(pattern, ensureUnicodeCase(option.value)); this as java.lang.String).toLowerCase(locale)
+- `a.ba0` — 55 行 — vi/lastversion.json; AccessDenied; NoSuchKey
+- `a.bi1` — 156 行 — Method not decompiled: a.bi1.call():java.lang.Object; Cloud Request(wechat), Fail!; Cloud Request(alipay), Fail!
+- `a.br` — 100 行 — https://vtools.oss-cn-beijing.aliyuncs.com/addin/auto-skip-config-v1.json; delete from auto_skip_ids; stringBuilder.toString()
+- `a.c41` — 150 行
+- `a.c70` — 201 行 — activity.getString(R.string.user_exchange_exhaust); activity.getString(R.str…er_exchange_exhaust_desc); activity.getString(R.str…er_exchange_invalid_d…
+- `a.ci1` — 114 行 — Cloud Request(account exist), Fail!; Cloud Request(exchangeCode), Fail!; /account-exist?t=
+- `a.da` — 129 行 — select id, cloud_id from session; delete from session_summary; delete from fps_record
+- `a.dc` — 72 行 — getString(R.string.miui_format_error3)
+- `a.do0` — 1057 行 — Method not decompiled: a.do0.T(a.do0, a.kz):java.lang.Object; Method not decompiled: a.do0.c0(a.kz):java.lang.Object; getString(R.string.home_core_swi…
+- `a.e9` — 50 行 — /pvp/user-report-remark; cloudId; remark
+- `a.ec` — 106 行 — /odm/etc/default_cloud.json Not Found!; getString(R.string.miui_not_found); /odm/etc/default_cloud.json
+- `a.ef1` — 272 行 — getString(R.string.fps_export_confirm); getString(R.string.fps_export_csv); monitor_general2_refresh
+- `a.f30` — 1383 行 — Method not decompiled: a.f30.t(java.lang.String, java.lang.Double, a.kz):java.lang.Object; Method not decompiled: a.f30.y(int, java.lang.String, a.kz)…
+- `a.f6` — 83 行 — https://omarea.com/#/platform; android.intent.action.VIEW; 未找到可打开链接的应用
+- `a.fb0` — 162 行 — this as java.lang.String).toLowerCase(Locale.ROOT); context.getString(R.stri….kr_download_create_fail); this as java.lang.String).getBytes(charset)
+- `a.g81` — 32 行
+- `a.ga1` — 562 行 — Method not decompiled: a.ga1.g(java.lang.String, a.kz):java.lang.Object; Method not decompiled: a.ga1.a(a.ga1, a.kz):java.io.Serializable; Scene.conte…
+- `a.gb0` — 41 行 — android.intent.action.DOWNLOAD_COMPLETE; extra_download_id; download
+- `a.gc` — 35 行
+- `a.gj0` — 37 行 — quick_panel_page
+- `a.gl` — 301 行 — this as java.lang.String…ing(startIndex, endIndex); this as java.lang.String).substring(startIndex); filterResult[position]
+- `a.h81` — 1134 行 — select session, fps_variance, fps_avg from session_summary; UPDATE session SET cloud_id = ''; PRAGMA table_info(fps_record)
+- `a.ha` — 45 行 — this.filterResult.get(position); filterResult[position]; item.sessionId
+- `a.hk` — 149 行 — this as java.lang.String).toLowerCase(locale); , c41Var.getVersionCode(), ; result[position]
+- `a.hm1` — 668 行 — Method not decompiled: a.hm1.u(java.lang.String, java.lang.String):java.lang.String; context.getString(R.stri…r_write_external_storage); this as java.…
+- `a.hp0` — 39 行 — getString(R.string.schedule_cloud_get_failure)
+- `a.i7` — 77 行 — request.toString(); share-start; share_key
+- `a.i9` — 221 行 — context.getString(R.string.schedule_bypass_power); $recyclerLayoutParams; $layoutManager
+- `a.ia` — 85 行 — fpsWatchStore; 数据上传失败，功能暂未开放; it.beginTime
+- `a.ic` — 61 行 — getString(R.string.miui_ok_need_reboot); getString(R.string.miui_format_error); booster_config
+- `a.j7` — 76 行 — request.toString(); share-start; share_key
+- `a.k10` — 225 行 — Method not decompiled: a.k10.performFiltering(java.lang.CharSequence):android.widget.Filter$FilterResults; this as java.lang.String).toLowerCase(local…
+- `a.k20` — 128 行 — this as java.lang.String…ing(startIndex, endIndex); decode(content, Base64.N…DDING or Base64.URL_SAFE); this as java.lang.String).substring(startIndex…
+- `a.kf1` — 57 行 — $listener; this$0; item
+- `a.l60` — 229 行 — themeMode; $editing; context
+- `a.la1` — 65 行 — this as java.lang.String).getBytes(charset); /cloud-scheduler-threads; version-update
+- `a.ld` — 262 行 — value as JSONObject).keys(); response.keys(); /sync-download
+- `a.lj1` — 50 行
+- `a.lu0` — 131 行 — sh /storage/emulated/0/Android/data/com.omarea.vtools/rish.sh -c '; this as java.lang.String).getBytes(charset); Cloud Request(exchangeCode), Fail!
+- `a.lx` — 376 行 — /data/system/users/0/package-restrictions.xml.reservecopy; /data/system/users/0/package-restrictions.xml.fallback; requireContext().getStri….string.kr…
+- `a.me` — 53 行 — $this$$receiver; ddrMinFreq; durationMS
+- `a.mp0` — 47 行 — CLOUD_PROFILE_VERSION; CLOUD_PROFILE_BRANCH; dynamic_control
+- `a.n1` — 937 行 — /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_governors; /data/misc/apexdata/com.android.wifi/WifiConfigStore.xml; alipayqr://platformapi/sta…
+- `a.n6` — 61 行 — this$0
+- `a.nu0` — 217 行 — this as java.lang.String).getBytes(charset); beforeReadResponse(connection).inputStream; URL(URL(url), location).toString()
+- `a.o8` — 76 行 — $configName; $fileOpen; this$0
+- `a.p20` — 93 行 — Method not decompiled: a.p20.i(java.lang.Object):java.lang.Object; readBuffer; input
+- `a.p4` — 113 行 — <name for destructuring parameter 0>; $this$$receiver; durationMS
+- `a.ph1` — 159 行 — /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_governors; this as java.lang.String).toLowerCase(locale); this as java.lang.String).getBytes(ch…
+- `a.pp0` — 205 行 — Method not decompiled: a.pp0.D(android.view.View, android.os.Bundle):void; getString(R.string.schedule_remove_outside); this.requireContext().applicat…
+- `a.q30` — 3580 行 — Method not decompiled: a.q30.G(android.content.Context, java.lang.String):java.lang.String; /sbin:/system/sbin:/system/bin:/system/xbin:/odm/bin:/vend…
+- `a.qj0` — 48 行
+- `a.ql` — 1305 行 — Method not decompiled: a.ql.w(java.lang.String):java.util.ArrayList; Method not decompiled: a.ql.Q(android.content.Context):void; this as java.lang.St…
+- `a.rd` — 46 行 — $this$$receiver; durationMS; targetLoad
+- `a.rh1` — 81 行 — http://scene7.omarea.com:8080; https://vtools.online; https://omarea.com
+- `a.rj0` — 68 行
+- `a.rj1` — 125 行 — <anonymous parameter 0>; custom-cache; daemon_auto
+- `a.rz0` — 77 行
+- `a.s4` — 62 行 — progressBarDialog
+- `a.sc` — 74 行 — /scene-magisk-share; detailContent; versionCode
+- `a.sd` — 356 行 — $inputHandler; $currentValue; symbolGroups
+- `a.sg0` — 249 行 — this as java.lang.String…ing(startIndex, endIndex); nativePattern.matcher(in…).replaceAll(replacement); this as java.lang.String).substring(startIndex…
+- `a.sn` — 938 行 — https://magisk-modules-repo.github.io/submission/modules.json; Method not decompiled: a.sn.u(android.view.View, a.lx1):a.lx1; Method not decompiled: a…
+- `a.so0` — 40 行 — android.intent.action.VIEW; http://vtools.omarea.com/; Failed to open browser!
+- `a.u4` — 46 行 — processBarDialog; this$0
+- `a.v01` — 147 行 — this as java.lang.String…ing(startIndex, endIndex); Module(Zip) SecurityException EntryName: ; android.intent.action.DOWNLOAD_COMPLETE
+- `a.v2` — 112 行 — getString(R.string.please_wait); android.intent.action.VIEW; https://www.paypal.
+- `a.v7` — 69 行 — FileWrite.Downloads; request.toString(); passphrase
+- `a.vc` — 122 行 — value
+- `a.vw0` — 176 行 — context.openOrCreateData…ntext.MODE_PRIVATE, null); /odm/etc/default_cloud.json; rawQuery(sql, arrayOf())
+- `a.w31` — 788 行 — from(mContext).inflate(R.layout.fw_logview, null); https://play.google.com/store/apps/details?id=; https://vtools.oss-cn-beijing.aliyuncs.com/
+- `a.w71` — 37 行
+- `a.wf1` — 402 行 — file:///android_asset/kr-script/miui/miui-thermal.xml; context.getString(R.string.schedule_feature_fps); this as java.lang.String).toLowerCase(locale)
+- …另有 62 个同类文件

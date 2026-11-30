@@ -1,0 +1,24 @@
+// sub_35c340 at 0x35c340, from daemon_fixed.bin. Approximate pseudo-C from the built-in decompiler.
+int64_t sub_35c340()
+{
+    while (true) {
+        x16 = *(void*)(x28 + 16);
+        if (sp <= x16 /* unsigned */) {
+            sub_369af0(x0, x1, x2, x30);
+            continue;
+        } else {
+            break;
+        }
+        break;
+    }
+    stack_40 = x30;
+    stack_8 = x29;
+    x2 = *(void*)(x26 + 0x18)[0]; x5 = *(void*)(x26 + 0x18)[1];
+    x0 = *(void*)(x26 + 8)[0]; x1 = *(void*)(x26 + 8)[1];
+    x3 = *(void*)(x5)[0]; x4 = *(void*)(x5)[1];
+    sub_35c380();
+    x29 = stack_8;
+    x30 = stack_0;
+    return x0;
+}
+

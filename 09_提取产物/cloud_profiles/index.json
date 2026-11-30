@@ -1,0 +1,645 @@
+{
+ "canoe": {
+  "lp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_elp.json",
+    "_games.json",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "LP",
+   "versionCode": 20261105
+  },
+  "hp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_games.json",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "HP",
+   "versionCode": 20261105
+  },
+  "ep": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_games.json",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "EP",
+   "versionCode": 20261106
+  }
+ },
+ "sun": {
+  "lp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_elp.json",
+    "_games.json",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "LP",
+   "versionCode": 20261007
+  },
+  "hp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_games.json",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "HP",
+   "versionCode": 20261007
+  },
+  "ep": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_games.json",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "EP",
+   "versionCode": 20261007
+  }
+ },
+ "pineapple": {
+  "lp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_elp.json",
+    "_games.json",
+    "_whitelist.json",
+    "ddr_mapping.conf",
+    "fas_offset.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "LP",
+   "versionCode": 20261007
+  },
+  "hp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_games.json",
+    "_whitelist.json",
+    "ddr_mapping.conf",
+    "fas_offset.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "HP",
+   "versionCode": 20261007
+  },
+  "ep": {
+   "files": [
+    "_apps.json",
+    "_games.json",
+    "_whitelist.json",
+    "ddr_mapping.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "EP",
+   "versionCode": 20261007
+  }
+ },
+ "kalama": {
+  "lp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_elp.json",
+    "_games.json",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "LP",
+   "versionCode": 20261007
+  },
+  "hp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_games.json",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "HP",
+   "versionCode": 20261007
+  },
+  "ep": {
+   "files": [
+    "_apps.json",
+    "_games.json",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "EP",
+   "versionCode": 20261007
+  }
+ },
+ "cape": {
+  "lp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_elp.json",
+    "_games.json",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "LP",
+   "versionCode": 20261007
+  },
+  "hp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_games.json",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "HP",
+   "versionCode": 20261007
+  },
+  "ep": {
+   "files": [
+    "_apps.json",
+    "_games.json",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "EP",
+   "versionCode": 20261027
+  }
+ },
+ "ukee": {
+  "lp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_elp.json",
+    "_games.json",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "LP",
+   "versionCode": 20261007
+  },
+  "hp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_games.json",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "HP",
+   "versionCode": 20261007
+  },
+  "ep": {
+   "files": [
+    "_apps.json",
+    "_games.json",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "EP",
+   "versionCode": 20261027
+  }
+ },
+ "waipio": {
+  "lp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_elp.json",
+    "_games.json",
+    "_launcher.json",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "LP",
+   "versionCode": 20261007
+  },
+  "hp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_games.json",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "HP",
+   "versionCode": 20261007
+  }
+ },
+ "lahaina": {
+  "lp": {
+   "files": [
+    "_apps.json",
+    "_elp.json",
+    "_games.json",
+    "_sgame.json",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "LP",
+   "versionCode": 20261007
+  },
+  "hp": {
+   "files": [
+    "_apps.json",
+    "_games.json",
+    "_sgame.json",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "HP",
+   "versionCode": 20261007
+  }
+ },
+ "mt6989": {
+  "lp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_elp.json",
+    "_games.json",
+    "ddr_mapping.conf",
+    "fas_offset.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "LP",
+   "versionCode": 20261007
+  },
+  "hp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_games.json",
+    "ddr_mapping.conf",
+    "fas_offset.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "HP",
+   "versionCode": 20261007
+  },
+  "ep": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_games.json",
+    "ddr_mapping.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "EP",
+   "versionCode": 20261007
+  }
+ },
+ "mt6985": {
+  "lp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_elp.json",
+    "_games.json",
+    "ddr_mapping.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "LP",
+   "versionCode": 20261007
+  },
+  "hp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_games.json",
+    "ddr_mapping.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "HP",
+   "versionCode": 20261007
+  },
+  "ep": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_games.json",
+    "ddr_mapping.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "EP",
+   "versionCode": 20261007
+  }
+ },
+ "mt6983": {
+  "lp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_elp.json",
+    "_games.json",
+    "_scanner.json",
+    "_standby.json",
+    "ddr_mapping.conf",
+    "fas_offset.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "LP",
+   "versionCode": 20261007
+  },
+  "hp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_games.json",
+    "ddr_mapping.conf",
+    "fas_offset.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "HP",
+   "versionCode": 20261007
+  },
+  "ep": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_games.json",
+    "ddr_mapping.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "EP",
+   "versionCode": 20261007
+  }
+ },
+ "mt6895": {
+  "lp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_elp.json",
+    "_games.json",
+    "_scanner.json",
+    "_standby.json",
+    "ddr_mapping.conf",
+    "fas_offset.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "LP",
+   "versionCode": 20261007
+  },
+  "hp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_games.json",
+    "ddr_mapping.conf",
+    "fas_offset.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "HP",
+   "versionCode": 20261007
+  },
+  "ep": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_games.json",
+    "ddr_mapping.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "EP",
+   "versionCode": 20261007
+  }
+ },
+ "mt6893": {
+  "lp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_elp.json",
+    "_games.json",
+    "_scanner.json",
+    "fas_offset.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "LP",
+   "versionCode": 20261007
+  },
+  "hp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_games.json",
+    "fas_offset.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "HP",
+   "versionCode": 20261007
+  }
+ },
+ "mt6897": {
+  "lp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_elp.json",
+    "_games.json",
+    "ddr_mapping.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "LP",
+   "versionCode": 20261007
+  },
+  "hp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_games.json",
+    "ddr_mapping.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "HP",
+   "versionCode": 20261007
+  }
+ },
+ "mt6991": {
+  "hp": {
+   "files": [
+    "_apps.json",
+    "_games.json",
+    "ddr_mapping.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "HP",
+   "versionCode": 20261007
+  },
+  "ep": {
+   "files": [
+    "_apps.json",
+    "_games.json",
+    "ddr_mapping.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "EP",
+   "versionCode": 20261007
+  }
+ },
+ "mt6993": {
+  "hp": {
+   "files": [
+    "_apps.json",
+    "_games.json",
+    "ddr_mapping.conf",
+    "fas_offset.conf",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "HP",
+   "versionCode": 20261030
+  }
+ },
+ "kona": {
+  "hp": {
+   "files": [
+    "_apps.json",
+    "_elp.json",
+    "_games.json",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "HP",
+   "versionCode": 20261007
+  }
+ },
+ "msmnile": {
+  "hp": {
+   "files": [
+    "_apps.json",
+    "_camera.json",
+    "_elp.json",
+    "_games.json",
+    "manifest.json",
+    "powercfg.sh",
+    "profile.json",
+    "threads.json"
+   ],
+   "version": "HP",
+   "versionCode": 20261007
+  }
+ }
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:id="@+id/input_view_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/textSmall"/>
+    <androidx.appcompat.widget.AppCompatEditText
+        android:textSize="14dp"
+        android:id="@+id/input_view_edit"
+        android:background="@null"
+        android:paddingTop="2dp"
+        android:paddingBottom="4dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</merge>
